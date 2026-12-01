@@ -1,0 +1,78 @@
+"""Write task files (one shell command per line) for rev.py's parallel runner.
+
+Usage: python make_tasks.py OUT_DIR [PY] [THREADS]
+Each line ends with '#done:<marker>' so finished tasks are skipped on restart.
+"""
+
+import sys
+from pathlib import Path
+
+OUT = Path(sys.argv[1]).resolve()
+PY = sys.argv[2] if len(sys.argv) > 2 else "python"
+TH = int(sys.argv[3]) if len(sys.argv) > 3 else 4
+REV = Path(__file__).resolve().parent / "rev.py"
+ENV = f"OMP_NUM_THREADS={TH} OPENBLAS_NUM_THREADS={TH} MKL_NUM_THREADS={TH}"
+BASE = f"{ENV} {PY} {REV} --out {OUT} --n_jobs {TH}"
+PL = 2147483647
+DS = ["spike7k", "coronavirus_host", "human_dna"]
+PROT = ["spike7k", "coronavirus_host"]
+PLM = {"spike7k": ["esm2_650m", "prott5_xl_u50", "seqvec"],
+       "coronavirus_host": ["esm2_650m", "prott5_xl_u50", "seqvec"],
+       "human_dna": ["nt_v2_500m"]}
+SEEDS = range(10)
+ALL7 = "SVM,NB,MLP,KNN,RF,LR,DT"
+
+
+def emb(ds, rep, name, extra=""):
+    return f"{BASE} embed --dataset {ds} --rep {rep} {extra} #done:{OUT}/emb/{ds}/{name}/meta.json"
+
+
+def clf(ds, name, scheme, seed, clfs=ALL7):
+    last = clfs.split(",")[-1]
+    return (f"{BASE} classify --dataset {ds} --repname {name} --scheme {scheme} --seed {seed} "
+            f"--classifiers {clfs} #done:{OUT}/runs/{ds}/{scheme}/{name}/seed{seed}/{last}.json")
+
+
+main_emb, main_clf, rand_clf, prior, abl_emb, abl_clf, kern = [], [], [], [], [], [], []
+for ds in DS:
+    reps = [("bs2v", f"bs2v_k3_t1000_p{PL}", ""), ("bs2v", "bs2v_k3_t1000_p4999", "--p 4999"),
+            ("spectrum", "spectrum_k3", ""), ("cs", f"cs_k3_t1000_p{PL}", ""),
+            ("fh", "fh_k3_t1000", ""), ("spaced", "spaced", ""), ("pwm2vec", "pwm2vec", "")]
+    reps += [("plm", f"plm_{m}", f"--plm {m}") for m in PLM[ds]]
+    for rep, name, extra in reps:
+        main_emb.append(emb(ds, rep, name, extra))
+        clfs = ALL7 + (",LR_raw" if rep in ("bs2v", "spectrum") else "")
+        for s in SEEDS:
+            main_clf.append(clf(ds, name, "grouped", s, clfs))
+    for name in [f"bs2v_k3_t1000_p{PL}", "spectrum_k3", "fh_k3_t1000"]:
+        for s in SEEDS:
+            rand_clf.append(clf(ds, name, "random", s))
+    for s in SEEDS:
+        prior.append(f"{BASE} prior --dataset {ds} --scheme grouped --seed {s} --classifiers {ALL7} "
+                     f"#done:{OUT}/runs/{ds}/grouped/wdgrl/seed{s}/DT.json")
+    # ablation over k and t (RF and scaled LR, 5 seeds)
+    ts = [50, 100, 250, 500, 1000, 2000] + ([16, 32, 64] if ds == "human_dna" else [])
+    for k in [3, 4, 5, 6, 7]:
+        name = f"spectrum_k{k}"
+        if k != 3:
+            abl_emb.append(emb(ds, "spectrum", name, f"--k {k}"))
+        for s in range(5):
+            abl_clf.append(clf(ds, name, "grouped", s, "RF,LR"))
+        for t in ts:
+            for rep in ("bs2v", "fh"):
+                name = f"{rep}_k{k}_t{t}" + (f"_p{PL}" if rep == "bs2v" else "")
+                if not (k == 3 and t == 1000):
+                    abl_emb.append(emb(ds, rep, name, f"--k {k} --t {t}"))
+                for s in range(5):
+                    abl_clf.append(clf(ds, name, "grouped", s, "RF,LR"))
+    kern.append(f"{BASE} kernel --dataset {ds} --ks 3,4,5,6,7 --ts {','.join(map(str, ts))} "
+                f"--ps {PL} --pairs 3000 --reps 3 #done:{OUT}/kernel/{ds}.json")
+    kern.append(f"{BASE} kernel --dataset {ds} --ks 3 --ts {','.join(map(str, ts))} --ps 4999 "
+                f"--pairs 3000 --reps 3 --out {OUT}/kernel_p4999 #done:{OUT}/kernel_p4999/kernel/{ds}.json")
+
+OUT.mkdir(parents=True, exist_ok=True)
+for fname, lines in [("t1_main_emb", main_emb), ("t2_main_clf", main_clf), ("t3_random_clf", rand_clf),
+                     ("t4_prior", prior), ("t5_abl_emb", abl_emb), ("t6_abl_clf", abl_clf),
+                     ("t7_kernel", kern)]:
+    (OUT / f"{fname}.txt").write_text("\n".join(lines) + "\n")
+    print(fname, len(lines))
