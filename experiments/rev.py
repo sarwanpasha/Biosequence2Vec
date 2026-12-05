@@ -392,6 +392,56 @@ def cmd_prepare(a):
               rep["splits"]["grouped_seed0"], rep["splits"]["random_seed0"])
 
 
+class SparseGaussianNB:
+    """Gaussian naive Bayes computed directly on a sparse matrix.
+
+    Gives the same model as sklearn.naive_bayes.GaussianNB (same priors, per-class means and
+    variances, and var_smoothing rule) without converting the input to a dense array, so it
+    can be used for embeddings with very many features."""
+
+    def __init__(self, var_smoothing=1e-9):
+        self.var_smoothing = var_smoothing
+
+    def fit(self, X, y):
+        from scipy import sparse
+        X = sparse.csr_matrix(X, dtype=np.float64)
+        y = np.asarray(y)
+        self.classes_ = np.unique(y)
+        n, d = X.shape
+        mean_all = np.asarray(X.mean(axis=0)).ravel()
+        var_all = np.asarray(X.multiply(X).mean(axis=0)).ravel() - mean_all ** 2
+        self.epsilon_ = self.var_smoothing * max(var_all.max(), 0.0)
+        th, va, pr = [], [], []
+        for c in self.classes_:
+            Xc = X[y == c]
+            m = np.asarray(Xc.mean(axis=0)).ravel()
+            v = np.asarray(Xc.multiply(Xc).mean(axis=0)).ravel() - m ** 2
+            th.append(m)
+            va.append(np.maximum(v, 0.0) + self.epsilon_)
+            pr.append(Xc.shape[0] / n)
+        self.theta_, self.var_, self.class_prior_ = np.array(th), np.array(va), np.array(pr)
+        return self
+
+    def _jll(self, X):
+        from scipy import sparse
+        X = sparse.csr_matrix(X, dtype=np.float64)
+        inv = 1.0 / self.var_                                   # classes x d
+        quad = np.asarray(X.multiply(X) @ inv.T)                # sum x^2 / var
+        cross = np.asarray(X @ (self.theta_ * inv).T)            # sum x * mean / var
+        const = (np.log(self.class_prior_) - 0.5 * np.sum(np.log(2.0 * np.pi * self.var_), axis=1)
+                 - 0.5 * np.sum(self.theta_ ** 2 * inv, axis=1))
+        return const[None, :] - 0.5 * quad + cross
+
+    def predict(self, X):
+        return self.classes_[np.argmax(self._jll(X), axis=1)]
+
+    def predict_proba(self, X):
+        j = self._jll(X)
+        j -= j.max(axis=1, keepdims=True)
+        p = np.exp(j)
+        return p / p.sum(axis=1, keepdims=True)
+
+
 # ----------------------------------------------------------------- classifiers
 GRIDS = {
     "SVM": {"C": [0.01, 0.1, 1, 10]},
@@ -420,7 +470,7 @@ def make(name, params, seed, sparse_in, n_jobs):
     if name == "SVM":
         m = LinearSVC(C=params["C"], max_iter=SVM_MAX_ITER, random_state=seed)
     elif name == "NB":
-        m = GaussianNB(**params)
+        m = SparseGaussianNB(**params) if sparse_in else GaussianNB(**params)
     elif name == "MLP":
         m = MLPClassifier(max_iter=300, early_stopping=True, random_state=seed, **params)
     elif name == "KNN":
@@ -495,11 +545,8 @@ def run_clfs(a, ds, name, scheme, seed, Xtr, ytr, Xva, yva, Xte, yte, test_idx, 
     for c in a.classifiers.split(","):
         if (dst / f"{c}.json").exists() and not a.force:
             continue
-        if c == "NB" and is_sp:
-            if dim > 50000:
-                write_json(dst / f"{c}.json", {"skipped": "GaussianNB needs dense input; too many features",
-                                                "dim": dim})
-                continue
+        nb_sparse = c == "NB" and is_sp and dim > 50000  # too wide to densify: exact sparse equivalent
+        if c == "NB" and is_sp and not nb_sparse:
             Xtr_, Xva_, Xte_ = Xtr.toarray(), Xva.toarray(), Xte.toarray()
         else:
             Xtr_, Xva_, Xte_ = Xtr, Xva, Xte
@@ -511,11 +558,13 @@ def run_clfs(a, ds, name, scheme, seed, Xtr, ytr, Xva, yva, Xte, yte, test_idx, 
         gj = max(1, min(a.grid_jobs, len(combos)))
         inner = a.n_jobs if gj == 1 else 1
         if gj == 1:
-            fits = [_fit_eval(c, p, seed, is_sp and c != "NB", inner, Xtr_, ytr, Xva_, yva) for p in combos]
+            fits = [_fit_eval(c, p, seed, is_sp and (c != "NB" or nb_sparse), inner, Xtr_, ytr, Xva_, yva)
+                    for p in combos]
         else:
             from joblib import Parallel, delayed
             fits = Parallel(n_jobs=gj, backend="loky")(
-                delayed(_fit_eval)(c, p, seed, is_sp and c != "NB", inner, Xtr_, ytr, Xva_, yva) for p in combos)
+                delayed(_fit_eval)(c, p, seed, is_sp and (c != "NB" or nb_sparse), inner, Xtr_, ytr, Xva_, yva)
+                for p in combos)
         tune_t = float(sum(f[3] for f in fits))
         best = None
         for f in fits:  # same tie-breaking as a sequential loop: first best in grid order wins
@@ -596,6 +645,7 @@ def cmd_prior(a):
         run_clfs(a, ds, rep, scheme, seed, np.asarray(Ztr), ytr, np.asarray(Zva), yva, np.asarray(Zte),
                  yte, sp["test"], {"embed_seconds_incl_fit": emb_t, "note": str(info)[:300],
                                    "padded_length": Lmax})
+        (dst / "svm500.flag").write_text(f"svm_max_iter={SVM_MAX_ITER}\n")
 
 
 # --------------------------------------------------------- kernel error check
