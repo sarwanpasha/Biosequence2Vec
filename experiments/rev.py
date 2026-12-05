@@ -404,6 +404,7 @@ GRIDS = {
     "LR_raw": {"C": [1.0]},   # diagnostic: default LR without feature scaling
 }
 SCALED = {"SVM", "MLP", "KNN", "LR"}
+SVM_MAX_ITER = 500  # iteration cap for LinearSVC; convergence is recorded per fit
 
 
 def make(name, params, seed, sparse_in, n_jobs):
@@ -417,7 +418,7 @@ def make(name, params, seed, sparse_in, n_jobs):
     from sklearn.svm import LinearSVC
     from sklearn.tree import DecisionTreeClassifier
     if name == "SVM":
-        m = LinearSVC(C=params["C"], max_iter=10000, random_state=seed)
+        m = LinearSVC(C=params["C"], max_iter=SVM_MAX_ITER, random_state=seed)
     elif name == "NB":
         m = GaussianNB(**params)
     elif name == "MLP":
@@ -468,6 +469,23 @@ def metrics(y_true, y_pred, scores, classes):
     return out
 
 
+def _fit_eval(c, params, seed, sparse_in, n_jobs, Xtr, ytr, Xva, yva):
+    """Fit one grid point and score it on the validation split (runs in a worker process)."""
+    from sklearn.metrics import f1_score
+    from threadpoolctl import threadpool_limits
+    import warnings
+    from sklearn.exceptions import ConvergenceWarning
+    with threadpool_limits(limits=n_jobs), warnings.catch_warnings(record=True) as w:
+        warnings.simplefilter("always", ConvergenceWarning)
+        m = make(c, params, seed, sparse_in, n_jobs)
+        t0 = time.perf_counter()
+        m.fit(Xtr, ytr)
+        ft = time.perf_counter() - t0
+        f1 = f1_score(yva, m.predict(Xva), average="macro", zero_division=0)
+    converged = not any(issubclass(x.category, ConvergenceWarning) for x in w)
+    return f1, params, m, ft, converged
+
+
 def run_clfs(a, ds, name, scheme, seed, Xtr, ytr, Xva, yva, Xte, yte, test_idx, extra=None):
     from scipy import sparse
     from sklearn.metrics import f1_score
@@ -489,18 +507,21 @@ def run_clfs(a, ds, name, scheme, seed, Xtr, ytr, Xva, yva, Xte, yte, test_idx, 
         if c == "MLP" and dim > 20000:
             grid = {"hidden_layer_sizes": [(256,)], "alpha": [1e-4, 1e-2]}
         keys = list(grid)
-        best, tune_t = None, 0.0
-        for vals in itertools.product(*(grid[k] for k in keys)):
-            params = dict(zip(keys, vals))
-            m = make(c, params, seed, is_sp and c != "NB", a.n_jobs)
-            t0 = time.perf_counter()
-            m.fit(Xtr_, ytr)
-            ft = time.perf_counter() - t0
-            tune_t += ft
-            f1 = f1_score(yva, m.predict(Xva_), average="macro", zero_division=0)
-            if best is None or f1 > best[0]:
-                best = (f1, params, m, ft)
-        f1v, params, m, fit_t = best
+        combos = [dict(zip(keys, vals)) for vals in itertools.product(*(grid[k] for k in keys))]
+        gj = max(1, min(a.grid_jobs, len(combos)))
+        inner = a.n_jobs if gj == 1 else 1
+        if gj == 1:
+            fits = [_fit_eval(c, p, seed, is_sp and c != "NB", inner, Xtr_, ytr, Xva_, yva) for p in combos]
+        else:
+            from joblib import Parallel, delayed
+            fits = Parallel(n_jobs=gj, backend="loky")(
+                delayed(_fit_eval)(c, p, seed, is_sp and c != "NB", inner, Xtr_, ytr, Xva_, yva) for p in combos)
+        tune_t = float(sum(f[3] for f in fits))
+        best = None
+        for f in fits:  # same tie-breaking as a sequential loop: first best in grid order wins
+            if best is None or f[0] > best[0]:
+                best = f
+        f1v, params, m, fit_t, conv = best
         t0 = time.perf_counter()
         pred = m.predict(Xte_)
         sc = class_scores(m, Xte_)
@@ -511,7 +532,9 @@ def run_clfs(a, ds, name, scheme, seed, Xtr, ytr, Xva, yva, Xte, yte, test_idx, 
                     "params": str(params), "val_f1_m": f1v, "train_seconds": fit_t,
                     "tuning_seconds": tune_t, "predict_seconds": pred_t,
                     "n_train": len(ytr), "n_val": len(yva), "n_test": len(yte), "dim": dim,
-                    "host": os.uname().nodename, "grid": str(grid)})
+                    "host": os.uname().nodename, "grid": str(grid), "converged": bool(conv),
+                    "grid_not_converged": int(sum(not f[4] for f in fits)),
+                    "svm_max_iter": SVM_MAX_ITER if c == "SVM" else None})
         if extra:
             res.update(extra)
         dst.mkdir(parents=True, exist_ok=True)
@@ -542,7 +565,7 @@ def cmd_classify(a):
 
 def cmd_prior(a):
     """String kernel (kernel PCA), autoencoder and WDGRL, which are fitted on each split.
-    Uses the implementations in gzip_r2/src/prior_baselines.py (--prior_src)."""
+    Uses the reference implementations in prior_baselines.py (directory given by --prior_src)."""
     sys.path.insert(0, a.prior_src)
     import prior_baselines as PB
     ds, scheme, seed = a.dataset, a.scheme, a.seed
@@ -660,6 +683,7 @@ def main():
     ap.add_argument("--classifiers", default="SVM,NB,MLP,KNN,RF,LR,DT")
     ap.add_argument("--n_seeds", type=int, default=10)
     ap.add_argument("--n_jobs", type=int, default=4)
+    ap.add_argument("--grid_jobs", type=int, default=4, help="grid points fitted in parallel")
     ap.add_argument("--force", action="store_true")
     ap.add_argument("--pairs", type=int, default=3000)
     ap.add_argument("--reps", type=int, default=3)
