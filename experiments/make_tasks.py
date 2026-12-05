@@ -12,7 +12,7 @@ PY = sys.argv[2] if len(sys.argv) > 2 else "python"
 TH = int(sys.argv[3]) if len(sys.argv) > 3 else 4
 REV = Path(__file__).resolve().parent / "rev.py"
 ENV = f"OMP_NUM_THREADS={TH} OPENBLAS_NUM_THREADS={TH} MKL_NUM_THREADS={TH}"
-BASE = f"{ENV} {PY} {REV} --out {OUT} --n_jobs {TH}"
+BASE = f"{ENV} {PY} {REV} --out {OUT} --n_jobs {TH} --grid_jobs 4"
 PL = 2147483647
 DS = ["spike7k", "coronavirus_host", "human_dna"]
 PROT = ["spike7k", "coronavirus_host"]
@@ -31,6 +31,23 @@ def clf(ds, name, scheme, seed, clfs=ALL7):
     last = clfs.split(",")[-1]
     return (f"{BASE} classify --dataset {ds} --repname {name} --scheme {scheme} --seed {seed} "
             f"--classifiers {clfs} #done:{OUT}/runs/{ds}/{scheme}/{name}/seed{seed}/{last}.json")
+
+
+# slowest classifiers first so the long fits start early and the tail is short
+ORDER = ["SVM", "MLP", "LR", "KNN", "RF", "LR_raw", "NB", "DT"]
+
+
+def per_clf(lines):
+    """Split multi-classifier classify lines into one task per classifier."""
+    out = []
+    for line in lines:
+        cmd, _, marker = line.partition(" #done:")
+        head, _, rest = cmd.partition("--classifiers ")
+        clfs = rest.split()[0].split(",")
+        mdir = marker.rsplit("/", 1)[0]
+        for c in clfs:
+            out.append((ORDER.index(c), f"{head}--classifiers {c} #done:{mdir}/{c}.json"))
+    return [l for _, l in sorted(out, key=lambda x: x[0])]
 
 
 main_emb, main_clf, rand_clf, prior, abl_emb, abl_clf, kern = [], [], [], [], [], [], []
@@ -71,6 +88,15 @@ for ds in DS:
                 f"--pairs 3000 --reps 3 --out {OUT}/kernel_p4999 #done:{OUT}/kernel_p4999/kernel/{ds}.json")
 
 OUT.mkdir(parents=True, exist_ok=True)
+# per-dataset, per-classifier task files for the main and random comparisons
+for ds in DS:
+    (OUT / f"p2_main_{ds}.txt").write_text("\n".join(per_clf([l for l in main_clf if f"--dataset {ds} " in l])) + "\n")
+(OUT / "p3_random.txt").write_text("\n".join(per_clf(rand_clf)) + "\n")
+# prior baselines, one task per (dataset, seed, method), in reverse order of t4
+pr = [f"{BASE} prior --dataset {ds} --scheme grouped --seed {s} --prior_reps {r} --classifiers {ALL7} "
+      f"#done:{OUT}/runs/{ds}/grouped/{r}/seed{s}/DT.json"
+      for ds in DS for s in SEEDS for r in ("string_kernel", "autoencoder", "wdgrl")]
+(OUT / "p4_prior_rev.txt").write_text("\n".join(pr[::-1]) + "\n")
 for fname, lines in [("t1_main_emb", main_emb), ("t2_main_clf", main_clf), ("t3_random_clf", rand_clf),
                      ("t4_prior", prior), ("t5_abl_emb", abl_emb), ("t6_abl_clf", abl_clf),
                      ("t7_kernel", kern)]:
