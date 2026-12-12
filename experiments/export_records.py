@@ -67,7 +67,8 @@ for f in sorted(glob.glob(os.path.join(O, "emb", "*", "*", "meta.json"))):
             if isinstance(v, (int, float, str)) and not str(v).startswith("/"):
                 row[f"{name.split('.')[0]}:{k}"] = v
     cost.append(row)
-pd.DataFrame(cost).to_csv(os.path.join(R, "embedding_cost.csv"), index=False)
+pd.DataFrame(cost).replace({h: f"server{i + 1}" for i, h in enumerate(hosts)}) \
+    .to_csv(os.path.join(R, "embedding_cost.csv"), index=False)
 
 bench = os.path.join(O, "final", "bench.jsonl")
 if os.path.exists(bench):
@@ -79,6 +80,8 @@ if os.path.exists(bench):
             for k in [k for k, v in d.items() if k in ("host", "args", "out", "data_root")
                       or (isinstance(v, str) and v.startswith("/"))]:
                 d.pop(k)
+            d = {k: {h: f"server{i + 1}" for i, h in enumerate(hosts)}.get(v, v) if isinstance(v, str) else v
+                 for k, v in d.items()}
             fo.write(json.dumps(d) + "\n")
 os.makedirs(os.path.join(R, "kernel"), exist_ok=True)
 for f in glob.glob(os.path.join(O, "kernel", "*.json")):
