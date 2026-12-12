@@ -7,7 +7,9 @@ RECORDS_DIR receives
                           with the hyperparameters selected on the validation split, all metrics,
                           timings, SVM convergence, and the path of its prediction file
   predictions/            per-run test predictions: test indices, true and predicted labels,
-                          class scores, and class order (*_pred.npz, as written by rev.py)
+                          class scores, and class order (*_pred.npz, as written by rev.py), and
+                          float64 class scores where float32 rounding changes the ROC AUC
+                          (*_scores64.npz, written by rescore.py)
   splits/                 train/validation/test indices of every split (row numbers of the
                           dataset files) for the duplicate-aware and the random scheme
   labels/<dataset>.csv    row number, class label, and sequence group (first 16 hex digits of
@@ -42,6 +44,9 @@ for r in df.itertuples():
     dst = os.path.join(R, "predictions", rel)
     os.makedirs(os.path.dirname(dst), exist_ok=True)
     shutil.copy2(src, dst)
+    s64 = src.replace("_pred.npz", "_scores64.npz")
+    if os.path.exists(s64):
+        shutil.copy2(s64, dst.replace("_pred.npz", "_scores64.npz"))
     paths.append(os.path.join("predictions", rel))
 df["pred_file"] = paths
 df.to_csv(os.path.join(R, "runs.csv"), index=False)
