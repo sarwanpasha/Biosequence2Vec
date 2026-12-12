@@ -88,6 +88,18 @@ examples/
     make_toy_data.py              generator of a small synthetic dataset
 ```
 
+## Experiments of the journal version
+
+The `experiments/` directory contains the code that produced every result of the journal version of the paper: `rev.py` (data preparation, duplicate-aware splits, embeddings, and classifiers with hyperparameter selection), `aggregate.py` (consistency checks, summary tables, and corrected resampled t-tests), `bench.py` (embedding cost), and `audit.py`, `nb_diagnostics.py` and `audit_first_submission.py` (analyses requested during review).
+
+The run-level records of all reported results (split indices, per-run predictions, selected hyperparameters, timings, and SVM convergence) are on the `records` branch; see [experiments/RECORDS.md](experiments/RECORDS.md). To recompute every reported result from them and run the unit tests:
+
+```bash
+git clone --branch records --single-branch https://github.com/sarwanpasha/Biosequence2Vec.git bs2v_records
+python experiments/verify.py bs2v_records
+python experiments/test_rev.py
+```
+
 ## Citation
 
 If you use this code, please cite:
