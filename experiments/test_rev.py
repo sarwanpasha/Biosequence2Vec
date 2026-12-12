@@ -21,10 +21,10 @@ def random_seqs(n, lo, hi, alphabet=PROT):
 
 
 def test_clean():
-    s, alph, info = rev.clean(["ac-d*eB", "acgtu-n"], "protein")
-    assert s[0] == "ACDEX" and alph == rev.AA20 + "X" and info == {"removed_gap_or_stop": 2, "mapped_to_X": 1}
+    s, alph, info = rev.clean(["ac-d*eB"], "protein")
+    assert s == ["ACDEX"] and alph == rev.AA20 + "X" and info == {"removed_gap_or_stop": 2, "mapped_to_X": 1}
     s, alph, info = rev.clean(["acgtu-n"], "dna")
-    assert s[0] == "ACGTNN" and alph == rev.DNA4 + "N"
+    assert s == ["ACGTNN"] and alph == rev.DNA4 + "N" and info == {"removed_gap_or_stop": 1, "mapped_to_N": 2}
 
 
 def test_poly_hash_matches_exact_integer_arithmetic():
