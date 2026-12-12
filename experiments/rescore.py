@@ -11,7 +11,9 @@ refits the classifier on the same split with the hyperparameters recorded for th
 that its test predictions are identical to the stored predictions and that all recomputed
 metrics equal the recorded ones, and writes the float64 scores to <classifier>_scores64.npz in
 the run directory. Recorded results are not changed. A summary is written to
-OUT_DIR/final/rescore.csv.
+OUT_DIR/final/rescore.csv. Runs whose recorded fit takes longer than MAX_FIT_SECONDS (environment
+variable, default 1800) are not refitted and are listed as such; runs that already have float64
+scores are skipped.
 """
 import ast, json, os, re, sys, time
 import numpy as np
@@ -30,6 +32,7 @@ runs = pd.read_csv(os.path.join(O, "final", "runs.csv")).set_index(["dataset", "
 print("runs to rescore:", len(todo), flush=True)
 
 cache = {}
+MAX_FIT_SECONDS = float(os.environ.get("MAX_FIT_SECONDS", 1800))  # longer fits are not repeated
 
 def features(ds, scheme, rep, seed):
     """Train/validation/test features exactly as rev.py built them for this run."""
@@ -65,6 +68,15 @@ for ds, scheme, rep, seed, c in todo:
     rec = runs.loc[(ds, scheme, rep, seed, c)]
     rel = os.path.join(ds, scheme, rep, f"seed{seed}")
     d = next(os.path.join(r, rel) for r in roots if os.path.exists(os.path.join(r, rel, f"{c}_pred.npz")))
+    base = {"dataset": ds, "scheme": scheme, "rep": rep, "seed": seed, "classifier": c, "auc_recorded": rec["auc"]}
+    if os.path.exists(os.path.join(d, f"{c}_scores64.npz")):
+        out.append({**base, "saved": True, "note": "float64 scores already stored"})
+        continue
+    fit_s = rec["train_seconds"] + (rec.get("embed_seconds_incl_fit") or 0 if rep in ("autoencoder", "wdgrl") else 0)
+    if fit_s > MAX_FIT_SECONDS:
+        out.append({**base, "saved": False, "note": f"not refitted: recorded fit time {fit_s:.0f} s"})
+        print(json.dumps(out[-1]), flush=True)
+        continue
     z = np.load(os.path.join(d, f"{c}_pred.npz"), allow_pickle=True)
     (Xtr, Xva, Xte), sp = features(ds, scheme, rep, seed)
     _, y = rev.load_raw(D, ds)
@@ -85,8 +97,7 @@ for ds, scheme, rep, seed, c in todo:
     ok = bool(same_pred and diff < 1e-9)
     if ok:
         np.savez_compressed(os.path.join(d, f"{c}_scores64.npz"), test_idx=sp["test"], scores=sc, classes=classes)
-    out.append({"dataset": ds, "scheme": scheme, "rep": rep, "seed": seed, "classifier": c,
-                "identical_predictions": same_pred, "max_metric_diff": diff, "auc_recorded": rec["auc"],
+    out.append({**base, "identical_predictions": same_pred, "max_metric_diff": diff,
                 "auc_float64": met["auc"], "saved": ok, "seconds": round(time.time() - t0, 1)})
     print(json.dumps(out[-1]), flush=True)
 res = pd.DataFrame(out)
