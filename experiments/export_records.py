@@ -73,6 +73,8 @@ bench = os.path.join(O, "final", "bench.jsonl")
 if os.path.exists(bench):
     with open(bench) as fi, open(os.path.join(R, "bench.jsonl"), "w") as fo:
         for line in fi:
+            if not line.startswith("{"):
+                continue  # end-of-run marker
             d = json.loads(line)
             for k in [k for k, v in d.items() if k in ("host", "args", "out", "data_root")
                       or (isinstance(v, str) and v.startswith("/"))]:
