@@ -1,0 +1,4381 @@
+row,label,group
+0,Synthase,f774bece357178d8
+1,Synthase,02f36de83f0732b6
+2,Synthetase,c28647a4013b09a0
+3,Synthetase,75e23ff13fe021f1
+4,Synthetase,08b9ac70a52804d9
+5,Synthetase,c28647a4013b09a0
+6,Synthetase,3ef88d7c5902098d
+7,Synthetase,08b9ac70a52804d9
+8,Synthetase,3ef88d7c5902098d
+9,Synthetase,2c4cf679551a87d7
+10,Synthetase,011bfb815e9743cd
+11,Synthetase,585472d23dfac32a
+12,Synthetase,a953221ca59a151b
+13,Synthetase,14a2be8c185ec74d
+14,Synthetase,b414e8e1d40705ba
+15,Synthetase,c28647a4013b09a0
+16,Ion Channel,e5c2e6bc86fceb3b
+17,Ion Channel,e5c2e6bc86fceb3b
+18,Ion Channel,8dbbc80ac496e0eb
+19,Ion Channel,f3f195a92c1e7068
+20,Ion Channel,3058e6e5d20905c5
+21,Ion Channel,4706182adaaf0c15
+22,Ion Channel,6a0e3dab8d763468
+23,Tyrosine Phosphatase,a99c92a89a4ffc8b
+24,Tyrosine Phosphatase,731d24c557204630
+25,Tyrosine Phosphatase,2c6a31792c362625
+26,Tyrosine Phosphatase,805571a2171cfe06
+27,Tyrosine Phosphatase,a99c92a89a4ffc8b
+28,Synthase,719881201e0d515b
+29,Synthase,2e8cfdb09693b9b5
+30,Transcription Factor,f3a73b75d09da755
+31,Transcription Factor,40bf7229aee34416
+32,Transcription Factor,cbd17585aae0cb0b
+33,Transcription Factor,77d0287964ae51ab
+34,Transcription Factor,841e6a7cc00aee5a
+35,Transcription Factor,a47c7f1691ccebe2
+36,Transcription Factor,cbd17585aae0cb0b
+37,Tyrosine Phosphatase,3dd78d089f70703d
+38,Tyrosine Phosphatase,afd13919517f0617
+39,Tyrosine Phosphatase,fb4621288710758b
+40,Synthase,2ee6c008a27f838a
+41,Synthase,1936d721ff03395a
+42,G Protein Coupled,813191cc8fe50023
+43,G Protein Coupled,99f5453d7af541a6
+44,G Protein Coupled,c07b3c9dd7a578fb
+45,Transcription Factor,acfe679b873fbeb9
+46,Transcription Factor,ade0d5afe6d71527
+47,Transcription Factor,ba7cad036c41707f
+48,Transcription Factor,b67b36918fd90f4a
+49,Transcription Factor,a69099d8f9ff11eb
+50,Synthetase,059032c1db28e8ca
+51,Synthetase,98903e754d3b797c
+52,Transcription Factor,b21c51a3cde778a7
+53,Transcription Factor,244a6c022b3bf060
+54,Transcription Factor,e2136351e4e4cfe7
+55,Transcription Factor,d30ba811f242fdcd
+56,Transcription Factor,940a3decf0980f90
+57,Transcription Factor,d36da638889275e4
+58,Transcription Factor,b53e03e259402e81
+59,Transcription Factor,d970864e045c47a9
+60,Transcription Factor,19ee7dc48418efc3
+61,Transcription Factor,eb6fe9c6a46a5383
+62,Transcription Factor,2232b27d0cfc8c34
+63,Transcription Factor,f0f28d5cfec6f6b5
+64,Transcription Factor,b21c51a3cde778a7
+65,Transcription Factor,c466bda7438a67ca
+66,Transcription Factor,2c40cc43e6337adb
+67,Transcription Factor,42e5457506c5c420
+68,Transcription Factor,d30ba811f242fdcd
+69,Transcription Factor,83123162e6f5b9be
+70,G Protein Coupled,79baaf116b9c4dec
+71,G Protein Coupled,d3eee2310d3dc0b6
+72,G Protein Coupled,5392ba6a8a992c68
+73,G Protein Coupled,fd7e57ff2b8ca4df
+74,G Protein Coupled,533b0dbfee2f8999
+75,G Protein Coupled,107db27822b90ae6
+76,G Protein Coupled,8c30a7ee4fb2782a
+77,G Protein Coupled,0a6afa94837a801c
+78,G Protein Coupled,3759ee9da2037c55
+79,G Protein Coupled,a52d4d0175240ffa
+80,Ion Channel,b1d65b69a3950cd1
+81,Ion Channel,4dccb428033da6b2
+82,Ion Channel,97e52e3c0e8d1595
+83,Ion Channel,1f53e933f3c2e0f6
+84,Ion Channel,1b305c3b0531db62
+85,Ion Channel,c11f3a7ec580507f
+86,Ion Channel,5516bfdfd3a5bea2
+87,Ion Channel,a4b9a96600d6cf1f
+88,Ion Channel,91388033e36de0f3
+89,Transcription Factor,d0e794046bd7cd9a
+90,Transcription Factor,434c97f6c2115709
+91,Transcription Factor,9884c99ecff13b51
+92,Transcription Factor,4c4bf656386e9f89
+93,Transcription Factor,434c97f6c2115709
+94,Transcription Factor,9884c99ecff13b51
+95,Transcription Factor,0f592b2e7c3b5048
+96,Transcription Factor,20a95ed599166fb2
+97,Transcription Factor,735bb7a93f6538f5
+98,Transcription Factor,c2ddae2f4618fdcb
+99,Transcription Factor,a7e5b9d3d4abc99f
+100,Transcription Factor,ab7b226fbc4efb82
+101,Transcription Factor,d51308c8d86f1dd9
+102,Transcription Factor,213be405167bab54
+103,Transcription Factor,31eacdfc227d0909
+104,Transcription Factor,555d4fad7536ecc0
+105,Transcription Factor,555d4fad7536ecc0
+106,Transcription Factor,49874b7d9d474624
+107,Transcription Factor,90701672294ca787
+108,G Protein Coupled,9a42470efb9d7167
+109,G Protein Coupled,c06257e687dc9469
+110,G Protein Coupled,cd7f56a1e4a6f1b5
+111,Transcription Factor,eeee22ca22db0f12
+112,Transcription Factor,bc3708c41ba3bc25
+113,Transcription Factor,32c5e64bbc96f960
+114,Synthetase,6403f8ac9af192fa
+115,Transcription Factor,18c284be27701371
+116,Synthetase,2db3c273170b1caf
+117,Synthetase,2db3c273170b1caf
+118,Transcription Factor,eb86e243b5747cd6
+119,Transcription Factor,a9b63f59edb89263
+120,Transcription Factor,f9d28bf29106c2eb
+121,Transcription Factor,2e5b6aadf6f4da5b
+122,Transcription Factor,a9b63f59edb89263
+123,Transcription Factor,d454cda1a9a493c6
+124,Transcription Factor,22523731f4d15527
+125,Transcription Factor,23cc4613d17a6039
+126,Transcription Factor,1de41aece246afe5
+127,Transcription Factor,b35f19907250c0c1
+128,Transcription Factor,30b6b9315d28c89a
+129,Transcription Factor,817dd6c4794eaefb
+130,Transcription Factor,846922f5aacf715a
+131,Transcription Factor,1db4abf0a04ea9d1
+132,Transcription Factor,c8089905ab7f1249
+133,Transcription Factor,fea3006ceb3d037e
+134,Transcription Factor,388276efa0f7b4c3
+135,Transcription Factor,fe46dd88bb04a1e1
+136,Transcription Factor,6ea068c1d3a320d4
+137,Transcription Factor,12341bcc10fb12bc
+138,Transcription Factor,c81ef84a18c69566
+139,Transcription Factor,e4defb510d31ed28
+140,Transcription Factor,ea26aade52115fdf
+141,Synthase,a2428d2d28f645e5
+142,Synthase,49b2331c5fc7f1d1
+143,Synthase,e2c29dab5db92e63
+144,Synthase,507b8f28a792726d
+145,Synthase,1620780fa2dcbab2
+146,Synthase,4ebbb1589bbb901c
+147,Synthase,4ebbb1589bbb901c
+148,Synthase,d9d7c8a74702a5c3
+149,Synthase,678546b236a35d8e
+150,Synthase,aaa6ec5acdd111e9
+151,Synthase,7f14b5cfbe472c5c
+152,Synthase,ced9ccb0584e38cd
+153,Synthase,646bde9869ec77a8
+154,Synthase,6eeb4c5e1319b989
+155,Transcription Factor,2b74e438cf69498a
+156,Tyrosine Phosphatase,efc24966777bf66b
+157,Tyrosine Phosphatase,ff4fe8eabba3c81a
+158,Tyrosine Phosphatase,11e8f36fa881e850
+159,Tyrosine Phosphatase,5d9249d8e419fbfa
+160,Tyrosine Phosphatase,ea17cdcfa1a061a4
+161,Tyrosine Phosphatase,525328ed65590862
+162,Tyrosine Phosphatase,273b4bac70357714
+163,Tyrosine Phosphatase,540f7d4e80f582a9
+164,Tyrosine Phosphatase,718ba8a77bc5be11
+165,Tyrosine Phosphatase,1203d953d091145b
+166,Tyrosine Kinase,2b38b6bf7f73d261
+167,Tyrosine Kinase,42efd24188d8ff87
+168,Tyrosine Phosphatase,4774f12ae9e43c80
+169,Tyrosine Phosphatase,5867cc8bc35600e7
+170,Tyrosine Phosphatase,074d4146c1efd59d
+171,Tyrosine Phosphatase,162f5db18686db20
+172,Tyrosine Phosphatase,b9fe3c228fc955fb
+173,Tyrosine Phosphatase,c23744a59b016e47
+174,Tyrosine Phosphatase,88d41e980925785b
+175,Tyrosine Phosphatase,53f36e293114b9ac
+176,G Protein Coupled,a8e4f626d0c1e3b1
+177,G Protein Coupled,b1cd7a17a262835a
+178,Tyrosine Phosphatase,ac9ec583d5b4e1cb
+179,Tyrosine Phosphatase,5f66c408f619d805
+180,Tyrosine Phosphatase,c17e121eb12d78c7
+181,Tyrosine Phosphatase,ed31a0f43fd87f1d
+182,Tyrosine Phosphatase,eb7631f6b18b2d3c
+183,Tyrosine Phosphatase,5536f8f6cb916b17
+184,Transcription Factor,a5f641d79fce352b
+185,Transcription Factor,cf081a5d510a0e5e
+186,Transcription Factor,403fe57d619b106a
+187,Transcription Factor,160f16c01115158a
+188,Transcription Factor,d2b28f92e6a086ef
+189,Transcription Factor,b95bc4abef40df32
+190,Transcription Factor,fa1902ed4d8ae9b8
+191,Transcription Factor,3b1f55f2ee481356
+192,Transcription Factor,0608ff27e47da4e2
+193,Transcription Factor,0608ff27e47da4e2
+194,Transcription Factor,e5a140d9394fce74
+195,Transcription Factor,1d35d02e5453d532
+196,Transcription Factor,4b4a1a0fcc86ef65
+197,Transcription Factor,3b5b4cf07367ad43
+198,Transcription Factor,7c6fc87bf5221977
+199,G Protein Coupled,f0518c68698d6349
+200,Synthetase,36ee8d8bc00572ca
+201,Synthetase,050988aa3b3a6eb0
+202,Synthetase,807475d93fa90bdf
+203,Synthetase,8fabd68a3cf53327
+204,Ion Channel,30f6bfaa8ef2338b
+205,Ion Channel,eabf35081b75bafe
+206,Ion Channel,3c95eca4b435c395
+207,Ion Channel,c0a7b909ba7f4137
+208,Ion Channel,9db0f225d5c718fd
+209,Ion Channel,7b35deb17560ad8b
+210,Ion Channel,16b1f748b0d91804
+211,Ion Channel,6a1cb7ee1b3261f5
+212,Transcription Factor,ec01527dd07ab6e2
+213,Synthetase,8ae2b72fa1766919
+214,Synthetase,924b533cc73d3b71
+215,Transcription Factor,1ec3b912df5b3af3
+216,Transcription Factor,69491d461ee2103f
+217,Transcription Factor,e72d1a0e3e143511
+218,Transcription Factor,84d336635e450af7
+219,Transcription Factor,b6b8553e6ee16d52
+220,Transcription Factor,469109d3a9dd637c
+221,Transcription Factor,69491d461ee2103f
+222,Transcription Factor,77de4320fa881015
+223,Transcription Factor,44c4ad13360dd058
+224,Transcription Factor,c6807f0849f26362
+225,Transcription Factor,53a9aaa11124f4a8
+226,Transcription Factor,477ebbacc81c309f
+227,Transcription Factor,a145a0704c1f813c
+228,Transcription Factor,e094084496a49bd4
+229,Transcription Factor,e094084496a49bd4
+230,Synthase,42062bf66924fe0e
+231,Transcription Factor,493293bc9db1d384
+232,Transcription Factor,edf7d2427e2b0448
+233,Transcription Factor,edf7d2427e2b0448
+234,Synthase,a754eaa06121be2c
+235,Synthase,a754eaa06121be2c
+236,Synthase,b2a47c2705cb7f01
+237,Synthase,c9282ced9e44f612
+238,Synthase,e19fa4e24e2f1f87
+239,Synthase,b2a47c2705cb7f01
+240,Synthase,68666746aa371f96
+241,Synthase,99fdc2ad0ee236d7
+242,Transcription Factor,28216db10d53ada3
+243,Transcription Factor,28216db10d53ada3
+244,Transcription Factor,28216db10d53ada3
+245,Synthase,5ab14d811c7f9961
+246,Tyrosine Phosphatase,aa97793915f6c964
+247,Tyrosine Phosphatase,7d45c910d2a7c131
+248,Tyrosine Phosphatase,67334090ec597374
+249,Tyrosine Phosphatase,6fcedf1135fd171d
+250,Tyrosine Phosphatase,6a5f7ea50a314e30
+251,Tyrosine Phosphatase,9c5955aeb91f57da
+252,Tyrosine Phosphatase,cd07a4bbd2997afa
+253,Tyrosine Phosphatase,526bb3ba203b21e7
+254,Synthase,b962158e6db5d655
+255,Synthase,3c80482fe47d302b
+256,Tyrosine Kinase,d188c0227f5907fa
+257,Tyrosine Kinase,57c4c7467da2c620
+258,Tyrosine Kinase,0de0b062431051a9
+259,Tyrosine Kinase,6a09443e12db34f8
+260,Tyrosine Kinase,75a4a65a9fe735a4
+261,Tyrosine Kinase,e611f5de1759f7e9
+262,Tyrosine Kinase,d346d600d03471d5
+263,Tyrosine Kinase,052dea7a47d86f23
+264,Tyrosine Kinase,c1acc8b49955f18d
+265,Tyrosine Kinase,e1732846493a3cfa
+266,Tyrosine Kinase,1ef348c4e86be105
+267,Tyrosine Kinase,5dbc3cec1a47dd88
+268,Tyrosine Kinase,5dbc3cec1a47dd88
+269,Tyrosine Kinase,d884f389f07f94ed
+270,Tyrosine Kinase,d884f389f07f94ed
+271,Tyrosine Kinase,5dbc3cec1a47dd88
+272,Tyrosine Kinase,87eb3eb3d43c3758
+273,Tyrosine Kinase,29242ade492a8719
+274,Tyrosine Kinase,d884f389f07f94ed
+275,Tyrosine Kinase,68155c5941b1c347
+276,Tyrosine Kinase,1fccb16c00b7730e
+277,Synthase,44f2028c50cae6c2
+278,Synthase,4cf86550d3774bda
+279,Synthase,4c4efd65c17893a0
+280,Synthase,12e0e09df6210e9d
+281,Synthase,e2ee1a62fbd39c50
+282,Synthase,69ea887d5767ecb8
+283,Synthase,4c4efd65c17893a0
+284,Synthase,698b1f9f7f8df9e9
+285,Synthase,e72e9c6f27dab2ed
+286,Synthase,2e9e2ccadf57e8e4
+287,Synthase,372d9a492362f851
+288,Synthase,c0bd64eb2e8698e7
+289,Synthase,c0bd64eb2e8698e7
+290,Synthase,4c4efd65c17893a0
+291,Synthase,ec6e2ae98f7d5e29
+292,G Protein Coupled,908efe87fa5ed412
+293,Synthase,8ad6a53247e86ed6
+294,Synthase,861985f07f96565b
+295,Synthase,a252e97b80f30519
+296,Synthase,a252e97b80f30519
+297,Synthase,84acddc9bee54efc
+298,Synthase,1c2231b640ff090c
+299,Synthase,2d5def0ae93f2b2d
+300,Synthase,399fa6f5eabeb28f
+301,Synthase,116dc792c8ed7d6e
+302,Synthase,2d5def0ae93f2b2d
+303,Synthetase,448d893f5a7c19ae
+304,Synthetase,448d893f5a7c19ae
+305,Synthetase,9080c6127e7a4b83
+306,Synthetase,448d893f5a7c19ae
+307,Synthetase,90d9f4f57c52b4b7
+308,Synthetase,e7c3b61c071036c9
+309,Synthetase,cd06a56236a49517
+310,Synthetase,a5a004638a089955
+311,Synthetase,8e1de3bfb9cf0a65
+312,Synthetase,cfa917d149e697df
+313,Transcription Factor,7d440df9bef2c61a
+314,Transcription Factor,b7dc72d4bef8299b
+315,Transcription Factor,b4d32a681a906ab8
+316,Transcription Factor,d188d18352e8d38b
+317,Transcription Factor,cd2e1e247b95b411
+318,Synthetase,0e6b18e7698be13c
+319,Synthetase,b36f3f6cbc49d508
+320,Tyrosine Phosphatase,d6fa6278f9c13ea2
+321,Tyrosine Phosphatase,731c589031544e33
+322,Tyrosine Phosphatase,19e25bc428a631df
+323,Tyrosine Phosphatase,b6642e08ae47593f
+324,Tyrosine Phosphatase,f40b1d2335435981
+325,Tyrosine Phosphatase,c9a059774f28f70c
+326,Tyrosine Phosphatase,f3ba9ace6b41a834
+327,Tyrosine Phosphatase,bc9922e2151ed8be
+328,Tyrosine Phosphatase,f3ba9ace6b41a834
+329,Tyrosine Phosphatase,bc9922e2151ed8be
+330,Tyrosine Phosphatase,583bd93cd0d3a31a
+331,Tyrosine Phosphatase,af237851e048caa2
+332,Ion Channel,08534d08a990e272
+333,Ion Channel,7229a6d45fe36375
+334,Ion Channel,50e851146942d80a
+335,Ion Channel,5d1654e2bef79f4f
+336,Ion Channel,bfb9950f395f3b0c
+337,Ion Channel,3d6ec4d7aff7e68f
+338,Synthetase,e3d76c8a5323ef67
+339,Synthetase,43761db30362ca51
+340,Synthetase,a53f2ad8aa6fd969
+341,Tyrosine Kinase,22469939f2383db4
+342,Tyrosine Kinase,d06caf5180ff8b32
+343,Tyrosine Kinase,6cfe295a342a1f79
+344,Tyrosine Kinase,bd858931a161055b
+345,Tyrosine Kinase,0e237e7db6a0e930
+346,Synthetase,03653368a7e73283
+347,Synthetase,0579e315b01ee45d
+348,Synthetase,9606e6208d73abc0
+349,Synthetase,68e72c7e91c09e50
+350,Synthetase,68e72c7e91c09e50
+351,Synthetase,68e72c7e91c09e50
+352,Synthetase,d326c348f08185e0
+353,Synthetase,d17a952dfe606822
+354,Synthetase,68e72c7e91c09e50
+355,Synthetase,85de787527b1c3db
+356,Synthetase,164f450d9411fe4f
+357,Synthetase,f59e503a8bd2f0e6
+358,Synthetase,8437a88bd12a0e51
+359,G Protein Coupled,5e340481cd373f54
+360,G Protein Coupled,eac7fc9b69d26d14
+361,G Protein Coupled,d95838702f13ef81
+362,G Protein Coupled,091db5c92331fa8f
+363,G Protein Coupled,1dc93994588fb2a0
+364,G Protein Coupled,0919ca3c93c82f17
+365,G Protein Coupled,42a4f50c90530ecf
+366,G Protein Coupled,f5ce30b8236a6778
+367,G Protein Coupled,81bac7efd888498c
+368,G Protein Coupled,9e192791b1345301
+369,G Protein Coupled,42a4f50c90530ecf
+370,G Protein Coupled,4317eaba7c4c8335
+371,G Protein Coupled,97c24cfaf63cb9f4
+372,G Protein Coupled,fb17d1c783b30edf
+373,G Protein Coupled,3ece4aeb85be9ed3
+374,G Protein Coupled,68acd2504ccc539c
+375,G Protein Coupled,fb17d1c783b30edf
+376,G Protein Coupled,0bfdeeba0e23ee11
+377,G Protein Coupled,51c49d688e0e556c
+378,G Protein Coupled,2429d471c19be9ce
+379,Tyrosine Kinase,faa61680f742238d
+380,Tyrosine Kinase,f5f1b071f5740d6d
+381,Tyrosine Kinase,e8c2bdc892f6715d
+382,Tyrosine Kinase,bd876421b4d86a7d
+383,Tyrosine Kinase,f5b43f07f4e4ef29
+384,Tyrosine Kinase,e8c2bdc892f6715d
+385,Tyrosine Kinase,f5b43f07f4e4ef29
+386,Tyrosine Kinase,bd876421b4d86a7d
+387,Synthase,c67b02328149dc94
+388,G Protein Coupled,49a1b3a6c7e121c5
+389,G Protein Coupled,b66cd2c0f3ad9f10
+390,Ion Channel,1d36ec3da9701d21
+391,Ion Channel,1d36ec3da9701d21
+392,Ion Channel,1d36ec3da9701d21
+393,Ion Channel,60be4fa282130494
+394,G Protein Coupled,aff3d9c16079eaa9
+395,Synthase,fd40af21019db921
+396,Synthase,fd40af21019db921
+397,Synthase,fd40af21019db921
+398,Transcription Factor,0256ac70b1e60164
+399,Transcription Factor,9cbf6d7756aa194d
+400,G Protein Coupled,94728cdc8fa8895f
+401,Transcription Factor,f2f5aaf6b2a87db5
+402,Transcription Factor,470c9e4e0a94dbc0
+403,Transcription Factor,83836f32946ae132
+404,Transcription Factor,863fcd4b501f45e0
+405,Transcription Factor,727b0d3dce797522
+406,Transcription Factor,89c59e996cf92ab4
+407,Transcription Factor,c3cb7ee366904f9e
+408,Transcription Factor,f02066a88a844fe8
+409,Transcription Factor,644603493f889ed4
+410,Transcription Factor,7d8b1c8a607ccd50
+411,Transcription Factor,68f1e787caf199b5
+412,Transcription Factor,fee5e6cc45642dbd
+413,Transcription Factor,439f957b05a70dad
+414,Transcription Factor,dac489dd5a9d04dd
+415,Transcription Factor,8b08ef82e439495c
+416,Transcription Factor,c4a7472d8c0762b6
+417,Transcription Factor,beda5ecfdedf4aeb
+418,Transcription Factor,fae2e976bbb6424e
+419,Transcription Factor,b83d3de32e53dd47
+420,Tyrosine Phosphatase,5f5c381f5e8ec297
+421,Tyrosine Phosphatase,d2e22fd36b7bfe6a
+422,G Protein Coupled,a18dd49b7cf8ce82
+423,G Protein Coupled,040b825add74b770
+424,G Protein Coupled,3620b993d134fb6f
+425,G Protein Coupled,58c55616d2038ffd
+426,G Protein Coupled,adfd5aef7cfe3dd7
+427,Tyrosine Kinase,fa3e2b182aaefeae
+428,Tyrosine Kinase,510a65a4741447f4
+429,Tyrosine Kinase,53f00435b57e180b
+430,Tyrosine Kinase,fa3e2b182aaefeae
+431,Tyrosine Kinase,6ff82e1fbdf9e830
+432,Tyrosine Kinase,53f00435b57e180b
+433,Tyrosine Kinase,53f00435b57e180b
+434,Tyrosine Kinase,6ff82e1fbdf9e830
+435,Tyrosine Kinase,dd5c08504ade963d
+436,Tyrosine Kinase,07174b8360a9a526
+437,Tyrosine Kinase,4dd27e698fa91a51
+438,Tyrosine Kinase,e6863a4bc5929b7b
+439,Tyrosine Kinase,cd25c5b1cb540596
+440,Tyrosine Kinase,e15cadf01d64168f
+441,Tyrosine Kinase,e6863a4bc5929b7b
+442,Tyrosine Kinase,ad01aaf5306eac96
+443,Tyrosine Kinase,b65f51271d33ffbe
+444,Tyrosine Kinase,e6863a4bc5929b7b
+445,Tyrosine Kinase,b65f51271d33ffbe
+446,Tyrosine Kinase,4dd27e698fa91a51
+447,Synthase,b08f04f182f311c5
+448,Synthase,0a7c14ebd3063477
+449,Synthase,21b870a6d4681a98
+450,G Protein Coupled,b39be5b5f5e95429
+451,G Protein Coupled,b39be5b5f5e95429
+452,G Protein Coupled,9d34bb661de281a6
+453,Synthase,8961bf5a3e90090f
+454,Synthase,8961bf5a3e90090f
+455,Synthase,8961bf5a3e90090f
+456,Synthase,361397e2c5670cbd
+457,Synthase,33803fb7903bb560
+458,Synthetase,6bea29f066bc2885
+459,Synthetase,a411882613b8e76b
+460,Synthetase,6613b25017afe503
+461,Synthetase,dde9e2d6fecb3e64
+462,Synthetase,6da96977862c3570
+463,Synthetase,7122dd4b251c8686
+464,Synthetase,248ac30af8f49adb
+465,Synthetase,6bea29f066bc2885
+466,Transcription Factor,5a9d5ddd6f2cf669
+467,Transcription Factor,a3f6590ba4aa6354
+468,Transcription Factor,5077a44ceb96302d
+469,Transcription Factor,04b6833eaf4f2630
+470,Transcription Factor,db790dbbc067800c
+471,Transcription Factor,db790dbbc067800c
+472,Synthase,bf6a4a7ec00fad30
+473,Synthase,6f6849e699671c0c
+474,Synthase,ab1df00a5f8bce8e
+475,Synthase,fb515dfa0bfd2ca0
+476,Synthase,71fce4a6c0f974d4
+477,Tyrosine Kinase,31babcea0769d1ec
+478,Tyrosine Kinase,5552e8dcb5bf3042
+479,Tyrosine Kinase,60c2d4486acb8443
+480,Tyrosine Kinase,b10e43130563b4ce
+481,Tyrosine Kinase,f1a110a00a94ffb7
+482,G Protein Coupled,4054871a3c1af891
+483,G Protein Coupled,27ef72b6600dcfd0
+484,G Protein Coupled,ce5505433dfca554
+485,G Protein Coupled,57a5db40a6bc703d
+486,G Protein Coupled,4054871a3c1af891
+487,Transcription Factor,8b16fbe589e21fd3
+488,Transcription Factor,fff1dc20c4b73fa2
+489,Transcription Factor,a31aac53abd835c3
+490,Transcription Factor,195a51041ee6e717
+491,Transcription Factor,c7358058c92c0145
+492,Transcription Factor,a411d28c6c6fa91b
+493,Transcription Factor,71bc160c6f26495c
+494,Transcription Factor,9ef761b26d971d17
+495,Transcription Factor,b01309fa1249fcf5
+496,Transcription Factor,bdbfafe530aafe76
+497,Transcription Factor,37c13799c12ce34d
+498,Transcription Factor,6cef7f87d482b413
+499,Transcription Factor,cc18ce433e969686
+500,Transcription Factor,89c7714ed3f625b3
+501,G Protein Coupled,c087c4422d20a47b
+502,G Protein Coupled,a8a063636e11832c
+503,G Protein Coupled,93ff3aad4d4f6988
+504,G Protein Coupled,ae58910ee801adc7
+505,Transcription Factor,67f09714f3da5cb6
+506,Transcription Factor,67f09714f3da5cb6
+507,Transcription Factor,fdda682f80b4d945
+508,Synthetase,4dcc2231a63cac0c
+509,Synthetase,a2759a921349eed1
+510,Synthetase,f5cbf3323a0b7f08
+511,Synthetase,74a71a28b62b52fa
+512,Synthetase,a2759a921349eed1
+513,Synthetase,f5cbf3323a0b7f08
+514,Synthetase,59dda9292e379ef9
+515,Synthetase,f5cbf3323a0b7f08
+516,G Protein Coupled,2429d471c19be9ce
+517,Synthetase,b462c7138188279a
+518,Synthetase,7b0e53fb6e365c03
+519,Synthetase,fac556c54de21c1a
+520,Synthetase,3aaf499d0becf65e
+521,Synthetase,2af20142aefbb4d8
+522,Synthetase,78fd6a03fd6b1ea5
+523,Synthetase,9dbe2546d3a1a681
+524,Synthetase,d1ef22bf4f9601c8
+525,Synthetase,960040dc1218c6fa
+526,Synthetase,4f8dfb24e7f482bc
+527,Synthase,33bf46e0a4c8c681
+528,Synthase,15cb477add12b1c5
+529,Synthase,a809b3b85194fc08
+530,Synthase,2e555cf635a4837c
+531,Synthase,357253d8a5e857e1
+532,Synthase,efe67eab2d4feca7
+533,Synthase,9ce000c01a5a4d50
+534,Transcription Factor,71a31afd26ce63ce
+535,Transcription Factor,71a31afd26ce63ce
+536,Synthase,aee2d91a7c602e52
+537,Synthase,aee2d91a7c602e52
+538,Synthase,c2e8d9664f6e1379
+539,Synthase,cf3e78aac9d025da
+540,Synthase,4d503855e2aeaebf
+541,Synthase,7fe10cb833305877
+542,Synthase,52a8cf866183e856
+543,Synthase,0c8d10ae0b0a308c
+544,Synthase,f507d1a63558780d
+545,Synthase,6951d9cde0ce387e
+546,Synthetase,69cee613ea8171d0
+547,Synthetase,0d799fd46877f369
+548,Synthetase,789ef4052194e9d6
+549,Synthetase,cf3b86c1e8922546
+550,Synthetase,6fc2790416d88c3a
+551,Synthetase,1422389748918138
+552,Synthetase,f5682006ab3a09f4
+553,Synthetase,ff0a117564b8a9e7
+554,Synthetase,c7a8b6a5da47e267
+555,G Protein Coupled,251a376c410c3689
+556,Synthase,d7903c9dd3ce4cb5
+557,Synthase,eb29f2be630e6179
+558,Synthase,434d0ed2a096febf
+559,Synthase,4bcf21aa538e2db6
+560,Synthase,343060eaefa4fdd6
+561,Synthase,e370fed9aaf95a4b
+562,Synthase,eb29f2be630e6179
+563,Tyrosine Kinase,53796d2d81b55e33
+564,Tyrosine Kinase,3e47d6a0210cbb54
+565,Tyrosine Kinase,32d74215d480286a
+566,Tyrosine Kinase,386fe77743a2ca28
+567,Tyrosine Kinase,a6b7edbb1ce4afba
+568,Transcription Factor,f548c450363b26aa
+569,Transcription Factor,82161f8f6909aa65
+570,Transcription Factor,b87e8e55944155c7
+571,Transcription Factor,dc21391f40640fca
+572,Transcription Factor,4c7fa8fb0a9ab33d
+573,Synthase,8b054b7de36c69a4
+574,Synthase,d9f9e3f87f3dd5c1
+575,Synthase,e4a0c48b773dda11
+576,Synthase,5759baaf553e23af
+577,Synthase,7232bd5e04941899
+578,Synthase,7663eb3533d1c20c
+579,Synthase,7663eb3533d1c20c
+580,Synthase,51fbf3837e9bf572
+581,Tyrosine Kinase,9e7e2d871e80977d
+582,Tyrosine Kinase,60d34100ffcb722a
+583,Tyrosine Kinase,91b741c8022036fa
+584,Tyrosine Kinase,1d223cfbba8d4c91
+585,Tyrosine Kinase,ef8144bc4ae913eb
+586,Tyrosine Kinase,17a625abd7d6c282
+587,Tyrosine Kinase,f1a253ce3286dc10
+588,Tyrosine Kinase,04c93b94214988db
+589,Synthase,17b9b39f4c133937
+590,Synthase,7162562da3e46689
+591,Synthase,73649cecf4551e77
+592,Synthase,8f9c95d3a8e80e26
+593,Synthase,8f9c95d3a8e80e26
+594,Synthase,26889d73f0b19a20
+595,Synthase,6217f789d5479834
+596,Synthase,bd9f996b012a923a
+597,Synthase,17b9b39f4c133937
+598,Ion Channel,374c3f6551af627e
+599,Ion Channel,a387dd7c51976ba5
+600,Ion Channel,2e27f161e83f5e69
+601,Ion Channel,477016f3bc34cf47
+602,Ion Channel,d459472b8dec6be7
+603,Ion Channel,f8a4f0a42595ac14
+604,Ion Channel,adb40753614178c0
+605,Transcription Factor,8e5ed41a5e66ad4e
+606,Transcription Factor,8e5ed41a5e66ad4e
+607,Transcription Factor,8e5ed41a5e66ad4e
+608,Tyrosine Kinase,e5faa75f4bda4c9d
+609,Tyrosine Kinase,e3bf0f20bf855a76
+610,Tyrosine Kinase,d9ed65d53b86d9b1
+611,Tyrosine Kinase,65922caaee635343
+612,Tyrosine Kinase,63bd3fb13c362170
+613,Tyrosine Kinase,e5faa75f4bda4c9d
+614,Tyrosine Kinase,394d43e2dff97d9d
+615,Tyrosine Kinase,17585dd4ea7a91c5
+616,Tyrosine Kinase,d202e07f3f932359
+617,Tyrosine Kinase,f32c1a1c39b8bab4
+618,Transcription Factor,93632b32772240b7
+619,Transcription Factor,a454003d2f86a140
+620,Transcription Factor,93632b32772240b7
+621,Transcription Factor,41441a184b088628
+622,Transcription Factor,994e5ce0f32fbf64
+623,Transcription Factor,8d2c64a9c266635a
+624,G Protein Coupled,b30610578ce748be
+625,G Protein Coupled,b30610578ce748be
+626,G Protein Coupled,b30610578ce748be
+627,G Protein Coupled,07d382b5db36fed6
+628,Synthetase,975f61c92f79c477
+629,Synthetase,c87f67f82a2fe1e6
+630,Synthetase,ce4dc30e149ab673
+631,Synthetase,71bc79e634d0e6ff
+632,Synthetase,0140787a16fb84cd
+633,Synthetase,d0416f59419af966
+634,Synthetase,f4fc41492a987938
+635,Synthetase,6964a37e3eb0433b
+636,Synthetase,5d0b4b2f4707fcb8
+637,Tyrosine Phosphatase,4f30d44513c9cfb6
+638,Tyrosine Phosphatase,3edc3e161dafc7f1
+639,Tyrosine Phosphatase,6adfa0be90c1e770
+640,Tyrosine Phosphatase,7c681795e2023d87
+641,Tyrosine Phosphatase,81f15d3555b2c0d5
+642,Tyrosine Phosphatase,e5d683613f521711
+643,Tyrosine Phosphatase,e5d683613f521711
+644,Transcription Factor,e5599e3c362a1a91
+645,Transcription Factor,1c1671d37c88a530
+646,Transcription Factor,42699c471219cfb3
+647,Synthase,d638dc63d19a403a
+648,Synthase,f7bd7cd78b62c02f
+649,Synthase,9894ef67d72b4350
+650,Synthase,2129cbb11ebca6da
+651,Synthase,860dd4ac495df8ef
+652,Synthase,4a1a573160826464
+653,Synthase,23f0bf58ccb90c54
+654,Transcription Factor,7968a3a4a6d9c335
+655,Transcription Factor,aee7e72670f18ef7
+656,Transcription Factor,5451e90289f2269b
+657,Transcription Factor,9d365130fa3fd288
+658,Transcription Factor,aee7e72670f18ef7
+659,Transcription Factor,98a1d8347e90c8b3
+660,Transcription Factor,191319d4ed2ea303
+661,Transcription Factor,c059e06ad6e8c40a
+662,Transcription Factor,5ba9d1ae5b386468
+663,Transcription Factor,c3e92dbd31ab6d9e
+664,Transcription Factor,de6063d7660e9c33
+665,Transcription Factor,51328777eff8a7e5
+666,Transcription Factor,d98d3ae607a38351
+667,Transcription Factor,e485bdc3cd0c755c
+668,Transcription Factor,bdb5a437e3c3fd3f
+669,Tyrosine Kinase,5591e63dd37ad76e
+670,Transcription Factor,ec28222c56d3b614
+671,Transcription Factor,53631824baceeb2e
+672,Transcription Factor,f40df25c0c37b803
+673,Transcription Factor,3ffc78b51ec6babe
+674,Transcription Factor,3ffc78b51ec6babe
+675,Transcription Factor,ac342e54c7dfffe0
+676,Transcription Factor,1b7f523c72ca2b58
+677,Transcription Factor,ac342e54c7dfffe0
+678,Transcription Factor,afe9ea3107c8ed64
+679,Transcription Factor,f8bce473d95ac2f5
+680,Transcription Factor,22dd9823b84aaa67
+681,Transcription Factor,4e65057460d12b40
+682,G Protein Coupled,2429d471c19be9ce
+683,Synthase,e8694773cd898044
+684,Synthase,f95402269ddfbf01
+685,Synthase,afcc15f856af18be
+686,Transcription Factor,5928b529a0689594
+687,Transcription Factor,5493d590126aa288
+688,Transcription Factor,f9f61c366793f702
+689,Transcription Factor,5063fe3645d7149b
+690,Transcription Factor,5928b529a0689594
+691,Transcription Factor,71da5c0487ed3add
+692,Synthetase,c46a7a488a7d2a46
+693,Synthetase,3ace4b0e69c2793f
+694,Synthetase,c46a7a488a7d2a46
+695,Synthetase,3ace4b0e69c2793f
+696,Synthetase,c46a7a488a7d2a46
+697,Synthetase,3ace4b0e69c2793f
+698,Synthetase,58c870abf324a148
+699,Synthetase,31abb52aa79b5e99
+700,Synthetase,5421e0e2c41adeda
+701,Synthetase,5925f46f0dc86a2e
+702,Synthetase,8b7e8069671ec1ac
+703,Synthetase,e61b96798e556ddd
+704,Synthetase,b74d360cbcc339b9
+705,Synthetase,57b355c80150d308
+706,Synthetase,39381197cd08b347
+707,Synthetase,4caad07e4a941ac0
+708,Synthetase,03831fcf8cd332cc
+709,Synthetase,7b56be95f37a2315
+710,Synthetase,7e69e38a0f60bcfd
+711,Synthetase,d2d3eb56c89171a0
+712,Synthetase,0581962ee0a3bea0
+713,Synthetase,3cb08fe8a7ded0c5
+714,Synthetase,f6669a680b782b85
+715,Synthetase,225630509ad4e8a3
+716,Synthetase,8a971bb84887f83a
+717,Synthetase,0212c6cf3bb57661
+718,Synthetase,746e8a53265eee94
+719,Synthetase,71619511b04f0e7c
+720,Synthetase,ddba234f8de3df1d
+721,Synthetase,2b9be3ecbfbca52f
+722,Synthetase,89789bd69fe4a7fc
+723,Synthetase,9b0284cbd0028342
+724,Synthetase,6cdd73831d9b5419
+725,Synthetase,225630509ad4e8a3
+726,G Protein Coupled,f4206df8df8bc3f4
+727,Transcription Factor,29e9568f09535a63
+728,Transcription Factor,4cb2d5683304627a
+729,Transcription Factor,69a4fe4ef5a2ac48
+730,Transcription Factor,441730ed50e8f42d
+731,Transcription Factor,a40d159767ef3162
+732,Transcription Factor,875acaf36ae83403
+733,Transcription Factor,91a19f2fc2dda3f4
+734,G Protein Coupled,a0b311fc76105ab8
+735,Transcription Factor,01da9b33bd55f2b8
+736,Transcription Factor,dd358522f32fa109
+737,Transcription Factor,fdf7019fc28eb039
+738,Transcription Factor,52712f985450ced1
+739,Transcription Factor,fdf7019fc28eb039
+740,Transcription Factor,f9a04cf344289367
+741,Transcription Factor,80a93213474eacaa
+742,Transcription Factor,dd358522f32fa109
+743,Transcription Factor,80a93213474eacaa
+744,Transcription Factor,fc6e8fb1b9034309
+745,Transcription Factor,0c828d72fb6caf7e
+746,Transcription Factor,80a93213474eacaa
+747,Transcription Factor,fc6e8fb1b9034309
+748,Transcription Factor,485dd5ac854010a3
+749,Transcription Factor,fc6e8fb1b9034309
+750,Transcription Factor,faba5a9da4466310
+751,Transcription Factor,9dc1fe138cdbe78e
+752,Transcription Factor,8286b8a83ce4ea4a
+753,Transcription Factor,6c755d8f6236d140
+754,Tyrosine Phosphatase,6c619edf3b07e825
+755,Tyrosine Phosphatase,c3cee6ff5deaac13
+756,Tyrosine Phosphatase,1c524f0dfc869d6b
+757,Tyrosine Phosphatase,e37fe4e29a1ee2c5
+758,Tyrosine Phosphatase,15ea284f80cfbcf4
+759,Tyrosine Phosphatase,78cb194e582b1573
+760,Tyrosine Phosphatase,6c619edf3b07e825
+761,Tyrosine Phosphatase,713929666392a9f5
+762,Tyrosine Phosphatase,342b1512dc80dae1
+763,Tyrosine Phosphatase,78f8aab8e0d6d426
+764,Tyrosine Phosphatase,6c619edf3b07e825
+765,Tyrosine Phosphatase,d832b1116a33abe7
+766,G Protein Coupled,092e957bd731dcc8
+767,G Protein Coupled,0c37741de45822ef
+768,Tyrosine Kinase,d992756077251078
+769,Tyrosine Kinase,cea688ec8fff7113
+770,Tyrosine Kinase,2f6ea5c88c071f29
+771,Tyrosine Kinase,877d8a5f537f05f5
+772,Tyrosine Kinase,107cefa548900425
+773,Tyrosine Kinase,dfa348bdd9b10f06
+774,Tyrosine Kinase,d210a385b5045753
+775,Tyrosine Kinase,4d7f35aa48bd0376
+776,Tyrosine Kinase,5ac8d6ed4305c989
+777,Ion Channel,372eaea2fb8c8334
+778,Ion Channel,d0cf95ea53add7e4
+779,Ion Channel,49738aa189f49bb6
+780,Tyrosine Kinase,a9d8ec3757c8aab6
+781,Tyrosine Kinase,fe2b759d23d2b8b0
+782,Tyrosine Kinase,2acfd770e21ea4ad
+783,Tyrosine Kinase,fe2b759d23d2b8b0
+784,Tyrosine Kinase,a9d8ec3757c8aab6
+785,Tyrosine Kinase,51105ddb25555ac9
+786,Tyrosine Kinase,6ec315d2ce4950f2
+787,Tyrosine Kinase,b8f394a501e39afd
+788,Tyrosine Kinase,f8ecba7821d3ea5c
+789,Tyrosine Kinase,5e6068280b32fbcf
+790,Tyrosine Kinase,cf276fba69fcc1ee
+791,Tyrosine Kinase,0936c4b79ceda928
+792,Tyrosine Kinase,e469d65d417683ee
+793,Tyrosine Kinase,5f776689831ed8ef
+794,Tyrosine Kinase,4ed2c7c6ca42707d
+795,Tyrosine Kinase,c97255bf8819d024
+796,Tyrosine Kinase,c812a718dee4e819
+797,Tyrosine Kinase,d89934c84e9f673b
+798,Tyrosine Kinase,a9d8ec3757c8aab6
+799,Transcription Factor,b4a809e008e47086
+800,Transcription Factor,b4a809e008e47086
+801,Transcription Factor,b4a809e008e47086
+802,Transcription Factor,7e5f155063268523
+803,Transcription Factor,b4a809e008e47086
+804,Transcription Factor,7e5f155063268523
+805,Transcription Factor,667eedf047e9b341
+806,Tyrosine Kinase,823fb9f5552cdbf5
+807,Tyrosine Kinase,032ad11095e012c1
+808,Tyrosine Kinase,4c0631a720b43221
+809,Tyrosine Kinase,43a8d9a775179f6c
+810,Tyrosine Kinase,aade9c61afdfbe63
+811,Tyrosine Kinase,7b7456a6cb0ddb75
+812,Tyrosine Kinase,0e593ca9fb9817e0
+813,Tyrosine Kinase,be8a5a101cd33a8a
+814,Tyrosine Kinase,bd57dce9aa140b12
+815,Tyrosine Kinase,7b7456a6cb0ddb75
+816,Tyrosine Kinase,5fcf65db834e3696
+817,Tyrosine Kinase,630ef4b5e4052cf6
+818,Tyrosine Kinase,83ec868283fa1b9b
+819,Tyrosine Kinase,b87c02bfe82f01ec
+820,Tyrosine Kinase,bd57dce9aa140b12
+821,Tyrosine Kinase,4466ef70c284de21
+822,Tyrosine Kinase,a0c178eb4144a69b
+823,Tyrosine Kinase,fbbff195be108ea4
+824,Tyrosine Kinase,7a708af03af91d22
+825,Tyrosine Kinase,725f6f9535a24fd1
+826,Tyrosine Kinase,a6509f41c4133eba
+827,Tyrosine Kinase,fb174393b6002b2d
+828,Tyrosine Kinase,d183fc06981ab450
+829,Tyrosine Kinase,2e61a338f3460f84
+830,Tyrosine Kinase,8eea1b88afdf7264
+831,Tyrosine Kinase,43bfc58466099d33
+832,Tyrosine Kinase,16f5c20c9fd2db83
+833,Tyrosine Kinase,cda5de024a80382f
+834,Tyrosine Kinase,3aca9f8e3cd34302
+835,Tyrosine Kinase,950bd092925223e4
+836,Tyrosine Kinase,b87c02bfe82f01ec
+837,Tyrosine Kinase,b87c02bfe82f01ec
+838,Tyrosine Kinase,df31d365cf299277
+839,Tyrosine Kinase,17db97faf16988b1
+840,Tyrosine Kinase,509337d72807414e
+841,Tyrosine Kinase,509337d72807414e
+842,Tyrosine Kinase,7087d8d22ea4fd6b
+843,Tyrosine Kinase,825e0fb061103e9a
+844,Tyrosine Kinase,6c4ebf42743ff993
+845,Tyrosine Kinase,253853b31ffa1152
+846,Tyrosine Kinase,08e1588d66ce92f5
+847,Tyrosine Kinase,bc1ad48602adce08
+848,Tyrosine Kinase,b9af232557263108
+849,Tyrosine Kinase,95398764e5e9a789
+850,Tyrosine Kinase,f83352be4619bd55
+851,Tyrosine Kinase,3ff030a28ca9add1
+852,Synthetase,95bf3bbe00670cca
+853,Synthetase,60384eff8adae98f
+854,Synthetase,086cb937336e071e
+855,Synthase,1ee73bca0b543b02
+856,Synthase,bebd90f0e5154c3b
+857,Synthase,385c2bd82430453d
+858,Synthase,026092c06ba57510
+859,Synthase,942191be3d1c81e3
+860,Tyrosine Kinase,c8bab2d59c72ed83
+861,Tyrosine Kinase,823310895b7dbac6
+862,Tyrosine Kinase,7cd80b79c38693ca
+863,Tyrosine Kinase,c3f72ba530395495
+864,Tyrosine Kinase,981ea7b48cdb0242
+865,Tyrosine Kinase,c2df4ba664ca52ad
+866,Tyrosine Kinase,bb4fa130b43c3b93
+867,Tyrosine Kinase,038f67c852ed905b
+868,Tyrosine Kinase,a8e3ea100a3c9776
+869,Tyrosine Kinase,9c2e40919e9a1c57
+870,Tyrosine Kinase,9bcfdd88ce0df71d
+871,Tyrosine Kinase,c8bab2d59c72ed83
+872,Tyrosine Kinase,88e0250e569786cc
+873,Transcription Factor,78a57c87e10ed41b
+874,Transcription Factor,07bc59fa40bf8a34
+875,Transcription Factor,11dbca9009f7de6a
+876,Transcription Factor,cad87f01832353ce
+877,Tyrosine Phosphatase,cc4ddef678db1492
+878,Tyrosine Phosphatase,f98e348aa41ad960
+879,Tyrosine Phosphatase,365b6d38e8becfa5
+880,Tyrosine Phosphatase,94994cdc0b4f87ca
+881,Synthase,604aa435026e8f4b
+882,Synthase,6c7177e879e9ea3a
+883,Synthase,42750f713c1f5c7e
+884,Synthase,535de0a0e952db03
+885,Synthase,535de0a0e952db03
+886,Ion Channel,cc9e15729b2c5f39
+887,Ion Channel,bf7e62e774c6b8d7
+888,Ion Channel,ce6eb1ebe0095994
+889,Transcription Factor,7240a2f6314e8935
+890,Transcription Factor,7240a2f6314e8935
+891,Transcription Factor,14edbb8aaf801bc7
+892,Transcription Factor,14edbb8aaf801bc7
+893,Transcription Factor,f3cfbdb913f5867d
+894,Transcription Factor,c3467e7cbffd70c4
+895,Transcription Factor,772dd83d4bdc9452
+896,G Protein Coupled,c8e4a51d7b79811c
+897,G Protein Coupled,f595e4c1f84e8c1b
+898,G Protein Coupled,9ebd703367165955
+899,G Protein Coupled,07066620d53571cf
+900,G Protein Coupled,d34cb0656f2a7c37
+901,G Protein Coupled,75302c36c6f81111
+902,G Protein Coupled,09830c9bdf4fc55b
+903,G Protein Coupled,f51bbbd963526032
+904,G Protein Coupled,32decfcd534d3a31
+905,G Protein Coupled,9111a6c6a0f857a2
+906,Transcription Factor,f7f75902b0e5013d
+907,Synthetase,bcd86b38714391ec
+908,Synthase,df773621e2455cce
+909,Synthase,df773621e2455cce
+910,Synthase,df773621e2455cce
+911,Synthase,df773621e2455cce
+912,Synthase,6a9fbb5ae66ddfe5
+913,Synthase,14e72522af85d6ae
+914,Synthase,199ba4b59a65791e
+915,Synthase,199ba4b59a65791e
+916,Synthase,199ba4b59a65791e
+917,Synthase,930af20333cbfe9a
+918,Synthase,199ba4b59a65791e
+919,Synthetase,37dbaf51f8ff7052
+920,Synthetase,050003cb71358be8
+921,Synthetase,a242a0f086d99aee
+922,Synthetase,d4e5cb03077d6306
+923,Synthetase,f2998260539aee69
+924,Synthetase,f0d12bb6aaf608be
+925,Synthetase,dc403adb7416734b
+926,Synthetase,aa872c05bcd6bffb
+927,Synthase,b1afd73b7e5f5fa0
+928,Transcription Factor,0d44fe971131095b
+929,Transcription Factor,0d44fe971131095b
+930,Transcription Factor,869dad79059f49f2
+931,Transcription Factor,8d98fb516b5de3cf
+932,Transcription Factor,b8584d0bad21d121
+933,Transcription Factor,379f4fc08233d097
+934,Transcription Factor,b6ecadfcb967ceeb
+935,Transcription Factor,d3b87830d13afeb0
+936,G Protein Coupled,4d30393653997c0f
+937,G Protein Coupled,4d30393653997c0f
+938,G Protein Coupled,9ad67052b11dded4
+939,G Protein Coupled,3f747613f1d8f519
+940,G Protein Coupled,3c3228f40bd175bf
+941,G Protein Coupled,ae678226c3c85e79
+942,G Protein Coupled,1d10942716ed1c2a
+943,G Protein Coupled,a09b7d639456581a
+944,G Protein Coupled,4d30393653997c0f
+945,G Protein Coupled,4d30393653997c0f
+946,G Protein Coupled,7a0187752766daa3
+947,G Protein Coupled,4903c03292bf72f0
+948,G Protein Coupled,eab1e4a5ed56d88c
+949,G Protein Coupled,4aafcb20e2a7e1f5
+950,G Protein Coupled,f799170a935f01f0
+951,Transcription Factor,0eb4eb59976dad5e
+952,Transcription Factor,ab521526d0ef060e
+953,Transcription Factor,e4f314be37990245
+954,Transcription Factor,243e200494836e4b
+955,Transcription Factor,be7b5bed2ee06a4f
+956,Synthetase,2ab1b8955210ffaf
+957,Synthetase,2ab1b8955210ffaf
+958,Synthetase,1789911fa8f4f62a
+959,Synthetase,7f756e3be631f56e
+960,Synthetase,e7a7e2a347f2649f
+961,Transcription Factor,f46b787f9aeb3528
+962,Transcription Factor,ed768e90c4d123ed
+963,Transcription Factor,feaa884b9f58d7fa
+964,Transcription Factor,a5245e97e70609bb
+965,Transcription Factor,d7c0ae8c80189fed
+966,Transcription Factor,b11c60ee20da12a7
+967,Transcription Factor,fc1c2de3a4d8b5d2
+968,Transcription Factor,d442fbef68275a4c
+969,Transcription Factor,5e1fa4420ab76b09
+970,Transcription Factor,b91222aa57d32fae
+971,Transcription Factor,8145d2dc8afd415a
+972,Transcription Factor,78a99380b5060746
+973,Synthetase,fbf5322429b83783
+974,Synthetase,bb967b1d938bcb2b
+975,Synthetase,5be9cd970a3a28fc
+976,Synthetase,49f8655302852e88
+977,Synthetase,ffa08f5eb2bbc85f
+978,Synthetase,9bb367d220de46ab
+979,Synthetase,f490bb20abce779f
+980,Synthetase,a8490cb4d793e04e
+981,Transcription Factor,3dc9779a7ee8f5a4
+982,Transcription Factor,2946ee539b7660b7
+983,Transcription Factor,a2506db8020284ad
+984,Transcription Factor,344a971c35d89ca0
+985,Transcription Factor,54fb5b7ecc79fdb4
+986,Transcription Factor,ca55a99bf7c5592c
+987,Transcription Factor,e52a9e89108ba9d4
+988,Transcription Factor,fcecbe958cd38943
+989,Transcription Factor,22fdbd08f96e8032
+990,Transcription Factor,b408cb9459be203f
+991,Transcription Factor,e52a9e89108ba9d4
+992,Transcription Factor,b9afc44e9a30baaa
+993,Transcription Factor,3821a7152fc355ca
+994,Transcription Factor,3821a7152fc355ca
+995,Transcription Factor,312598572611b1ca
+996,Tyrosine Kinase,9115dc912050458f
+997,Tyrosine Kinase,d7b675fa45f7ab77
+998,Tyrosine Kinase,312910e58c12c776
+999,Tyrosine Kinase,0c02b94cc78eda3f
+1000,Tyrosine Kinase,d24bbbdef180aa5a
+1001,Tyrosine Kinase,16330a243455eee8
+1002,Transcription Factor,cef631113ef032e4
+1003,Transcription Factor,014ff9bcbcf0d76d
+1004,Transcription Factor,a6bafe52ded173ef
+1005,Transcription Factor,69fb3ac187495887
+1006,Transcription Factor,801429223895e163
+1007,Transcription Factor,68d1297da51e796e
+1008,Transcription Factor,9dcbe59c96a359e6
+1009,Transcription Factor,7dd09e3b53869f71
+1010,Transcription Factor,c5fc83e611fd1b13
+1011,Transcription Factor,6c94c04f63324fbb
+1012,Transcription Factor,db4db965af120c06
+1013,Transcription Factor,58ef02433da38cff
+1014,Transcription Factor,39ba09dd5225f20b
+1015,Transcription Factor,c4d14ade2c39bbc3
+1016,Transcription Factor,db19615f2afaa987
+1017,Transcription Factor,1b1a90186b158722
+1018,Transcription Factor,5b851fa1665d7f80
+1019,Transcription Factor,6fd84ea231535aba
+1020,Transcription Factor,01ee23f94eec315e
+1021,Transcription Factor,17c5c12d29b3c5c5
+1022,Transcription Factor,dd4a6837d09383db
+1023,Transcription Factor,801429223895e163
+1024,Transcription Factor,0efafa6dbfb18b95
+1025,Transcription Factor,58ef02433da38cff
+1026,Transcription Factor,0392155076239f05
+1027,Transcription Factor,f0e9c5b764372272
+1028,Transcription Factor,a6bafe52ded173ef
+1029,Transcription Factor,27d43e2e921219f8
+1030,Transcription Factor,833ee196e3dfa979
+1031,Transcription Factor,69fb3ac187495887
+1032,Transcription Factor,4d06159d9f9128d7
+1033,Transcription Factor,db19615f2afaa987
+1034,Transcription Factor,feee35818763acba
+1035,Transcription Factor,801429223895e163
+1036,Transcription Factor,69fb3ac187495887
+1037,Transcription Factor,45352f1d12f944e5
+1038,Transcription Factor,b99201f738d2a622
+1039,Transcription Factor,d20a0c9e3b66320b
+1040,Transcription Factor,c78b33c9cf6a99d8
+1041,Transcription Factor,2139925f753e8a7a
+1042,G Protein Coupled,e4ccd2ca33083837
+1043,G Protein Coupled,e4ccd2ca33083837
+1044,G Protein Coupled,84fd5adefe8df246
+1045,Synthase,73a5ccedd42c7108
+1046,Synthase,3357b09cfef07b27
+1047,Synthase,3357b09cfef07b27
+1048,Synthase,850d904d2fc052ef
+1049,Synthase,5edd7c6cc1fb5629
+1050,Transcription Factor,dc3cc05111d1d3a1
+1051,Transcription Factor,0c469c2d9934555e
+1052,Transcription Factor,e52d61bf3d9013ec
+1053,Transcription Factor,a49d661b0665007d
+1054,Transcription Factor,1a259bb105c47d5e
+1055,Transcription Factor,3773259e1f8a9b44
+1056,Transcription Factor,a6f2d0fbedc559b5
+1057,Transcription Factor,1a259bb105c47d5e
+1058,Transcription Factor,3773259e1f8a9b44
+1059,Transcription Factor,1a259bb105c47d5e
+1060,Transcription Factor,1a259bb105c47d5e
+1061,Transcription Factor,3773259e1f8a9b44
+1062,Transcription Factor,ac4293cb336b2223
+1063,Transcription Factor,ca9b8f0044dd78d0
+1064,Transcription Factor,9b30a02499b0c944
+1065,Synthase,61dfc0e4e8df9919
+1066,Synthase,61dfc0e4e8df9919
+1067,Synthase,61dfc0e4e8df9919
+1068,Synthase,9c62fb7737ec29c4
+1069,Synthase,a9a997b48dcd4227
+1070,Synthetase,3198ab8b1a9e1d15
+1071,Synthetase,6285aa13d1e8c5dc
+1072,Synthetase,5def6fcef51ab23e
+1073,Synthetase,d0033a9ba5811f22
+1074,Synthetase,aa18241ec4e87f60
+1075,Synthetase,044a8f16e79c7299
+1076,G Protein Coupled,cc3ce7abb48a81d8
+1077,G Protein Coupled,ef523f1fb3508920
+1078,Transcription Factor,0ab3a941e93528f1
+1079,Transcription Factor,97c7b557354ebe72
+1080,Transcription Factor,99530a2776b58f9f
+1081,Transcription Factor,0ab3a941e93528f1
+1082,Transcription Factor,bd62c513b1dbc406
+1083,Transcription Factor,0ab3a941e93528f1
+1084,Transcription Factor,0ab3a941e93528f1
+1085,G Protein Coupled,8cc04045cdba80af
+1086,G Protein Coupled,8cc04045cdba80af
+1087,G Protein Coupled,8cc04045cdba80af
+1088,G Protein Coupled,8cc04045cdba80af
+1089,G Protein Coupled,8cc04045cdba80af
+1090,Transcription Factor,5d6d26bfb4648c58
+1091,Transcription Factor,5d6d26bfb4648c58
+1092,Transcription Factor,55e2b4ae01b6610d
+1093,G Protein Coupled,eb5338b0e54a2010
+1094,G Protein Coupled,f4050d050fafb865
+1095,G Protein Coupled,eb5338b0e54a2010
+1096,G Protein Coupled,eb5338b0e54a2010
+1097,G Protein Coupled,d406f265522bef06
+1098,G Protein Coupled,d406f265522bef06
+1099,Tyrosine Kinase,04329431e1847e67
+1100,Tyrosine Kinase,ef72aec0466296c4
+1101,Tyrosine Kinase,f2c00417cb3bd12b
+1102,Tyrosine Kinase,c71bed7f9b220493
+1103,Tyrosine Kinase,04329431e1847e67
+1104,Tyrosine Kinase,6f4cd2bc9b7a5494
+1105,Transcription Factor,ee963502038f30bf
+1106,Transcription Factor,5bceda46e542d0c7
+1107,Transcription Factor,e451fdcc1cc1d6c0
+1108,Transcription Factor,83c089f808204984
+1109,Transcription Factor,d0d7cbfe6067fc14
+1110,Synthetase,12c62c812e129100
+1111,Synthetase,480627f21af5a216
+1112,Synthetase,c98a65a738c2ba3f
+1113,Synthetase,824bfa91cd10313a
+1114,Synthetase,45df8295dd692225
+1115,Synthetase,4ae91c9538d468cd
+1116,Synthetase,8300e5a7de7b048c
+1117,Synthetase,ab3e5e5ec0249139
+1118,Synthetase,4d2b55468d6cc242
+1119,Synthetase,0fd9c13b11325c6e
+1120,Transcription Factor,a4c0b212cde326c3
+1121,Transcription Factor,42e8a2ee64e500e7
+1122,Transcription Factor,4853b518e2b6e38a
+1123,G Protein Coupled,2429d471c19be9ce
+1124,Synthase,9237641e90c1345f
+1125,Synthase,248f11c8c9629003
+1126,Synthase,4b843e7e70913a74
+1127,Synthase,d144723a1e10e8e3
+1128,Transcription Factor,302665cb4150f0cd
+1129,Transcription Factor,3415884bc9335d67
+1130,Synthetase,08fc03be51d8f995
+1131,Synthetase,1903bc7fc90d279a
+1132,Synthetase,74772aee194980da
+1133,Synthetase,1903bc7fc90d279a
+1134,Synthetase,0147ac28061267bc
+1135,Synthetase,ce1e18db02593a3b
+1136,Synthetase,1903bc7fc90d279a
+1137,Synthetase,23fd023336151dc0
+1138,Synthetase,12651573ac16014c
+1139,Synthetase,22b51113792d8dbe
+1140,Synthetase,08fc03be51d8f995
+1141,Tyrosine Kinase,2a9741ff525324cb
+1142,Tyrosine Kinase,b4e935d6964ad892
+1143,Tyrosine Kinase,1594438557f304e0
+1144,Tyrosine Kinase,17952c637a787c1b
+1145,Tyrosine Kinase,dde92a660f9158fe
+1146,Tyrosine Kinase,1594438557f304e0
+1147,Synthase,adade0ea9c1cf2de
+1148,Synthase,5293db06b4fb56c0
+1149,Synthase,3ac4dffaf657aa69
+1150,Synthase,90129c1c65930ddb
+1151,Synthase,7e3383edfb801bb3
+1152,Synthase,c7adb0873c850f25
+1153,Synthase,73c519550b761a60
+1154,Synthase,15692046e5dd0ceb
+1155,Synthase,023f186add1c4735
+1156,Synthase,ec5a65ff409d1bd5
+1157,Synthase,a0275df4ac172b0a
+1158,Synthase,d64070ca5fd314a2
+1159,Synthase,a0bd0b49ec0a6f1c
+1160,Synthase,144e2fc529a911e9
+1161,Synthase,42f9e1d1775d4720
+1162,Synthase,5608987db8e58dcb
+1163,Synthetase,672325d9fb16cc62
+1164,Synthetase,95ed01de1ea1df15
+1165,Synthetase,2be8ce97132cc53b
+1166,Synthetase,95ed01de1ea1df15
+1167,Transcription Factor,2e989e81a88c55f8
+1168,Transcription Factor,e6769a13427983d3
+1169,Transcription Factor,07c08f3cb7f75cbb
+1170,Transcription Factor,2aaae0b276a95749
+1171,Transcription Factor,076286bab4be4adb
+1172,Transcription Factor,7c3f9960d38c0077
+1173,Transcription Factor,9011ead98d8f32d9
+1174,Transcription Factor,f703fd157c96a8fc
+1175,Transcription Factor,905c575457a6c4e8
+1176,Transcription Factor,b370f157d91cdc6d
+1177,Transcription Factor,e129aec876db5e3f
+1178,Transcription Factor,4f8c85ef70902f1b
+1179,Ion Channel,d9d19f3ee027ad8f
+1180,Ion Channel,035ddbb2cb701ad0
+1181,Ion Channel,ce5d2ef45d908ed6
+1182,Ion Channel,6b455b9e4c20d256
+1183,Ion Channel,d64fb3419b07ae54
+1184,Ion Channel,e7bd4db746fcb871
+1185,Ion Channel,306a59ce820ca7aa
+1186,Ion Channel,6a3447b25377d27b
+1187,Ion Channel,bab597070b5e0b5e
+1188,Ion Channel,e8612de9d675e674
+1189,Ion Channel,ab4469cde4209f2d
+1190,Ion Channel,656318076909cee8
+1191,G Protein Coupled,cd00bbc92187863b
+1192,Transcription Factor,92637a017b5a0826
+1193,Tyrosine Kinase,499fcc262e3a3d1b
+1194,Tyrosine Kinase,c2c4ff35dd606f97
+1195,Synthase,2ef7817933b2f71a
+1196,G Protein Coupled,5e3a3bd66dc6649f
+1197,G Protein Coupled,d7cd8a54d02068cc
+1198,G Protein Coupled,da8c5629ce1109f4
+1199,G Protein Coupled,342d04abdcb42e0d
+1200,G Protein Coupled,a62458fa79440c2d
+1201,G Protein Coupled,f24f3b81f3537bb2
+1202,G Protein Coupled,5d0328f33aee5705
+1203,G Protein Coupled,1f2529c8af2a0af5
+1204,G Protein Coupled,cc6340d29f0b9087
+1205,G Protein Coupled,4c9b5436756d0581
+1206,G Protein Coupled,32ad4413d1eaca0b
+1207,G Protein Coupled,ed7f7c13cab71fb0
+1208,G Protein Coupled,047a101ca50114b2
+1209,G Protein Coupled,f45a85f72cb6e646
+1210,G Protein Coupled,d312f40db756c080
+1211,G Protein Coupled,eac0546a5aa30ab8
+1212,G Protein Coupled,bab70e2972efc33d
+1213,Tyrosine Kinase,943c90e58f467d5c
+1214,Tyrosine Kinase,943c90e58f467d5c
+1215,Tyrosine Kinase,eb0da0b8ccdc9906
+1216,Tyrosine Kinase,eb0da0b8ccdc9906
+1217,Tyrosine Kinase,943c90e58f467d5c
+1218,Tyrosine Kinase,eb3c41f2a273d300
+1219,Tyrosine Kinase,022a6163ae322a5f
+1220,Tyrosine Kinase,7680b66d842bf024
+1221,Tyrosine Kinase,302bbc9c5f2baf95
+1222,Tyrosine Kinase,e1732846493a3cfa
+1223,Tyrosine Kinase,77cdebdb9f964196
+1224,Tyrosine Kinase,92e5aebf3d092010
+1225,Tyrosine Kinase,eb0da0b8ccdc9906
+1226,Tyrosine Kinase,679a8ba01efe9955
+1227,Tyrosine Kinase,01cdb6e0c800ad2b
+1228,Tyrosine Kinase,21a2506359254aea
+1229,Tyrosine Kinase,7e23525d39c8e100
+1230,Tyrosine Kinase,74cec9294930cb38
+1231,Tyrosine Kinase,8b9f8db0b2dee2d8
+1232,Tyrosine Kinase,5bc360a8cf2e5d9c
+1233,Tyrosine Kinase,283f4f10d515567b
+1234,Tyrosine Kinase,8a91d0b7ce838489
+1235,Tyrosine Kinase,2f4b0618f8e9b9fd
+1236,Tyrosine Kinase,0fc7040ffd1b6da4
+1237,Tyrosine Kinase,c9ea6d3a6387e0d6
+1238,Tyrosine Kinase,358da1c38bf4ba00
+1239,Tyrosine Kinase,9c8844cf102af254
+1240,Tyrosine Kinase,744c903b05785d0a
+1241,Synthetase,01e7b7b66debfafe
+1242,Synthetase,86d0fe390636fd55
+1243,Synthetase,b4dc19d45d0b4dab
+1244,Synthetase,affaff54cd6450a8
+1245,Synthetase,be2524c443a523a6
+1246,Synthetase,25ec961ebfd5b7ae
+1247,Synthetase,7bf5bf4a684ad55a
+1248,Transcription Factor,84607be05cfd7f8e
+1249,Transcription Factor,84607be05cfd7f8e
+1250,Transcription Factor,7e3e6ef1651012ea
+1251,Transcription Factor,feb3e1d018315332
+1252,Transcription Factor,225fc588c99416a9
+1253,Transcription Factor,171ae66b20135cbb
+1254,Transcription Factor,cff76d7d5ddf44de
+1255,Transcription Factor,131b8667823aab15
+1256,Transcription Factor,b6d759b9d45c51b6
+1257,Transcription Factor,a71814ad120e376d
+1258,Transcription Factor,c5329efe3dec7402
+1259,Transcription Factor,9997040edfc1fa27
+1260,Transcription Factor,e1dfc7be09dedcf9
+1261,Transcription Factor,483f56529b726329
+1262,Transcription Factor,f357be91b143a8f1
+1263,Transcription Factor,6a5c29a5454f7732
+1264,Transcription Factor,976d2b4c2d38e5a8
+1265,Transcription Factor,1061b0a3a0b087f7
+1266,Transcription Factor,dbdb88f9eeba8db1
+1267,Tyrosine Phosphatase,15c34b449c6a1b76
+1268,Tyrosine Phosphatase,19b5d933d94297a9
+1269,Tyrosine Phosphatase,15c34b449c6a1b76
+1270,Tyrosine Phosphatase,c7163533e6122ab9
+1271,Synthase,feca1357c6e3eb58
+1272,Synthase,2046aabf69f8ec2d
+1273,Synthetase,a46e005422628586
+1274,Synthetase,67c4898cb195d210
+1275,Synthetase,3221887c2844dd88
+1276,Ion Channel,3c9f5fd545a060fd
+1277,Ion Channel,7fbc9419b5f7610f
+1278,Ion Channel,1aecf577179b6e46
+1279,Ion Channel,aa905aba42918dad
+1280,Ion Channel,91942ecbca2d37a3
+1281,Ion Channel,184ef74d7f185d53
+1282,Ion Channel,f7bf2d715162339f
+1283,Ion Channel,4093dee387601426
+1284,Synthetase,8114cdddba475afe
+1285,Synthetase,ded7de2d57da896c
+1286,Synthetase,81b247e41809e831
+1287,Synthetase,029cabf9824474f4
+1288,Synthetase,c60f4f8877dfb1d6
+1289,Synthetase,2830cacde1a0b3a7
+1290,Synthetase,5284c5f6e89e0b1a
+1291,Synthetase,f1c71dc2cf56516d
+1292,Synthetase,ff455d0cf0a928d1
+1293,Synthetase,81aa939626fa2c78
+1294,Synthetase,ad334a0771f252f1
+1295,Synthetase,61c19fb33ce2969c
+1296,Synthetase,3fd462fc61fb9001
+1297,Synthetase,90786aabb3ccce45
+1298,Synthetase,a7538fbc2caf624c
+1299,Synthetase,7cfe5a4320e11557
+1300,Synthetase,a1f5d5a604816a75
+1301,G Protein Coupled,be5111bdfc7da4dd
+1302,G Protein Coupled,75257fedb8eb8f69
+1303,G Protein Coupled,c23e4e8ae1a406bc
+1304,G Protein Coupled,22cff18140d71f1b
+1305,G Protein Coupled,a32f1671f980b99d
+1306,G Protein Coupled,0489aa858093dfba
+1307,G Protein Coupled,251839d8f5119e24
+1308,G Protein Coupled,808a30b45586d48b
+1309,Tyrosine Kinase,e145e76ee02533e6
+1310,Tyrosine Kinase,af188b673ae87727
+1311,Tyrosine Kinase,216ecdd0094d4954
+1312,Synthase,59ca0d3152f94139
+1313,Synthase,cee443219401ca7c
+1314,Synthase,f43fc0e123326c06
+1315,Synthase,5938c34a59b5d48d
+1316,Synthase,151616af247cbe3f
+1317,Synthase,598922c263510112
+1318,Synthase,234a209befcbe8b1
+1319,Synthase,7ab04312895f45a9
+1320,Synthase,65c974fc14f43165
+1321,Tyrosine Kinase,bf0f0d465ccc3a75
+1322,Tyrosine Kinase,e094e9939911ee8a
+1323,Transcription Factor,67e6eb7f2f06f4be
+1324,Transcription Factor,9ce06e75e1c5f0a4
+1325,Transcription Factor,1461e107b14c10b2
+1326,Transcription Factor,93179ebe57001cf0
+1327,Transcription Factor,f4667640166d63bd
+1328,Transcription Factor,0433a1e0a894869b
+1329,Transcription Factor,f4927e4d89be6f01
+1330,Transcription Factor,fa0d0e2873ea8a86
+1331,Transcription Factor,4a0e5cbff115d5b3
+1332,Transcription Factor,7e9a2bdf23466752
+1333,Transcription Factor,06ff24d0fc31f265
+1334,Transcription Factor,205634daf37ec137
+1335,Transcription Factor,87397611cac29e8b
+1336,Transcription Factor,c2c7858dafae6987
+1337,Tyrosine Kinase,bc021dc3500913fb
+1338,Tyrosine Kinase,2b0dd40103b84f89
+1339,Synthase,e179ec2fb4f7c585
+1340,Synthase,55fc1ef12c50f7bc
+1341,G Protein Coupled,1330f1d8756531eb
+1342,G Protein Coupled,26814766d7c76b1f
+1343,G Protein Coupled,b600ca6462ab5183
+1344,Synthetase,98f549857808f5e3
+1345,Synthetase,abe4e8afd6d90eb2
+1346,Synthetase,e105e8b94da55fd2
+1347,Synthetase,ede0e4205e2731f4
+1348,Synthetase,2f3ce2b89a035fea
+1349,Synthetase,a6d0800689a2f9d0
+1350,Synthetase,ffbedf286d738119
+1351,Synthetase,d4d72394a5ea7259
+1352,Synthetase,81680eb639252eb7
+1353,Synthase,ed60ebef8509e7b4
+1354,Synthase,ad6566ec15552796
+1355,Synthase,ed60ebef8509e7b4
+1356,Synthase,dce95337823d1f44
+1357,Synthase,ed60ebef8509e7b4
+1358,Synthase,029ed70dcac9e79b
+1359,Tyrosine Kinase,5253d93f4300ab88
+1360,Tyrosine Kinase,5253d93f4300ab88
+1361,Tyrosine Kinase,27f88945925507f6
+1362,Tyrosine Kinase,ee42538b67f2250c
+1363,Tyrosine Kinase,5253d93f4300ab88
+1364,Tyrosine Kinase,ee42538b67f2250c
+1365,Tyrosine Kinase,d346d600d03471d5
+1366,Tyrosine Kinase,052dea7a47d86f23
+1367,Tyrosine Kinase,c1acc8b49955f18d
+1368,Tyrosine Kinase,e1732846493a3cfa
+1369,Tyrosine Kinase,e611f5de1759f7e9
+1370,Tyrosine Kinase,edd23cddda074f08
+1371,Tyrosine Kinase,e8a2d6406a31e25f
+1372,Tyrosine Kinase,ee42538b67f2250c
+1373,Tyrosine Kinase,29242ade492a8719
+1374,Tyrosine Kinase,539241ebc14b319a
+1375,Transcription Factor,f3f4582ef70f0830
+1376,Transcription Factor,ee89eca2b67f7676
+1377,Transcription Factor,f3f4582ef70f0830
+1378,Transcription Factor,75ceb745a1fdfa83
+1379,Synthetase,9f79fc81edbb241f
+1380,Synthetase,186d21625968ef74
+1381,Synthetase,23caaf14d4b00169
+1382,Synthetase,665f073b6da6a827
+1383,Synthetase,662cfd5ea75c00a0
+1384,Synthetase,2375b807c3296c9d
+1385,Synthetase,98ce0313f48506c7
+1386,Transcription Factor,fc22ae370b99bb18
+1387,Transcription Factor,735602f37b31d69c
+1388,Transcription Factor,06e5edaf0d74bcaf
+1389,Transcription Factor,220d9246cd80b27e
+1390,Transcription Factor,0ef40c209c44903e
+1391,Transcription Factor,9562a3433613af56
+1392,Transcription Factor,10a39505fcbed3ff
+1393,Transcription Factor,71e748db1aa2857c
+1394,Transcription Factor,0ef40c209c44903e
+1395,Transcription Factor,d1ffb7019d5f9de9
+1396,Transcription Factor,3fdfe4f5e1caebe3
+1397,Transcription Factor,6a98ecd29f34274a
+1398,Transcription Factor,32992641625950df
+1399,Transcription Factor,d43ca49126f89bf1
+1400,Transcription Factor,6a98ecd29f34274a
+1401,Transcription Factor,0ef40c209c44903e
+1402,Tyrosine Kinase,b5f8b605d682d3e2
+1403,Tyrosine Kinase,95ccbab7d575d5ec
+1404,Tyrosine Kinase,e9e077f5c56bcb72
+1405,Tyrosine Kinase,d0de47860e904195
+1406,Tyrosine Kinase,f6dc0d70a4405af1
+1407,Tyrosine Kinase,fc923e3d8d6398a5
+1408,Tyrosine Kinase,49e93f9efd33f583
+1409,Tyrosine Kinase,828d788e61b51b58
+1410,Tyrosine Kinase,fc3a4718bf637eb1
+1411,Tyrosine Kinase,94712ea29ce85039
+1412,Tyrosine Kinase,6ff97815a4b40483
+1413,Tyrosine Kinase,507c38107693c1d3
+1414,Ion Channel,8303ee687e753547
+1415,Ion Channel,3e8c232ec85d0cdb
+1416,Ion Channel,b716d75ab4fb5c0a
+1417,Ion Channel,e39314e6d5a987b9
+1418,Ion Channel,a26102ce019dc985
+1419,Ion Channel,8e89fd01b9317c2f
+1420,Ion Channel,a7eaf1aa7b9d0a9e
+1421,Ion Channel,3896f5f47ca02890
+1422,Ion Channel,fd6eccf8ca62955b
+1423,Ion Channel,0d1999902f9d188c
+1424,Ion Channel,549987dcbcbcf507
+1425,Ion Channel,c6d1d5f15a7088d8
+1426,Ion Channel,a7eaf1aa7b9d0a9e
+1427,Ion Channel,3896f5f47ca02890
+1428,Synthase,278ed1b5ba7e84b1
+1429,Synthase,f6725e849c40d5bc
+1430,Synthase,01b7787533bcf515
+1431,Synthase,01b7787533bcf515
+1432,Synthase,0333d00bfab6caae
+1433,Synthase,4c58217f4a06ac7b
+1434,Synthetase,ec9517267fc2c377
+1435,Synthetase,2736dbc65856ab53
+1436,Synthetase,5e32b91ac9bfe58b
+1437,Synthetase,85e46fd1845d6707
+1438,Synthetase,938adc3ebcddc706
+1439,Tyrosine Phosphatase,7587183c6ba4f10c
+1440,Tyrosine Phosphatase,47a35ded4c921c7e
+1441,Tyrosine Phosphatase,e08531e31e57a00a
+1442,Tyrosine Phosphatase,12ca6e1da17d4aae
+1443,Tyrosine Phosphatase,ab2b3d6f295c4a9c
+1444,Tyrosine Phosphatase,e08531e31e57a00a
+1445,Tyrosine Phosphatase,e08531e31e57a00a
+1446,Tyrosine Phosphatase,7587183c6ba4f10c
+1447,Transcription Factor,6c16f8830eabd042
+1448,Transcription Factor,da1060eeee6393f7
+1449,Transcription Factor,c32703dfba99ae80
+1450,Transcription Factor,920fd76f9a055527
+1451,Transcription Factor,2279b27c458f0e1d
+1452,Transcription Factor,89d422ba701dfd60
+1453,Transcription Factor,a3c39a172a067311
+1454,Transcription Factor,af08691aaf2ac41d
+1455,Transcription Factor,8b1bc7cef2d34aab
+1456,Transcription Factor,68cf9ef667c9e639
+1457,Transcription Factor,251f37d6fda7b6c1
+1458,Transcription Factor,6225554f4ca0d377
+1459,Transcription Factor,ad7c86eb312f317f
+1460,Transcription Factor,6c16f8830eabd042
+1461,Transcription Factor,fb676b04081cee3d
+1462,Transcription Factor,85b3d0474e72f14c
+1463,Transcription Factor,6f9f99aeaaa81dcf
+1464,Transcription Factor,eaf936361792f8ad
+1465,Transcription Factor,da1060eeee6393f7
+1466,Transcription Factor,325b517db008008f
+1467,Transcription Factor,532fdad7e2e903df
+1468,Transcription Factor,4e3feb2581cb3124
+1469,Transcription Factor,4e3feb2581cb3124
+1470,Transcription Factor,4e3feb2581cb3124
+1471,Transcription Factor,34a5fbfc00f9eef8
+1472,Transcription Factor,b607747f4f36051e
+1473,Transcription Factor,4eee7719580ad7a2
+1474,Transcription Factor,20f8900472816a9e
+1475,Transcription Factor,53b1c4ecee1915b1
+1476,Transcription Factor,281ff64dec759424
+1477,Transcription Factor,e4ab9d5b219aeea3
+1478,Transcription Factor,b1b7659675b416a7
+1479,G Protein Coupled,d5928ee3e8cd4150
+1480,Transcription Factor,7b34348dbca8293c
+1481,Transcription Factor,c311d3feaa47aeea
+1482,Transcription Factor,6c9ff89a033156a9
+1483,Transcription Factor,d012d34eb4b3a83b
+1484,Transcription Factor,7292493182075f31
+1485,Transcription Factor,a057b9026ff35710
+1486,Tyrosine Kinase,8f7848627ffa7d17
+1487,Tyrosine Kinase,569cbcb828f9bf12
+1488,Tyrosine Kinase,95f6258788da494a
+1489,Tyrosine Kinase,8a5f330dcf97a272
+1490,Tyrosine Kinase,0ca99c6572ee8da1
+1491,Tyrosine Kinase,8665789b2218cba8
+1492,Tyrosine Kinase,1b97d1c6de9d151b
+1493,Tyrosine Kinase,e153c877ca366c00
+1494,Synthase,a2745a15d36f5b9a
+1495,Synthase,37e94431292bfe09
+1496,Synthase,a2ec58f2d828a04a
+1497,Synthase,27066ce16ff06a47
+1498,Synthase,8672c365a9fa143a
+1499,Synthase,e582dff599357713
+1500,Synthase,1b7dd87c13dd21d6
+1501,Synthase,bfafe5429bac20b4
+1502,Synthase,b9d743a4536c5042
+1503,Synthase,fe87e5fa1195f605
+1504,Synthase,08337b3f37ecb78d
+1505,Synthase,95dbbafe3df0d7ac
+1506,Transcription Factor,82aec5d614eaf9da
+1507,Transcription Factor,c6100a2ff0251f27
+1508,Transcription Factor,968a637ae26d1aeb
+1509,Transcription Factor,ec377a6d4bcc95aa
+1510,Transcription Factor,443dce8624b270b6
+1511,Transcription Factor,2c97689e36dc16fb
+1512,Ion Channel,4496de3c93f0ecbf
+1513,Ion Channel,6d4df4d4b6f736bc
+1514,Ion Channel,30c0f42f86b56bd2
+1515,Ion Channel,6d4df4d4b6f736bc
+1516,Synthase,21525c31c80ca733
+1517,Synthase,81b729a61c74ca2b
+1518,Synthase,9e88d470a33852b7
+1519,Synthase,810aacd7970cfbfa
+1520,Synthase,af08121e5e900192
+1521,Synthase,94288f2f2d1687bb
+1522,Synthase,db381128e8cf4b50
+1523,Synthase,f6cc27660f3b213d
+1524,Synthase,dc0babc0e274e09b
+1525,Synthase,810aacd7970cfbfa
+1526,Synthase,2a468c38de145adf
+1527,Synthase,1c244fb66a2860c1
+1528,Synthase,5ebf1c5bdc394682
+1529,G Protein Coupled,97e170890ae71d4e
+1530,G Protein Coupled,7aecacedff79a81f
+1531,G Protein Coupled,bbc259763a55f6fd
+1532,Tyrosine Phosphatase,cb340202a994c2e5
+1533,Tyrosine Phosphatase,86e0b4dfdc24af3a
+1534,Synthase,cd1dda9fbf37c8ea
+1535,G Protein Coupled,c4b4904e1ad0b7df
+1536,G Protein Coupled,c4b4904e1ad0b7df
+1537,G Protein Coupled,c4b4904e1ad0b7df
+1538,Transcription Factor,7d2b9ac2d27380f3
+1539,Transcription Factor,1b8621c3ea75568d
+1540,Transcription Factor,162a823c12c35cb5
+1541,Transcription Factor,8644f8e89079964f
+1542,Transcription Factor,a6e9c5db46b183e1
+1543,Transcription Factor,1b8621c3ea75568d
+1544,Transcription Factor,91a6204c074a0340
+1545,Transcription Factor,6739cdac822e2426
+1546,Transcription Factor,15f4365a679b892a
+1547,Transcription Factor,2e546a0770f33467
+1548,Transcription Factor,1b8621c3ea75568d
+1549,Transcription Factor,b30afbf365f4c24b
+1550,Transcription Factor,1b8621c3ea75568d
+1551,Transcription Factor,cc23abc178a300c2
+1552,Transcription Factor,8e54b2c09bea596a
+1553,Transcription Factor,791783c63512218e
+1554,Transcription Factor,477a1764c02a3921
+1555,Transcription Factor,1959e6afc89e85a7
+1556,Transcription Factor,a935013b3e38d6b3
+1557,Synthase,1c1fe7b844ecb576
+1558,Synthase,3c09cf4ad4bfc811
+1559,Synthase,010ff3b6f6df684c
+1560,Synthase,010ff3b6f6df684c
+1561,Synthetase,fba11a27c2022a89
+1562,Synthetase,3a41bfae9439be03
+1563,Synthetase,982201cfb009086b
+1564,Synthetase,a949d00a475559e4
+1565,Synthetase,7be85bfd711c4091
+1566,Synthetase,f4b105c9e3030974
+1567,Tyrosine Phosphatase,3d6a016818379730
+1568,Tyrosine Phosphatase,0bdbcc7b74496984
+1569,Tyrosine Phosphatase,d620c26651c5a21e
+1570,Tyrosine Phosphatase,0bdbcc7b74496984
+1571,Tyrosine Phosphatase,3d6a016818379730
+1572,Tyrosine Kinase,25bd3da2db8f87fe
+1573,Tyrosine Kinase,d9b41304a96c9166
+1574,Tyrosine Kinase,56349b72cf7f6358
+1575,G Protein Coupled,412ae11afaeb6d99
+1576,Transcription Factor,8b9e02656a04fe69
+1577,Tyrosine Kinase,ea36f2527fe143e8
+1578,Tyrosine Kinase,d38601e88f9e9050
+1579,Tyrosine Kinase,60077a58c5803035
+1580,Tyrosine Kinase,60077a58c5803035
+1581,Tyrosine Kinase,5b502a000459454b
+1582,Tyrosine Kinase,5fbefc9b23783876
+1583,Transcription Factor,d3604feec18bc268
+1584,G Protein Coupled,aac7b4a6ec43cc41
+1585,G Protein Coupled,1cdb04404abd5096
+1586,G Protein Coupled,91a1353174b232a2
+1587,G Protein Coupled,e9c66d219fa7b85a
+1588,G Protein Coupled,be4d1f605ca24f18
+1589,G Protein Coupled,41d6b96b7c3dca43
+1590,G Protein Coupled,2c2a057e2c34c4a9
+1591,G Protein Coupled,bbeae83e17acb5ce
+1592,G Protein Coupled,29b4cee4caa01cc8
+1593,G Protein Coupled,2c2a057e2c34c4a9
+1594,Transcription Factor,5b1ffb8e8a3f2671
+1595,G Protein Coupled,882ce771c16b0e63
+1596,G Protein Coupled,0c796cb46bd49f26
+1597,G Protein Coupled,882ce771c16b0e63
+1598,Transcription Factor,f36c1f86794c486c
+1599,Transcription Factor,552459c73b8aef1f
+1600,Tyrosine Kinase,817ac04d5261cebc
+1601,Tyrosine Kinase,95a65f929db1f487
+1602,Tyrosine Kinase,95a65f929db1f487
+1603,Tyrosine Kinase,817ac04d5261cebc
+1604,Transcription Factor,c0739a1bfbdf0c17
+1605,Transcription Factor,c0739a1bfbdf0c17
+1606,Transcription Factor,c0739a1bfbdf0c17
+1607,Transcription Factor,387c693ff4978da5
+1608,Transcription Factor,a1fd2924eeb73c29
+1609,Transcription Factor,a1fd2924eeb73c29
+1610,Transcription Factor,4571d141cd827b7d
+1611,Transcription Factor,6e422087acbadf58
+1612,Tyrosine Kinase,32f2eea270f49222
+1613,Tyrosine Phosphatase,38b4bf1123ccde86
+1614,Tyrosine Phosphatase,aca4222aa2b63c89
+1615,Tyrosine Phosphatase,022cac5834ac1383
+1616,Tyrosine Phosphatase,aabb5cd4c8f5febb
+1617,Tyrosine Phosphatase,71e856d3ac09149e
+1618,Tyrosine Phosphatase,4cfd8f5962e1959e
+1619,Tyrosine Phosphatase,8385bff71527a850
+1620,Tyrosine Phosphatase,dc29bde19bac6eb5
+1621,Tyrosine Phosphatase,61a3f61d0097b147
+1622,Tyrosine Phosphatase,4a2707f8c0bf570a
+1623,Tyrosine Phosphatase,08b076c8acdbb8a0
+1624,Tyrosine Phosphatase,6bd0b15b12856be4
+1625,Tyrosine Phosphatase,7ab23087fbb3ffa7
+1626,Tyrosine Phosphatase,c08af407b50300f7
+1627,Tyrosine Phosphatase,b3c4551cc82062d5
+1628,Tyrosine Phosphatase,8ece485e62944877
+1629,Tyrosine Phosphatase,904b6da3e77f99bf
+1630,Tyrosine Phosphatase,4184ad235e5c23ea
+1631,Tyrosine Phosphatase,57f5449f02fb3556
+1632,Synthase,ebc3f74d10a4f7f5
+1633,Synthase,2e319e1f3f657c64
+1634,Synthase,b88f73f2943f9d9d
+1635,Synthase,658b537a2aae563c
+1636,Synthase,d61d124e63de0066
+1637,Synthase,7be4f31868436914
+1638,Transcription Factor,d73614abdff07558
+1639,Transcription Factor,1694b5d8d2e352a2
+1640,Transcription Factor,79ea52b55ada07a2
+1641,Tyrosine Phosphatase,f112beec10ec8e2c
+1642,Tyrosine Phosphatase,604de28932cc02fa
+1643,Synthetase,6ae344ab8b744a2c
+1644,Synthetase,2043e3c7813141dc
+1645,Synthetase,5e83968b689213da
+1646,Synthetase,c37cde2d6ce4e2f8
+1647,Synthetase,9b7da1f7a074fd38
+1648,Synthetase,0f39d3a3c982ca64
+1649,Tyrosine Kinase,abac231891e414fe
+1650,Tyrosine Kinase,0db87d1d4372af6d
+1651,Tyrosine Kinase,212719b07fa2e5e3
+1652,Tyrosine Kinase,9237280e4099bff7
+1653,Tyrosine Kinase,da41fada6d29dded
+1654,Tyrosine Kinase,465f95c39696b3f5
+1655,Tyrosine Kinase,590c02e73de271f9
+1656,Tyrosine Kinase,e6461a50781968b7
+1657,Tyrosine Kinase,5597c7358e68e497
+1658,Tyrosine Kinase,70f2689b40c84337
+1659,Tyrosine Kinase,bc797fbf5225479a
+1660,Tyrosine Kinase,6a0cc220833f30bf
+1661,Tyrosine Kinase,6a0cc220833f30bf
+1662,Tyrosine Kinase,b72d7ed585cc035e
+1663,Tyrosine Kinase,cdb19995348ff041
+1664,Tyrosine Kinase,d74bbea164ae72a9
+1665,Synthase,5b72a41e138d21a0
+1666,Synthase,7c44199313d2bf9e
+1667,Synthase,7c44199313d2bf9e
+1668,Synthase,3bb3d124a6a1edc3
+1669,Synthase,7c44199313d2bf9e
+1670,Synthase,7c44199313d2bf9e
+1671,Synthase,7c44199313d2bf9e
+1672,Synthetase,be17aab6ba65618d
+1673,Synthetase,0e38525b9490e2fc
+1674,Synthetase,83795a2b064044c8
+1675,Synthetase,f5ec9c56bd984914
+1676,G Protein Coupled,0e1b4b578d1e7d2a
+1677,G Protein Coupled,9d451465e01ddbd0
+1678,G Protein Coupled,0e1b4b578d1e7d2a
+1679,Synthetase,465fa65deecfa7e5
+1680,G Protein Coupled,4e51712d1bb41036
+1681,G Protein Coupled,4feca656d00a9c49
+1682,G Protein Coupled,a8120797305f8d21
+1683,G Protein Coupled,98ac1ae65f0a56be
+1684,G Protein Coupled,41a5c13b40b69b34
+1685,G Protein Coupled,9afb6125f659da3a
+1686,G Protein Coupled,e948cf39bb113290
+1687,G Protein Coupled,90dd910371c42cca
+1688,G Protein Coupled,275ae102e345b76e
+1689,G Protein Coupled,fdaae49f525f5668
+1690,G Protein Coupled,ef1ab2ca921cc084
+1691,G Protein Coupled,95cd12c6e6c83aa4
+1692,G Protein Coupled,31e62d8795c7795a
+1693,G Protein Coupled,66123498dd20858e
+1694,G Protein Coupled,486f42bd1f942e4a
+1695,Synthetase,96569b4a00e60567
+1696,Transcription Factor,1393a990ddff1dbd
+1697,Transcription Factor,85b8986d76e22d25
+1698,Transcription Factor,ed5069927a367421
+1699,Transcription Factor,c3f34ac02634d05e
+1700,Transcription Factor,c3f34ac02634d05e
+1701,Transcription Factor,fff089182b53b3f6
+1702,Transcription Factor,69b9a1ebfd267902
+1703,Transcription Factor,6d071cccd5181aab
+1704,Transcription Factor,7d0467e67794ee54
+1705,Transcription Factor,03e110dbc20c6921
+1706,Transcription Factor,6b58727aa82ced7e
+1707,Transcription Factor,9f852fc27a1843cd
+1708,Transcription Factor,b40547cf27a276c6
+1709,Transcription Factor,273b0543713cbb54
+1710,Transcription Factor,5be453100b8a893b
+1711,Transcription Factor,2b5395b1e723c52e
+1712,Transcription Factor,3ae2f82313443b09
+1713,Transcription Factor,e8938a0a2a8e0810
+1714,Transcription Factor,1cb41a8667282982
+1715,Transcription Factor,275c91685799b1f3
+1716,Synthase,a8565042d3e46417
+1717,Synthase,72edabc861df7530
+1718,Synthase,bcc4886c638adc68
+1719,Synthase,8f95b65733d8a4ad
+1720,Synthase,719b844260144eee
+1721,Synthase,17026538c1bb0e88
+1722,Synthase,3ae58c299a932e92
+1723,Synthase,91f2f4e86551839d
+1724,Synthase,52c820da20147bd3
+1725,Synthase,a8565042d3e46417
+1726,Synthase,d09f03f995142a31
+1727,Transcription Factor,631f6e6c2864e448
+1728,Transcription Factor,baab3875fde623c7
+1729,Transcription Factor,98b69c360b84d213
+1730,Transcription Factor,e82a03f5f082115b
+1731,Transcription Factor,be8a0cf8b5222027
+1732,Transcription Factor,80376e72c3e6555d
+1733,Transcription Factor,a9035e266ec7e270
+1734,Transcription Factor,da35294a9a24df47
+1735,Transcription Factor,be8a0cf8b5222027
+1736,Transcription Factor,db9117bbb89ce917
+1737,Synthetase,190e5375c6508409
+1738,Synthetase,ca0e39733eb283c4
+1739,Synthetase,ca0e39733eb283c4
+1740,Synthetase,234bf37c848adda8
+1741,Synthetase,9c730a6abd7bc816
+1742,Synthetase,84628f080ff27505
+1743,Synthetase,a54d38f635e52aca
+1744,Transcription Factor,92702d69ce978207
+1745,Transcription Factor,92702d69ce978207
+1746,Transcription Factor,ce4ef0b2e39eb5e8
+1747,Transcription Factor,6494949ea13446ba
+1748,Transcription Factor,efebc75f2ea4df7f
+1749,G Protein Coupled,459c17403f8a0016
+1750,G Protein Coupled,d2180913539d0ff6
+1751,G Protein Coupled,459c17403f8a0016
+1752,G Protein Coupled,a3b0ddde9c77afc6
+1753,G Protein Coupled,11b0234013382875
+1754,G Protein Coupled,acbc13fca101508a
+1755,G Protein Coupled,def3509102644b08
+1756,Synthetase,f83c0d9f381a5799
+1757,Synthetase,3dc6f1f468ed77c5
+1758,G Protein Coupled,67c02f09bdd19c63
+1759,Synthase,ec34b3dcd2ef5890
+1760,Synthase,501ea34bfa4dbac3
+1761,Synthase,f68fdc518e4429bc
+1762,Synthase,f68fdc518e4429bc
+1763,Synthase,1a4d987b28d039a3
+1764,Synthase,2255b8439c194e8f
+1765,Synthase,98a75e6def6cd2dd
+1766,Synthase,343dc8192b71c3bd
+1767,Synthase,3750da6e084be7cd
+1768,Synthetase,cf1008c125ea1103
+1769,Synthetase,3ed822151f1d9c60
+1770,Transcription Factor,4d4e96aea3611685
+1771,Transcription Factor,9e015776de081ce2
+1772,Transcription Factor,91af9f144c3fa1f7
+1773,Transcription Factor,b3f62a4b347f83a7
+1774,Transcription Factor,fbc3c82d7d05010b
+1775,Transcription Factor,0d8c1a5777eaf1d4
+1776,Transcription Factor,3aabc83e7beac370
+1777,Tyrosine Kinase,c88659eee3454f77
+1778,Tyrosine Kinase,1cf85f74d40df577
+1779,Tyrosine Kinase,9a97690eac1454a7
+1780,Tyrosine Kinase,17fc626bb73bbd62
+1781,Tyrosine Kinase,298522ce40b09f4c
+1782,Synthetase,ba61993521914af1
+1783,Synthetase,5b9bdf873b0dfade
+1784,Synthetase,899a59905c236b1f
+1785,Synthetase,c3396e187bb6a308
+1786,G Protein Coupled,0355d99ea8be2397
+1787,G Protein Coupled,06be02a9041ce463
+1788,Transcription Factor,1e810c008a0a2f1e
+1789,Synthase,fc7f0069e5df75b3
+1790,Synthase,476383bd0fad0b97
+1791,Synthase,fc7f0069e5df75b3
+1792,Synthase,f2b8977bc8813354
+1793,Synthase,ad06dc68ffeef308
+1794,Synthase,fc7f0069e5df75b3
+1795,Transcription Factor,d03ba3d18598c9e4
+1796,Synthetase,95cdc4c3d047776d
+1797,Synthetase,f45364ff1a507b15
+1798,Synthetase,cd728ad6724eb19b
+1799,Synthetase,fdafa9bc6e38a966
+1800,Synthetase,f45364ff1a507b15
+1801,Synthetase,6f13f071d1661c1b
+1802,Synthetase,faedb011cc93a5f0
+1803,Synthetase,c5458b68955cdae2
+1804,Synthetase,85fc2648e24c0a4c
+1805,Synthetase,9018cf619f75d42a
+1806,Synthetase,9cf8eca3e70f1948
+1807,Synthetase,a2684035d8653b76
+1808,Synthetase,f45364ff1a507b15
+1809,Synthetase,bf25061f3ca8b36c
+1810,Synthetase,c6b11c007a130589
+1811,Synthetase,e5f35266d788cf5b
+1812,Synthetase,7d55dd519430950c
+1813,Synthetase,c5f4e4568bb1ff9a
+1814,Synthetase,35b6db02e8af25f3
+1815,Ion Channel,873c55946f0ee8e2
+1816,Ion Channel,3ffa1acf170fcac5
+1817,G Protein Coupled,ab7217edddb9e385
+1818,G Protein Coupled,43a821ab56d3555f
+1819,G Protein Coupled,cf337847619f0101
+1820,G Protein Coupled,aa18cccca67a4697
+1821,G Protein Coupled,f48beaf7bed654ca
+1822,G Protein Coupled,ba6f748551528281
+1823,G Protein Coupled,37c5ddee6d3e80bb
+1824,G Protein Coupled,3ac0990395fa7230
+1825,Tyrosine Phosphatase,21ba9c14bb8d3497
+1826,Tyrosine Phosphatase,dd7daab04e9870e5
+1827,Synthase,8d6627ac079c3f73
+1828,Synthase,803c62679665f3fb
+1829,Synthase,f8efd3cd7d6afd0c
+1830,Synthase,a6c39952e1933757
+1831,Synthase,5716f7d852c60bea
+1832,Synthase,fba6595d2d850a2f
+1833,Synthase,ccc0674e5098d9e2
+1834,Synthase,f6502c8ec7ea9a83
+1835,Synthase,e108b42521224f7d
+1836,Synthase,c45e52c6c3a8230e
+1837,Synthase,ad74d92d633e4c08
+1838,Synthase,02e29ce151249412
+1839,Synthase,900d09b7e5ce78d9
+1840,Synthase,8d6627ac079c3f73
+1841,Transcription Factor,98bf453e7d67de13
+1842,Transcription Factor,994e5ce0f32fbf64
+1843,Transcription Factor,98bf453e7d67de13
+1844,Transcription Factor,58468103cf9dd08c
+1845,Transcription Factor,865b1693f6cb4e61
+1846,Transcription Factor,a454003d2f86a140
+1847,Synthase,06dab113414a017a
+1848,Synthase,70f7ddc79f27925b
+1849,Synthase,be2b5000a0ccd9a4
+1850,Synthase,e4041284c51b1b16
+1851,Synthase,6444cf3c435919bf
+1852,Transcription Factor,bee279846645002a
+1853,Transcription Factor,11110f9669da8573
+1854,Transcription Factor,1f513c3eddebc1c6
+1855,Transcription Factor,c221931c7d3d7589
+1856,Transcription Factor,08eab8a51585ffff
+1857,Transcription Factor,6c652153e6b58de9
+1858,Transcription Factor,838f3f721a37df72
+1859,Transcription Factor,53c554ebbc4cc85c
+1860,G Protein Coupled,31ea606c0d0e34ce
+1861,Transcription Factor,92702d69ce978207
+1862,Transcription Factor,92702d69ce978207
+1863,Synthetase,1232964048c98746
+1864,Synthetase,691bca4c0cb95194
+1865,Synthetase,13d33a88dafefc9b
+1866,Synthetase,fa3a641c2b8249c8
+1867,Synthase,f157192323fdd250
+1868,Synthase,c1d28577c3314618
+1869,Synthase,f157192323fdd250
+1870,Synthase,7a730cd58cbbad2e
+1871,Synthase,f157192323fdd250
+1872,Synthase,a194f4df6da5b989
+1873,Synthetase,93586fe043b099b8
+1874,Synthetase,65fae5db53923134
+1875,Synthetase,ae9a68a5a847a33f
+1876,Synthetase,5131398d2a9a6344
+1877,Synthetase,2f06920f89304f8d
+1878,Synthetase,e850565c1f3adb87
+1879,Transcription Factor,16a33a8151977d99
+1880,Transcription Factor,b01c2e42c76979b6
+1881,Transcription Factor,e2ee4f55ec41c344
+1882,Transcription Factor,e521b7266b9d7cf3
+1883,Transcription Factor,151b66668c67ace6
+1884,Transcription Factor,b01c2e42c76979b6
+1885,Transcription Factor,e2ee4f55ec41c344
+1886,Transcription Factor,e521b7266b9d7cf3
+1887,Transcription Factor,151b66668c67ace6
+1888,G Protein Coupled,455c31ab71d9fd23
+1889,G Protein Coupled,b8bcc045820bf78d
+1890,Synthase,4a601b68ff92cd18
+1891,Synthase,60b28c5da65ca598
+1892,Synthase,87bd79e00da5e130
+1893,Synthase,d9221481b6ca436d
+1894,Synthase,3a22da1419ecd4c3
+1895,Synthase,16c71e0f9811a281
+1896,Transcription Factor,9178f88d294485a7
+1897,Transcription Factor,e078d5c4219f4b41
+1898,G Protein Coupled,a1b4f8c1c864a5bd
+1899,G Protein Coupled,a1b4f8c1c864a5bd
+1900,G Protein Coupled,a1b4f8c1c864a5bd
+1901,G Protein Coupled,a1b4f8c1c864a5bd
+1902,Synthase,2e96e33cb0f13885
+1903,Synthase,e591e12e7bc681ef
+1904,Synthase,39686202db3f7b2a
+1905,Synthase,5daae8c4f826edc9
+1906,Synthase,1e6ff4aff64b86be
+1907,Synthase,9ca5b9ae58f89bf9
+1908,Tyrosine Phosphatase,e1310cf8821e57cc
+1909,Tyrosine Phosphatase,a95767832698128f
+1910,Tyrosine Phosphatase,328f5139123d75f1
+1911,Tyrosine Phosphatase,40c624d3a29896e9
+1912,Tyrosine Phosphatase,4d3214c6f6defac4
+1913,Tyrosine Phosphatase,3de2008104cfe012
+1914,Tyrosine Phosphatase,69ad85a3cdc92b39
+1915,Tyrosine Phosphatase,3258bceadd95253e
+1916,Ion Channel,43efe6dae6f9e931
+1917,Ion Channel,ecaec7ab00d8d455
+1918,Ion Channel,8e3f5387da005e1d
+1919,Ion Channel,d4ba79ff992143ae
+1920,Ion Channel,50b178ce820670c2
+1921,Ion Channel,9d90fea002c3aaa6
+1922,Synthetase,13abca3e9f363d8b
+1923,Synthetase,70d4b593f4fade0e
+1924,Synthetase,73c463938a9bd74b
+1925,Synthetase,73c463938a9bd74b
+1926,G Protein Coupled,78d3e55aa1cf8b65
+1927,G Protein Coupled,fd576516a75b21f1
+1928,G Protein Coupled,fd576516a75b21f1
+1929,Synthetase,77086d6345361729
+1930,Synthetase,f7efc2fcebaa2f47
+1931,Synthetase,10df90298f73ae07
+1932,Synthetase,142e737e3d6b6335
+1933,Synthetase,6170839b933deccf
+1934,Synthetase,13e8b80652bbf621
+1935,Synthase,65cd8378f6eb57df
+1936,Synthase,9eee0e008e1c5f1c
+1937,Synthase,6c93b03879ee03cf
+1938,G Protein Coupled,988224d60c3ff973
+1939,G Protein Coupled,6a3f566a7ad4d616
+1940,G Protein Coupled,9bbebfdd0b343fc8
+1941,G Protein Coupled,9bbebfdd0b343fc8
+1942,Synthase,583a7a8e48fc7cfb
+1943,Synthase,881e51463d9d55e5
+1944,Synthase,bb2470b8f0c78f73
+1945,Synthase,96f2aa4b019f4101
+1946,Synthase,3ac45c4667aedcd0
+1947,Synthase,f94b4c1ea379fcfd
+1948,Synthase,410472c36efcb61c
+1949,Ion Channel,fc5452c3798cfa10
+1950,Transcription Factor,746262c3c270caee
+1951,Transcription Factor,b8e76b8a74109936
+1952,Transcription Factor,47ecb12be522f73b
+1953,Transcription Factor,31b86b602120341b
+1954,Transcription Factor,cb8055fc437edc9c
+1955,Transcription Factor,872d545db4d93c14
+1956,Synthetase,9c2d64aea022ca14
+1957,Synthetase,4349c2668b287574
+1958,Synthetase,7cc5e75b9c9e2791
+1959,Synthetase,71803ff7c47e354d
+1960,Synthetase,3b033c5f04b67b03
+1961,Synthetase,a63d3157c7a87c1d
+1962,Synthetase,4f7b73c90e4e8b92
+1963,Synthetase,0c5843e230a51c81
+1964,Synthetase,dc797c52aa7389c0
+1965,Synthetase,3a2f952052ec7089
+1966,Synthetase,e0addd0da10b0b8e
+1967,Synthetase,ef4524030f73899b
+1968,Synthetase,ce47da187e8878e0
+1969,Synthetase,4349c2668b287574
+1970,Synthetase,bc90a104ffd4850d
+1971,Synthetase,fd32d7c641f4f150
+1972,Synthetase,1893776a3f866ba8
+1973,Synthetase,b359c72f066ebb57
+1974,Synthetase,7612d65e69e0d0b9
+1975,Synthetase,730fb8857414c2c9
+1976,Synthetase,9614c5383882164a
+1977,Synthetase,189d4da90c95e6dd
+1978,Synthetase,85a5e2fe56305ead
+1979,Synthetase,9614c5383882164a
+1980,Synthetase,85a5e2fe56305ead
+1981,Synthetase,730fb8857414c2c9
+1982,Synthetase,9f7b601a36d4176b
+1983,Synthetase,1893776a3f866ba8
+1984,Synthetase,93e5aa72a15c874d
+1985,Synthetase,9614c5383882164a
+1986,Synthetase,4e5551c9c6b4b371
+1987,Synthetase,860b0cfb5931f45b
+1988,Synthetase,01c58dac852e4879
+1989,Synthetase,64c78b353e1f868f
+1990,Synthetase,7af495e8272abf02
+1991,Synthetase,1766d8a0a7593e09
+1992,Synthetase,a384ddd6b8876238
+1993,Synthetase,391e1cf52fe1f1a9
+1994,Synthetase,391e1cf52fe1f1a9
+1995,Synthetase,85a5e2fe56305ead
+1996,Transcription Factor,3f5eda06a271472d
+1997,Transcription Factor,3f5eda06a271472d
+1998,G Protein Coupled,2429d471c19be9ce
+1999,Tyrosine Kinase,5eadf1f5ff215046
+2000,Tyrosine Kinase,00a508db1d397115
+2001,Tyrosine Kinase,d47f24b8a7c6b789
+2002,Tyrosine Kinase,9dd678eee64ba9b1
+2003,Tyrosine Kinase,f08fc1c27446dc26
+2004,Synthetase,97937ebd777c8e58
+2005,Synthetase,0220702966513820
+2006,Synthetase,6763e7c3f421642d
+2007,Synthetase,a7d16d42968d7c7a
+2008,G Protein Coupled,152b9006a6673c47
+2009,G Protein Coupled,4bccaf4550a05eac
+2010,G Protein Coupled,152b9006a6673c47
+2011,Synthetase,58a39d558ffe0b3d
+2012,Synthetase,70a704ef769e4d20
+2013,Synthetase,7306ccf50883a557
+2014,Synthetase,5455c32e27c44b3f
+2015,Ion Channel,06ed1e761157e5eb
+2016,Ion Channel,435ab6e4d38efbf7
+2017,Ion Channel,eda1792e50ca4228
+2018,Ion Channel,7f6be3a7c3a73a5e
+2019,Ion Channel,9fa9e1e65662bf75
+2020,Ion Channel,ceb1437f7673b69a
+2021,Synthetase,72b7ccb156c8c6e3
+2022,Synthase,56dc4a69322d905b
+2023,Synthase,3b88ee5e76e4288d
+2024,Synthase,6e0dcb3347e4a530
+2025,Transcription Factor,a569803ee9c7ae61
+2026,Transcription Factor,df65d65bd755155c
+2027,Transcription Factor,b6eb18e482d10916
+2028,Transcription Factor,a0561d23032379dd
+2029,Transcription Factor,1415d5f3733b9454
+2030,Transcription Factor,55263f60c3b0b64d
+2031,Transcription Factor,ceade5adf8a901d0
+2032,Transcription Factor,9bf5b80b54b0faa6
+2033,Transcription Factor,3130a20c2de1754f
+2034,Transcription Factor,b6eb18e482d10916
+2035,Transcription Factor,df65d65bd755155c
+2036,Tyrosine Kinase,235eeb01984ca6eb
+2037,Tyrosine Kinase,93aeffc1c32a3451
+2038,Tyrosine Kinase,c170af70dcc0cf67
+2039,Tyrosine Kinase,8e3025efa737b319
+2040,Tyrosine Kinase,2bd8d57b6a69f40a
+2041,Tyrosine Kinase,a66bdcf18c191711
+2042,Tyrosine Kinase,d55a1fb3392a9ea5
+2043,Tyrosine Kinase,26a6b2ff2ccb3a15
+2044,Tyrosine Kinase,89367ff14ca9bf85
+2045,Tyrosine Kinase,f144fcec69269b3e
+2046,Tyrosine Kinase,e0a1147b160be1f1
+2047,Tyrosine Kinase,26a6b2ff2ccb3a15
+2048,Tyrosine Kinase,8e3025efa737b319
+2049,Tyrosine Kinase,93aeffc1c32a3451
+2050,Tyrosine Kinase,6b7bcb2e61f3061b
+2051,G Protein Coupled,bc23f4ec3b3e610f
+2052,Transcription Factor,3ac225a2b26f5639
+2053,Transcription Factor,8ef1742d9a25bbb4
+2054,Transcription Factor,146e7470cb63b2df
+2055,Transcription Factor,f3a6dc8cd4fd9166
+2056,Transcription Factor,c7e13a789f6cf5f1
+2057,G Protein Coupled,6713dbb84d6ef0b7
+2058,Transcription Factor,92702d69ce978207
+2059,Transcription Factor,92702d69ce978207
+2060,Synthetase,2d59cc97b8f3f814
+2061,Synthetase,c46ac8b9c28810d8
+2062,Synthetase,a1cf9de77443d5dd
+2063,Synthetase,2d59cc97b8f3f814
+2064,Synthetase,087ed1030fbcf028
+2065,Transcription Factor,683739c96899789c
+2066,Transcription Factor,ebdcf174a7453871
+2067,Transcription Factor,14880dde71063ff8
+2068,Transcription Factor,d4095dafa13d320f
+2069,Transcription Factor,30d81c8c3fb47ad6
+2070,Transcription Factor,ca8a651f22f1e040
+2071,Transcription Factor,ca8a651f22f1e040
+2072,Transcription Factor,0c4a5fd7a58d4c84
+2073,G Protein Coupled,a899b29143091df9
+2074,G Protein Coupled,4fa55815accda789
+2075,G Protein Coupled,dd3668651f982e4e
+2076,G Protein Coupled,38f3f97b87710d88
+2077,G Protein Coupled,f0d5e986455eef76
+2078,G Protein Coupled,83cbe5a93df35f48
+2079,Tyrosine Phosphatase,758e1dfce93fb58c
+2080,Tyrosine Phosphatase,9b96130c6203046b
+2081,Tyrosine Phosphatase,051b2016708ec4b9
+2082,Transcription Factor,f3f4582ef70f0830
+2083,Transcription Factor,ee89eca2b67f7676
+2084,Transcription Factor,f3f4582ef70f0830
+2085,Transcription Factor,75ceb745a1fdfa83
+2086,Tyrosine Kinase,56911169670cc27c
+2087,Tyrosine Kinase,0dea420d8c2f493a
+2088,Transcription Factor,41b5bb22b83baaa3
+2089,Transcription Factor,d8317231ef76ee2f
+2090,Transcription Factor,cce278e7d0805717
+2091,Transcription Factor,6cdf4b64bb6b3793
+2092,Transcription Factor,4de3525d9d80bd2d
+2093,Transcription Factor,596eece128536082
+2094,Transcription Factor,e99d906ce3733470
+2095,Transcription Factor,0e2d4744747efa28
+2096,Transcription Factor,b45e16afe55ccc84
+2097,Transcription Factor,0e2d4744747efa28
+2098,Transcription Factor,a892105d9463fcae
+2099,Transcription Factor,a892105d9463fcae
+2100,Transcription Factor,4a4110544d768553
+2101,Transcription Factor,14b8c29d141bc689
+2102,Transcription Factor,fc1e72157e3894d4
+2103,Transcription Factor,7430f6a2296ec22b
+2104,Transcription Factor,b631e92837522901
+2105,Transcription Factor,305ed4c42d0ccaf4
+2106,Transcription Factor,4ad037625e4566d7
+2107,Transcription Factor,adb598cab23d11ff
+2108,Transcription Factor,f6c13fcfe758b710
+2109,Transcription Factor,8bc0196f05505dc1
+2110,Transcription Factor,4e22873dc9988119
+2111,Transcription Factor,de1ceea94093a54b
+2112,Transcription Factor,77526a5b171451a1
+2113,Transcription Factor,a48b1fe2db058c65
+2114,Transcription Factor,a0596e9a43993f0a
+2115,Transcription Factor,20272e2e92fd860f
+2116,Transcription Factor,6c6a5ff61e5c7330
+2117,Transcription Factor,d749a59f4a79c295
+2118,Transcription Factor,8209990ba2af2160
+2119,Transcription Factor,83ffc201ae17a8d1
+2120,Transcription Factor,219ba057bec46f89
+2121,Transcription Factor,e352212745396e5a
+2122,Transcription Factor,7b6b124c05f704f7
+2123,Transcription Factor,14940f8d6d24bb46
+2124,Transcription Factor,7b6b124c05f704f7
+2125,G Protein Coupled,f3d3740e0cb96a3e
+2126,G Protein Coupled,90430338bb5a7109
+2127,G Protein Coupled,b2cf361f949e8c8c
+2128,Transcription Factor,8554ee75a3809e5e
+2129,Transcription Factor,ba8de2b533a660a5
+2130,Transcription Factor,44a9b30acc9e4d7b
+2131,Transcription Factor,b993771367c8f247
+2132,Transcription Factor,bcb7793606056cbf
+2133,Transcription Factor,e1fd3d70c551582b
+2134,Tyrosine Kinase,4666ea37f1193857
+2135,Tyrosine Kinase,a47cb3580700c06b
+2136,Tyrosine Kinase,9dfef4344708a4c7
+2137,Tyrosine Kinase,c55e4e562357b6d1
+2138,Tyrosine Kinase,e8dd963bcfe54981
+2139,Tyrosine Kinase,948aa113a91c5ce9
+2140,Tyrosine Kinase,36358301487fc021
+2141,Tyrosine Kinase,36358301487fc021
+2142,Tyrosine Kinase,613b140a444804a8
+2143,Transcription Factor,4cd7b76cd1931505
+2144,Tyrosine Phosphatase,13d90ec13207b0c2
+2145,Tyrosine Phosphatase,f227eaf5979783a2
+2146,Tyrosine Phosphatase,fb4a3970ee6fbe66
+2147,Tyrosine Phosphatase,bfc0276109c39d7e
+2148,Tyrosine Phosphatase,d1884ca7831a21a5
+2149,Tyrosine Phosphatase,5494a488ba3b660b
+2150,Tyrosine Kinase,a23b27ec9a09b89f
+2151,Tyrosine Kinase,ffa12204ef2d552d
+2152,Tyrosine Kinase,8cb6afb42bde75a2
+2153,Tyrosine Kinase,2ce1b3b1591d41a0
+2154,G Protein Coupled,2429d471c19be9ce
+2155,Synthetase,cacb0d812b2cbda0
+2156,Synthetase,5293046280de0d3d
+2157,Synthetase,65ace1238f745bad
+2158,Synthetase,fe48a250e31b8c86
+2159,Synthetase,632dd16b96ebd97f
+2160,Synthetase,aa974f98ee76dbfd
+2161,Synthetase,bcc5cc9843e0b0ee
+2162,Synthetase,678ddb064cbc858b
+2163,Synthetase,5d4e458bd8dfbdc1
+2164,G Protein Coupled,896c97db623d3c20
+2165,Transcription Factor,e1128b19181d1cee
+2166,Transcription Factor,9443ceb05e476d84
+2167,Transcription Factor,6f8f6c607236b51c
+2168,Transcription Factor,9443ceb05e476d84
+2169,Synthetase,274e27d1ba113271
+2170,Synthetase,bf689d9a2d7e71be
+2171,Synthetase,f5b42191ce087756
+2172,Synthetase,e411350843e8f802
+2173,Synthetase,94addda1c2bd793e
+2174,Synthetase,9d6016da9ee572b1
+2175,Synthetase,6d44571ecdae423b
+2176,Synthase,e794b39d2ba17dc4
+2177,Synthase,c09abdbca4226367
+2178,Synthase,23e34954f7cee8c6
+2179,Transcription Factor,cbc28fe7e90a9f68
+2180,Transcription Factor,7711c55cfd79d074
+2181,Transcription Factor,6c96b623e98d0fa3
+2182,G Protein Coupled,6394e9f9020a5f50
+2183,G Protein Coupled,6394e9f9020a5f50
+2184,G Protein Coupled,6394e9f9020a5f50
+2185,G Protein Coupled,6394e9f9020a5f50
+2186,G Protein Coupled,b33176842d6bad12
+2187,G Protein Coupled,ab57fce28f3f8536
+2188,G Protein Coupled,7234dca02c5bc77a
+2189,Synthetase,bb0d62867abc57d9
+2190,Synthetase,82ac74f985f3762a
+2191,Synthetase,778ebccd8a2c9c72
+2192,Synthetase,778ebccd8a2c9c72
+2193,Synthase,3ce16b70fe310e47
+2194,Synthase,5734ff30cb059bd3
+2195,Synthase,5734ff30cb059bd3
+2196,Synthase,6b01b106cde1fa69
+2197,Synthase,ca4c89e6ce1913fe
+2198,Synthase,29ebf35de2fc5c84
+2199,Synthetase,3a53f955f3fddd4e
+2200,Synthetase,766a1df96947be89
+2201,Synthetase,3a53f955f3fddd4e
+2202,Synthetase,871b4031c288a42e
+2203,Synthetase,9af1261e32f1f096
+2204,Synthetase,a8ce70a8a324342f
+2205,Synthetase,955a393fc5170caf
+2206,Synthetase,b748c6a07dbfb538
+2207,Synthetase,a4546df8116590a0
+2208,Synthetase,473e67b8917aba2a
+2209,Synthetase,a4546df8116590a0
+2210,Synthetase,871b4031c288a42e
+2211,Ion Channel,0469654155a18ba3
+2212,Ion Channel,8efd1121ac5d2196
+2213,Ion Channel,836f0da73e1be367
+2214,Ion Channel,b7a0f0bc1287fbce
+2215,Ion Channel,78ca27cd59f70533
+2216,Ion Channel,60a383782d6d1927
+2217,Tyrosine Phosphatase,03960ec99f6a1828
+2218,Tyrosine Phosphatase,79e69e8ac8b45981
+2219,Tyrosine Phosphatase,546329c8b1215236
+2220,Tyrosine Phosphatase,0bf56d13b057e640
+2221,Tyrosine Phosphatase,040933ed8132852a
+2222,Tyrosine Phosphatase,330ab60411b4e285
+2223,Tyrosine Phosphatase,0031f5d2ca39fadd
+2224,Tyrosine Phosphatase,083b320a6c5ba22b
+2225,Transcription Factor,49c7a0a5793146f2
+2226,G Protein Coupled,41e560c36a79bd62
+2227,G Protein Coupled,050524d899ffac89
+2228,G Protein Coupled,b6baadea604e9032
+2229,G Protein Coupled,f568d12e61da7c64
+2230,G Protein Coupled,4c1d5172b421f8b3
+2231,G Protein Coupled,3cba7d2950954c1c
+2232,G Protein Coupled,b18ceaf3fd0540ac
+2233,Synthetase,53a4778820f4e0a9
+2234,Synthetase,7b777d780252b57d
+2235,Synthetase,80d607119979c603
+2236,Synthetase,2d2b36089af6606e
+2237,Synthetase,7b777d780252b57d
+2238,Synthetase,8144449156fc45ce
+2239,Synthetase,4cb856d72625497d
+2240,Tyrosine Phosphatase,e8b8dc252c43908a
+2241,Tyrosine Phosphatase,161b6aed36a1bb67
+2242,Tyrosine Phosphatase,cd4b6c9280d886cf
+2243,Tyrosine Phosphatase,e45b8744f826eee8
+2244,Tyrosine Phosphatase,7286608799607a8a
+2245,Tyrosine Phosphatase,251273a587e275b5
+2246,Tyrosine Phosphatase,8e596752ec16d436
+2247,Tyrosine Phosphatase,f863f48bab873a91
+2248,Tyrosine Phosphatase,60d0553e63fc1644
+2249,Tyrosine Phosphatase,b23b8a593e1ee3a0
+2250,Tyrosine Phosphatase,4cb0e0792a869561
+2251,Tyrosine Phosphatase,5f4fc8df29e8e869
+2252,Tyrosine Phosphatase,817023bbbc43c78c
+2253,Tyrosine Phosphatase,1af276003bf7485b
+2254,Tyrosine Phosphatase,e45b8744f826eee8
+2255,Synthase,98769b464f1543e5
+2256,Synthase,ef3ea76e4f44dce8
+2257,Synthase,27d4ffab1a2d1c59
+2258,Synthase,d87aee8667e009e2
+2259,Transcription Factor,f88908b8313e4a55
+2260,Transcription Factor,56d483390a1c2763
+2261,Transcription Factor,92702d69ce978207
+2262,Transcription Factor,92702d69ce978207
+2263,Transcription Factor,5a3e8773b3210437
+2264,Transcription Factor,34e8387085c2d5de
+2265,G Protein Coupled,5144657d37fbec9a
+2266,G Protein Coupled,740e9ed02014d0c0
+2267,G Protein Coupled,740e9ed02014d0c0
+2268,G Protein Coupled,0ed371e0cdff6062
+2269,G Protein Coupled,759a073f3b206410
+2270,G Protein Coupled,9df8db1682f0c70e
+2271,Tyrosine Kinase,c7bfdbe5675a330f
+2272,Tyrosine Kinase,8793459189eecc8d
+2273,G Protein Coupled,9a66f085fc340167
+2274,G Protein Coupled,9e209dd161c42cd9
+2275,G Protein Coupled,426313a28ee8fc67
+2276,G Protein Coupled,310364b01729bc7e
+2277,G Protein Coupled,eb4a7cd7e1ee37a6
+2278,Ion Channel,eed05a9ee56b4450
+2279,Ion Channel,736f59841b17c6a3
+2280,Ion Channel,39a2e0fcd75055c4
+2281,Ion Channel,93fbd4198d2f49ed
+2282,Ion Channel,e46ae5c83c315bb9
+2283,Ion Channel,c9b1d4077ba2ca74
+2284,Ion Channel,66840ed0b59cc2ac
+2285,Ion Channel,b4f18117a0b6bbb8
+2286,Ion Channel,f9dd6923d7e6349f
+2287,Ion Channel,29496d92696545d1
+2288,Ion Channel,48479ffd12ae127f
+2289,Ion Channel,48479ffd12ae127f
+2290,Ion Channel,16aec73640297aad
+2291,Ion Channel,64671a198dba30c8
+2292,Ion Channel,40f08936c35f4634
+2293,Synthetase,ecdd24002d1fb34a
+2294,Synthetase,ab8f6cfdce18325d
+2295,Synthetase,ab8f6cfdce18325d
+2296,Synthetase,ab8f6cfdce18325d
+2297,Synthase,c19ee375ff614de3
+2298,Synthase,b87941d9e15593d5
+2299,Synthase,357ce9137b7e4cfd
+2300,Synthase,1386e04d514383c3
+2301,Synthase,90a7e60c5c9b6cdf
+2302,Transcription Factor,6dafef65aa976134
+2303,Transcription Factor,cccb0b1a74f3acd9
+2304,Transcription Factor,9c24249c6bc0c8d0
+2305,Synthase,dbc5108f135f5cba
+2306,Synthase,62d322b0086460dd
+2307,Synthase,15cd0cd1bd37043f
+2308,Synthase,92ff661fb78be1a4
+2309,Synthase,760666a7d704ffab
+2310,Synthase,0a9ed41182d023bc
+2311,G Protein Coupled,96841077e9a242c0
+2312,G Protein Coupled,e6a38049d048fba3
+2313,G Protein Coupled,70600555c1f6d8c2
+2314,Synthase,b0a99f36545c9485
+2315,Synthase,bb09e4a22c8845a5
+2316,Transcription Factor,921b58650dc20f1c
+2317,Transcription Factor,be23bf885483bef4
+2318,Transcription Factor,aa7dae101bb6a658
+2319,Transcription Factor,fb4c75281e3ed904
+2320,Transcription Factor,0f7a9bc25e7f900d
+2321,Transcription Factor,d482c517b5110027
+2322,Transcription Factor,e85a1f4c7b6318ed
+2323,Transcription Factor,c4b60fcea34042dd
+2324,Transcription Factor,85d794938837fff7
+2325,Synthetase,61c59427940468c7
+2326,Synthetase,eeacfa909c1242a1
+2327,Synthetase,9dbe2546d3a1a681
+2328,Synthetase,e4352befb219422f
+2329,Synthetase,d1ef22bf4f9601c8
+2330,Synthetase,c133d30f1d0ce60b
+2331,Synthase,9e0fa98927e7ca04
+2332,Synthase,9e0fa98927e7ca04
+2333,Synthase,9941c3d137ae13c9
+2334,Synthase,9e0fa98927e7ca04
+2335,Transcription Factor,6330aea83cb5811c
+2336,Transcription Factor,d5f33a14da950d49
+2337,Transcription Factor,7c6f7f76eba43cc1
+2338,G Protein Coupled,e56602c0d91bc6e8
+2339,G Protein Coupled,438520fd8a26400a
+2340,G Protein Coupled,f7696f5e4b8c45a5
+2341,Synthetase,0be0ecfbb70bab23
+2342,Synthetase,67c4898cb195d210
+2343,Synthetase,3e4bdc6fa1a84eb5
+2344,Synthetase,3761f5e1cc38a8a1
+2345,Synthetase,3221887c2844dd88
+2346,Tyrosine Kinase,5a0cedf5d09f90e9
+2347,Tyrosine Kinase,1dc7b42ae591f96c
+2348,Tyrosine Kinase,86db600ef6d030b5
+2349,Synthetase,b14dbfd2528a03ea
+2350,Synthetase,9dbe2546d3a1a681
+2351,Synthetase,d1ef22bf4f9601c8
+2352,Synthetase,53f2b1de3e46f735
+2353,Synthetase,3c8020485c13611b
+2354,G Protein Coupled,583eb247da223ce7
+2355,Transcription Factor,1cf636866e5c0ecc
+2356,Transcription Factor,1cf636866e5c0ecc
+2357,Transcription Factor,08edfff0be870e85
+2358,Synthetase,731d3757ab3ae81d
+2359,Synthetase,ae6b3f70d8f489c4
+2360,Synthetase,e98e653f9519f04f
+2361,Synthase,8fc8144e6f35617d
+2362,Synthase,81137dda53880f2b
+2363,Synthase,b2351e3a2e6a343e
+2364,Synthase,27f15b6a838428a7
+2365,Synthase,b234b9991922735b
+2366,Synthase,b2351e3a2e6a343e
+2367,Synthase,b7b0215e586d5b4c
+2368,Synthase,0ba547178fed0f21
+2369,Synthase,035cac6e1aac4a66
+2370,Synthase,dc59a0eb8142652f
+2371,Synthase,4f694c891abb3af7
+2372,Ion Channel,c51bd843a3728caf
+2373,Ion Channel,a5de87fb99628943
+2374,Ion Channel,f77732e0bc2dfc36
+2375,Ion Channel,dd967d291627e503
+2376,Ion Channel,50b94d1dac4bc56a
+2377,Ion Channel,3b9df53a36203060
+2378,Ion Channel,54db22cfa45f8471
+2379,Ion Channel,f77732e0bc2dfc36
+2380,Ion Channel,30b6b7dd601716c4
+2381,Synthetase,1742bf18fc7fdf41
+2382,Synthetase,1742bf18fc7fdf41
+2383,Synthetase,1742bf18fc7fdf41
+2384,Synthetase,62521697ade7f8e8
+2385,Synthetase,5b5c07e85ad63676
+2386,Synthetase,a07cea9f2438cc2a
+2387,Synthetase,ae7ad2e7bddd1533
+2388,Synthetase,84cb56d43259feec
+2389,Synthetase,22d767599f9c661a
+2390,Synthetase,4399ce6b06adb1fb
+2391,Synthase,05a1f2a99bccb4ec
+2392,Synthase,a23b93f57899c9e8
+2393,Synthase,c8452d22d84d747d
+2394,Synthase,b32ede9f3765d966
+2395,Synthase,1e2094a7b54a0c60
+2396,Synthase,5ed5f35c3070f95f
+2397,Synthase,ad5dc3d79033799e
+2398,Synthase,cdb7e01c5571a4e3
+2399,Synthase,b32ede9f3765d966
+2400,Synthase,2ae050169054c1a0
+2401,Synthase,aea35229e7fb4d4a
+2402,Synthase,0a1d314814b2fe28
+2403,Synthase,50cdb067b83299cf
+2404,Synthase,4b444ceb057616b1
+2405,Synthase,5b74115163008331
+2406,Synthase,f324969438a522bd
+2407,Transcription Factor,2324476a31cac889
+2408,Transcription Factor,18b666d5ee9e6797
+2409,Synthase,3d152e0710397a60
+2410,Tyrosine Phosphatase,0ee73d8b04d7cbb0
+2411,Tyrosine Phosphatase,46b6866ef27ed8ca
+2412,Tyrosine Phosphatase,63681b95bb0e4956
+2413,Tyrosine Phosphatase,61dff4b59025de0f
+2414,Tyrosine Phosphatase,f5ed36288849d158
+2415,Tyrosine Phosphatase,9760c06211eadd92
+2416,Tyrosine Phosphatase,884a8cfc2d12b3f9
+2417,Tyrosine Phosphatase,e6bb7ff1ea743c55
+2418,Tyrosine Phosphatase,9760c06211eadd92
+2419,Tyrosine Phosphatase,f5ed36288849d158
+2420,Tyrosine Phosphatase,c32157ffcfafb057
+2421,Tyrosine Phosphatase,06e09e2209f7a2a2
+2422,Tyrosine Phosphatase,7141f06493dd5c84
+2423,Tyrosine Phosphatase,20519edeff247be0
+2424,Tyrosine Phosphatase,123899e065de2f64
+2425,Tyrosine Phosphatase,920d5f44fa0e4f1d
+2426,Tyrosine Phosphatase,16ae90c379464998
+2427,Tyrosine Phosphatase,10ee239737f26409
+2428,Tyrosine Phosphatase,cef4d0a28b72a907
+2429,Transcription Factor,3fb1d7423c11e7d7
+2430,Transcription Factor,279ba30afb6d9c25
+2431,Transcription Factor,868aa27b330cadd7
+2432,Transcription Factor,279ba30afb6d9c25
+2433,G Protein Coupled,419ad13e2ef03b54
+2434,G Protein Coupled,fd9f032f09b096ac
+2435,G Protein Coupled,b6a9e3535f678bb4
+2436,G Protein Coupled,b6a9e3535f678bb4
+2437,Transcription Factor,814978817fa7ce63
+2438,Transcription Factor,44639a806f4eb3e7
+2439,Transcription Factor,e54f074a825c9363
+2440,Transcription Factor,eb2de0e815fcb874
+2441,Transcription Factor,512fecd9e2fb50b9
+2442,Tyrosine Phosphatase,9850563a0b41c0b2
+2443,G Protein Coupled,f0bb4edcd107b01d
+2444,Transcription Factor,d482c517b5110027
+2445,Transcription Factor,e85a1f4c7b6318ed
+2446,Transcription Factor,c4b60fcea34042dd
+2447,Transcription Factor,85d794938837fff7
+2448,Transcription Factor,4658578393b0c908
+2449,Transcription Factor,fc39c7435e6d2d32
+2450,Transcription Factor,a845ffd89d75a545
+2451,Transcription Factor,1716e7a988e3818b
+2452,Transcription Factor,dea9a8593e689393
+2453,Transcription Factor,05c7e6d48fb3aa85
+2454,Transcription Factor,c910c5e036e1d4ce
+2455,Transcription Factor,1f83a641ebbea768
+2456,Transcription Factor,1f83a641ebbea768
+2457,Transcription Factor,6f9c9af4c39bc353
+2458,Transcription Factor,46f2e90431c59885
+2459,Transcription Factor,6f9c9af4c39bc353
+2460,Transcription Factor,6f9c9af4c39bc353
+2461,G Protein Coupled,a3296497fbd84cbf
+2462,G Protein Coupled,e1c65896c1b5aa22
+2463,G Protein Coupled,a3296497fbd84cbf
+2464,G Protein Coupled,a3296497fbd84cbf
+2465,Transcription Factor,b01c2e42c76979b6
+2466,Transcription Factor,e2ee4f55ec41c344
+2467,Transcription Factor,e521b7266b9d7cf3
+2468,Transcription Factor,151b66668c67ace6
+2469,Synthase,1fc5be93d1618aa2
+2470,Synthase,38ea0a19cefa42fc
+2471,Synthase,76f5783468d196c5
+2472,Synthase,0f8d887d4bf1b844
+2473,Synthase,07645504c9133496
+2474,G Protein Coupled,2e8bb79d4e077120
+2475,Transcription Factor,d8dcbd244f271649
+2476,Transcription Factor,d8dcbd244f271649
+2477,Transcription Factor,199c59667ee267aa
+2478,Transcription Factor,d8dcbd244f271649
+2479,Transcription Factor,12c3593754266617
+2480,Transcription Factor,ca4c12a792262fc3
+2481,Synthetase,a2f837d079c361d8
+2482,Synthetase,12f5423d4815ecc1
+2483,Synthetase,e803690377fa9734
+2484,Synthetase,efe23dcc382156cd
+2485,Synthetase,69e07635edd36519
+2486,Synthetase,6541b8b2003d1492
+2487,Synthetase,56e9035613f2927e
+2488,Synthetase,014676bc492fbe53
+2489,Transcription Factor,4cd176e1cc87f1ae
+2490,Ion Channel,36417b250f664ed3
+2491,Ion Channel,b7c505b5d0f9ed9b
+2492,Ion Channel,36417b250f664ed3
+2493,Ion Channel,ece69409d344f69c
+2494,Ion Channel,c4076dfdd020fa67
+2495,Ion Channel,6f8dba0adf94cb29
+2496,Transcription Factor,29d37a9734d80d50
+2497,Transcription Factor,34ac8ac60769caa9
+2498,Transcription Factor,7953a4b3d0657c5c
+2499,Transcription Factor,52d2fb4590a373ee
+2500,Transcription Factor,55a2a9adbd992c59
+2501,Transcription Factor,55a2a9adbd992c59
+2502,Transcription Factor,101ef368b251ffe2
+2503,Tyrosine Phosphatase,19b3cd058a2ba747
+2504,Tyrosine Phosphatase,949a3cbd42d84882
+2505,Tyrosine Phosphatase,f6b6ba980c9ae62f
+2506,Tyrosine Phosphatase,21429b0c0534da8d
+2507,Tyrosine Phosphatase,803b25187226a1f7
+2508,Ion Channel,9bf145f8a7f1786d
+2509,Ion Channel,d1c71d2c96486158
+2510,Ion Channel,163e6b00fd917709
+2511,Ion Channel,82963055783f67da
+2512,Transcription Factor,55a803a3c8111a13
+2513,Transcription Factor,2ca68811a8dedda3
+2514,Transcription Factor,012ac3465f94fb07
+2515,Transcription Factor,8f9fe867d44eedfd
+2516,Transcription Factor,c85664300ba7645a
+2517,Transcription Factor,8aadd3a6ec0c9eef
+2518,Transcription Factor,3866f74243e09542
+2519,Transcription Factor,b4ad9f60f50d2775
+2520,Transcription Factor,d1dc9769e4c43e06
+2521,Transcription Factor,bd93151ce1fdbc37
+2522,Transcription Factor,55a803a3c8111a13
+2523,Transcription Factor,32898b8dced1e77f
+2524,Transcription Factor,32898b8dced1e77f
+2525,Transcription Factor,2ca68811a8dedda3
+2526,Transcription Factor,5ca67725fbbcc175
+2527,Transcription Factor,fbb8ab935758b142
+2528,Transcription Factor,ee644937e96ca3f7
+2529,Transcription Factor,2ca68811a8dedda3
+2530,Transcription Factor,df4b824cc8f88054
+2531,Transcription Factor,8476547760931da6
+2532,Transcription Factor,ac5b76f0556fa230
+2533,Transcription Factor,2bf8e739192ed556
+2534,Transcription Factor,ac5b76f0556fa230
+2535,Transcription Factor,9c0ff7ebc97ebec3
+2536,Transcription Factor,cac309c426670509
+2537,Transcription Factor,46335188f2ba1887
+2538,Transcription Factor,758357bb546c8171
+2539,Transcription Factor,98bee618ef8f6257
+2540,Transcription Factor,1b1a2da3b5fcc01b
+2541,Transcription Factor,1f8cbff4ad7faf83
+2542,Transcription Factor,9a9e1726020413cf
+2543,Transcription Factor,ac5b76f0556fa230
+2544,Transcription Factor,00f97ee0a6db0478
+2545,Transcription Factor,c76d56886569f7db
+2546,Transcription Factor,776d36b96f8c0ef4
+2547,Transcription Factor,e9bd4ea9f8853d23
+2548,Transcription Factor,bca5abe080b5c98e
+2549,Transcription Factor,52b0dc292aa32937
+2550,Transcription Factor,84683731abe0e53f
+2551,Transcription Factor,47480bffdfa50707
+2552,Transcription Factor,7206523bdf84076b
+2553,Transcription Factor,03b85488f23bddb9
+2554,Transcription Factor,83bd6df8466f09d7
+2555,Transcription Factor,b7422e9a0f1a727f
+2556,Transcription Factor,b7ba8290129b3c58
+2557,Transcription Factor,38e5e5b8b2c0437f
+2558,Transcription Factor,6327aefa4502c67d
+2559,Transcription Factor,6b600fdd619207c8
+2560,Transcription Factor,00d0c82e77f8f663
+2561,Transcription Factor,8beca7e7108d21aa
+2562,Transcription Factor,aaca55d391040ef2
+2563,Transcription Factor,0b0a38f32bf811db
+2564,Transcription Factor,b137e8e5101b14aa
+2565,Transcription Factor,3a7f0175fc245259
+2566,Transcription Factor,e82e32fc54d3ac20
+2567,Transcription Factor,1e5d25dbba6265a1
+2568,Transcription Factor,1297bc7b1fcf0f03
+2569,Transcription Factor,439f3bb97cdf95e7
+2570,Transcription Factor,e24c62050169b38c
+2571,Transcription Factor,6b7013dc36525248
+2572,Transcription Factor,a21abb4216b65693
+2573,Transcription Factor,54b6b792c6dc7dad
+2574,Transcription Factor,9ace95d678ca7cbf
+2575,Transcription Factor,f864edc7ca2ae5b7
+2576,Transcription Factor,31897ff3039581b7
+2577,Transcription Factor,fb52160c814cbb4b
+2578,Transcription Factor,351ef879a71b2f25
+2579,Transcription Factor,4ceb92e561f11139
+2580,Transcription Factor,2335c817452f03a0
+2581,Transcription Factor,8a0f2c5c803b08e0
+2582,Transcription Factor,1b1a2da3b5fcc01b
+2583,Transcription Factor,4e31004a31d84b30
+2584,Transcription Factor,914f02a5aff5b7ea
+2585,Transcription Factor,aca9806ef6d4495a
+2586,Transcription Factor,e2f51bc6f06d4a22
+2587,Transcription Factor,9c5f6933bdcef3fb
+2588,Transcription Factor,c068385cd8cf76ab
+2589,Transcription Factor,c068385cd8cf76ab
+2590,Transcription Factor,ea07391511deda2c
+2591,Transcription Factor,aca9806ef6d4495a
+2592,Transcription Factor,ea07391511deda2c
+2593,Transcription Factor,c86574825796befc
+2594,Transcription Factor,ebe2d3f7b085c749
+2595,Transcription Factor,fe5d13c5559c79e9
+2596,Transcription Factor,f66f4aead0aa4a6f
+2597,Transcription Factor,e825c88494cedaed
+2598,Transcription Factor,f66f4aead0aa4a6f
+2599,Transcription Factor,931ef5328fba5f63
+2600,Transcription Factor,126599f104596d81
+2601,Transcription Factor,30d6e3d3134dfc40
+2602,Transcription Factor,2415630df0768ebf
+2603,Transcription Factor,a308be823f3a0ea6
+2604,Transcription Factor,0f2f3f454ceeeb20
+2605,Transcription Factor,3857b4bdc3ac144d
+2606,Transcription Factor,abf07351b80b081b
+2607,Transcription Factor,b4282c66ce4858d2
+2608,Transcription Factor,d1381ed2d22c6d1a
+2609,Synthase,8e7e671af9fba5df
+2610,Synthase,7050549394bcdcd0
+2611,Synthase,d84ac19835705446
+2612,Synthase,946fea16648c3600
+2613,Synthase,bc6d4e6ed57d6264
+2614,Synthase,512f3ed9e4337422
+2615,Synthase,ef6b49586541582d
+2616,Synthase,4aa00fd450a6c8c4
+2617,Synthase,f8a3765b23166250
+2618,Synthase,0208859f473f6412
+2619,Synthase,67f505ea73cbb2cc
+2620,Synthase,b4c5a120d27864db
+2621,Synthase,07ddae5867190859
+2622,Synthase,36c8242238674398
+2623,Synthase,e9ff79600b66796a
+2624,Synthase,47f8956dddd39ceb
+2625,Synthase,9c8447ee8957f292
+2626,Transcription Factor,e99031d7b4ae5f31
+2627,Transcription Factor,6928f8a921e45657
+2628,Transcription Factor,c144794c4ffdf043
+2629,Synthase,b50d5c47492dd340
+2630,Synthase,16eefea26944bf62
+2631,Synthase,9dd58a5f0973caf1
+2632,Synthase,b50d5c47492dd340
+2633,Synthase,8f5b2c723aa58b60
+2634,Synthetase,f7d62f7e84087dd4
+2635,Synthetase,a0bc2dcbe495c1c9
+2636,Synthetase,b295d8bc3f700511
+2637,Synthetase,4c708ef456157d2c
+2638,Synthetase,e9fafb02c0583418
+2639,Synthetase,adb035d9260f8ad0
+2640,Synthetase,54deb554107308e0
+2641,Synthetase,8821e25bb080f7bc
+2642,Synthetase,980fa53724ee3548
+2643,Synthetase,96d4162bec823106
+2644,Synthetase,33484f5d80880145
+2645,Synthetase,fbe4e8b46a59a92a
+2646,Synthetase,66ae891eee2dccf5
+2647,Synthetase,b254d037daeef524
+2648,Synthetase,6bbc905a7889ba22
+2649,Synthetase,291e5ba6bc3b76bb
+2650,Synthetase,98430c34419a32d2
+2651,Synthetase,f99379b013420c85
+2652,Synthetase,8a788b7001fa5438
+2653,Synthetase,34815bf943205d6c
+2654,Synthetase,0456a043d8a33a2b
+2655,Synthetase,ba04ec7f71e4397c
+2656,Synthetase,d0f71ec527f4cda4
+2657,Synthetase,adb035d9260f8ad0
+2658,Synthetase,eb963c9f6b7564c6
+2659,Synthetase,adb035d9260f8ad0
+2660,Synthetase,adb035d9260f8ad0
+2661,Synthase,6a2fa2e2357717f2
+2662,Synthase,d7352f1c69c8b584
+2663,Synthase,ab4660177877a6a4
+2664,Synthase,589abcd573b3c289
+2665,Synthase,9417f18e306953c1
+2666,G Protein Coupled,388a752a48441041
+2667,G Protein Coupled,2dbabd1faab3b230
+2668,G Protein Coupled,6a5cedf2e0f1e5f7
+2669,G Protein Coupled,3f8c1822aa730873
+2670,G Protein Coupled,886da272322de41d
+2671,Tyrosine Phosphatase,8e29daa5b5e402b5
+2672,Tyrosine Phosphatase,c1a4b0efaad20644
+2673,Tyrosine Phosphatase,68f238651d82bce1
+2674,Tyrosine Phosphatase,a02614fe2bf1d637
+2675,Tyrosine Phosphatase,421d164710e618a6
+2676,Tyrosine Phosphatase,4bbd1d693774f4fc
+2677,Tyrosine Phosphatase,4f96315cd0e626ab
+2678,Tyrosine Phosphatase,d7a86cc44a31785d
+2679,Transcription Factor,ddc208605244a715
+2680,Transcription Factor,bffa7116647f138b
+2681,Transcription Factor,bffa7116647f138b
+2682,Transcription Factor,1ca9648c7ed2f849
+2683,Transcription Factor,3d9fda52ffaee4db
+2684,Transcription Factor,d55a5c8455ccd1d4
+2685,Transcription Factor,bb8c9d6433df7e29
+2686,Transcription Factor,624b2a4f577606b4
+2687,Transcription Factor,1ca9648c7ed2f849
+2688,Tyrosine Phosphatase,c54f3c95b7690f47
+2689,Tyrosine Phosphatase,c54f3c95b7690f47
+2690,Tyrosine Phosphatase,c54f3c95b7690f47
+2691,Transcription Factor,eb16c8b198c0470f
+2692,Transcription Factor,93336e3393df689e
+2693,Transcription Factor,f3c9a1e421298178
+2694,Transcription Factor,eb16c8b198c0470f
+2695,Transcription Factor,bd32fefeabd5b6de
+2696,Transcription Factor,4525d8c49c20628c
+2697,Transcription Factor,eb16c8b198c0470f
+2698,Transcription Factor,87920b2b16352f5f
+2699,Transcription Factor,9d7fe9c41c45fbb7
+2700,Transcription Factor,30141f24b4ff4663
+2701,Transcription Factor,f798a3f2b72b282c
+2702,Transcription Factor,1795cc507272c94f
+2703,Transcription Factor,0eb6b4b0bfbc0289
+2704,Transcription Factor,dfb166556021a133
+2705,Transcription Factor,e0f307456a874136
+2706,Transcription Factor,4dd754d4074901e2
+2707,Transcription Factor,07ac02004bc47e3a
+2708,Transcription Factor,27838644343a66e7
+2709,Transcription Factor,dd893fcb4e9c53f6
+2710,Transcription Factor,da51f8baf98b084f
+2711,Transcription Factor,cff631897394a2ca
+2712,Transcription Factor,1d3cdce950f6f7dc
+2713,Transcription Factor,f9327b4ee660ea73
+2714,Transcription Factor,cbedfa1180850901
+2715,Transcription Factor,c1c829f5d1c84be9
+2716,Transcription Factor,d1a8c44adb55fbcb
+2717,Transcription Factor,d59271fb9af3ddc6
+2718,Transcription Factor,e4142beffdf5736d
+2719,Transcription Factor,0a47d87220d484f8
+2720,Transcription Factor,d73d8a56c5bd1724
+2721,Transcription Factor,a0f4dceadcc3dd89
+2722,Transcription Factor,50350d6f4d1893d4
+2723,Transcription Factor,39dd4555b797a2f3
+2724,Transcription Factor,7a3e4bde489eb8de
+2725,G Protein Coupled,251a376c410c3689
+2726,Ion Channel,6d5005b0c2b78d06
+2727,Ion Channel,5271afc689eac569
+2728,Synthetase,5aa9fc9cb618de38
+2729,Synthetase,d0c2fd7508e93a74
+2730,Synthetase,b6d631889ed36fda
+2731,Synthetase,8a9613a43833f672
+2732,Synthetase,84f70d696bea3f87
+2733,Synthetase,f441a9db3444c087
+2734,Synthetase,83f04c50ff197216
+2735,Synthetase,abe3cfeccfcab96e
+2736,Synthetase,24e3ef214df7b90b
+2737,Tyrosine Kinase,1449b5e1580217a5
+2738,Tyrosine Kinase,a7270221b2b82d20
+2739,Tyrosine Kinase,3d356ef89cb55e57
+2740,Tyrosine Kinase,daf7a79de571da49
+2741,Tyrosine Kinase,2d187bc8e23cbf75
+2742,Tyrosine Kinase,95925d80fa451c2a
+2743,Tyrosine Kinase,9180ea65c7f65e6b
+2744,Tyrosine Kinase,465277a257958ee9
+2745,Tyrosine Kinase,40fa39e453fa239d
+2746,Tyrosine Kinase,20d6b37e63b37007
+2747,Tyrosine Kinase,ffbef8216ef1eddf
+2748,Transcription Factor,22bd2a6c19e10223
+2749,Transcription Factor,fabc87262493d2c9
+2750,Transcription Factor,f3f3bac875b1ab5b
+2751,Transcription Factor,90b8071a4872171b
+2752,Transcription Factor,26e849080a14699f
+2753,Transcription Factor,6684d140cbf26338
+2754,Synthase,a93e3228dba04761
+2755,Synthase,3f6480f19691e798
+2756,Synthase,9646b1dad6df7437
+2757,Synthase,721faf9f249ca6cd
+2758,Synthase,4256997e528868e7
+2759,Synthase,f1df6873f731331c
+2760,Synthase,6145468d31afe30a
+2761,Synthase,54a2852774fce823
+2762,Synthase,1cfe610aa6dd9ece
+2763,Ion Channel,03cb2ed66c670892
+2764,Transcription Factor,f193ebfbdb98ec3d
+2765,Transcription Factor,0b6c4452c879c4fb
+2766,Transcription Factor,db2866df283835f7
+2767,Transcription Factor,2abc2d0d343825f0
+2768,Transcription Factor,e373ba8537d06b17
+2769,Transcription Factor,87443857a3f9fdf9
+2770,Transcription Factor,9eda40ba89b7c1d1
+2771,Transcription Factor,113f93a38e7228cc
+2772,Transcription Factor,87443857a3f9fdf9
+2773,Transcription Factor,e373ba8537d06b17
+2774,Transcription Factor,0a902836e3c7ac09
+2775,Synthetase,e9fbc361fc343a7c
+2776,Synthetase,f9b10f1eaac9a224
+2777,G Protein Coupled,04bcc53aa1e99335
+2778,G Protein Coupled,04bcc53aa1e99335
+2779,Synthase,3d6365720e0e53a9
+2780,Synthase,279acbcc8b72065f
+2781,Synthase,d520aaa17958e34f
+2782,Synthase,7a39527e4b4f41f5
+2783,Synthase,d520aaa17958e34f
+2784,G Protein Coupled,3b40f8362d88d9d1
+2785,G Protein Coupled,6924aa004c1daec4
+2786,Synthase,b527897f282c5d6a
+2787,Synthase,b527897f282c5d6a
+2788,Synthase,0c4d94761790d1cd
+2789,Synthase,2c376c486d87d2e1
+2790,Synthase,db50021412ddc619
+2791,Synthase,6efd7303d8bc7ab7
+2792,Synthase,604e7d4116cbb3a7
+2793,Synthase,7e1ad73fa8450fb8
+2794,Synthase,ed0a8246a94d356a
+2795,Synthase,b082d0359577abe0
+2796,G Protein Coupled,b4f7c620e7327ae7
+2797,Synthetase,1b5965e7777c8461
+2798,Synthetase,9b9302bd993f6bf3
+2799,Synthetase,5a3e081a6a7072cf
+2800,Synthetase,272184abf04cd520
+2801,Synthetase,dec67a9b9181bee5
+2802,Synthetase,4b8e53b04474b613
+2803,Synthetase,6fea495bbe094d8f
+2804,Synthetase,5c05f5d3782276f7
+2805,Synthetase,c14144b5354afcde
+2806,Synthetase,777a4481bcfc66e1
+2807,Synthetase,9c3c7d0aed5fabd8
+2808,Transcription Factor,698fa308d01e5d51
+2809,Transcription Factor,6355028bf9982408
+2810,Tyrosine Kinase,8865d1a859b2f276
+2811,Tyrosine Kinase,17ba6fa4d4a7dd2c
+2812,Tyrosine Kinase,9a34ec1a845eeff4
+2813,Tyrosine Kinase,995fbbf6de835c4f
+2814,Tyrosine Kinase,0eecd7082f0f40f4
+2815,Tyrosine Kinase,0ab75dfcd382db47
+2816,Tyrosine Kinase,0513cb471751f6c1
+2817,Tyrosine Kinase,ad238ca73226335f
+2818,Transcription Factor,7d440df9bef2c61a
+2819,Transcription Factor,b7dc72d4bef8299b
+2820,Transcription Factor,b4d32a681a906ab8
+2821,Transcription Factor,d188d18352e8d38b
+2822,Transcription Factor,cd2e1e247b95b411
+2823,Transcription Factor,e6a55fabbf832471
+2824,Transcription Factor,e6a55fabbf832471
+2825,Ion Channel,fc2025454b68973a
+2826,Ion Channel,145cb489ca925cb7
+2827,Ion Channel,c199481005714423
+2828,Ion Channel,b703c45e0716da6c
+2829,Ion Channel,f9720d86d7b3e4f2
+2830,Ion Channel,2704c7dea9826cad
+2831,Ion Channel,06ed1e761157e5eb
+2832,Ion Channel,d6dfaabb47432c1e
+2833,Ion Channel,eda1792e50ca4228
+2834,Ion Channel,7f6be3a7c3a73a5e
+2835,Ion Channel,9fa9e1e65662bf75
+2836,Ion Channel,ceb1437f7673b69a
+2837,Transcription Factor,edf7d2427e2b0448
+2838,Transcription Factor,edf7d2427e2b0448
+2839,Transcription Factor,493293bc9db1d384
+2840,G Protein Coupled,34a117eb61ce793e
+2841,G Protein Coupled,ef1f30bd755f9d36
+2842,G Protein Coupled,34a117eb61ce793e
+2843,G Protein Coupled,34a117eb61ce793e
+2844,G Protein Coupled,91498336b4e72e80
+2845,G Protein Coupled,3fce503378194fb9
+2846,G Protein Coupled,37ccaf113532a116
+2847,G Protein Coupled,ef34df884b168880
+2848,G Protein Coupled,64042a7ec58f33a5
+2849,Synthetase,510df45ef7937e67
+2850,Synthetase,67c4898cb195d210
+2851,Synthetase,83f32a36f1e87890
+2852,G Protein Coupled,952519ca50f0c049
+2853,G Protein Coupled,14defb1344609ef5
+2854,G Protein Coupled,1015dedc979b39ed
+2855,Synthase,c4b0a52ed2642e95
+2856,Synthase,1b761a60516011e0
+2857,Transcription Factor,afae2a5e79458798
+2858,Transcription Factor,5a327f89017ef813
+2859,G Protein Coupled,4dae24608face83c
+2860,G Protein Coupled,4dae24608face83c
+2861,G Protein Coupled,4dae24608face83c
+2862,G Protein Coupled,4dae24608face83c
+2863,G Protein Coupled,440b18ae90bfb250
+2864,G Protein Coupled,dfc85a65d87971a5
+2865,Tyrosine Phosphatase,f30327ac542bbef6
+2866,Tyrosine Phosphatase,fba3ef454bcec10e
+2867,Tyrosine Phosphatase,a23fb1eb41dd4993
+2868,Tyrosine Phosphatase,1d40b0de05ce987f
+2869,Tyrosine Phosphatase,93da659df2154a75
+2870,Tyrosine Phosphatase,082e79f04408fc1e
+2871,Tyrosine Phosphatase,ae0bad53ccef6a56
+2872,Tyrosine Phosphatase,f19bef1e7b0032a8
+2873,Tyrosine Phosphatase,eae5c9f644b6c4fe
+2874,Tyrosine Phosphatase,01023c1d5a95a680
+2875,Transcription Factor,61293561487c8ee8
+2876,Transcription Factor,61293561487c8ee8
+2877,Transcription Factor,22c7f92f6cc3bedf
+2878,Transcription Factor,8fa7359508dc98dd
+2879,G Protein Coupled,9dfcb9ce799ba638
+2880,Ion Channel,42ef8c5158dc4cea
+2881,Ion Channel,5a052b992361541e
+2882,Synthase,3fde541c7cb14c3f
+2883,Transcription Factor,a4f8c3653f8f3451
+2884,Synthetase,b5485ebd8d302021
+2885,Synthetase,22240540401015fb
+2886,Synthetase,a1b2f7815e652aac
+2887,Synthetase,0a5c42ec37ed6956
+2888,Synthetase,22240540401015fb
+2889,Tyrosine Kinase,d6d9fb7117353be8
+2890,Tyrosine Kinase,04c5db78d9022de8
+2891,Tyrosine Kinase,d7cb9c5048f9a186
+2892,Tyrosine Kinase,c290e91e20581046
+2893,Tyrosine Kinase,617023c4b56ed824
+2894,Tyrosine Kinase,77d456ffe3c95bb4
+2895,Tyrosine Kinase,a89e2216e7b8d6a3
+2896,Tyrosine Kinase,7d1e4bd9bb87afc6
+2897,Tyrosine Kinase,d6d9fb7117353be8
+2898,Tyrosine Kinase,cdb6b8292773f3f7
+2899,Transcription Factor,92702d69ce978207
+2900,Transcription Factor,92702d69ce978207
+2901,Synthetase,454f4eef7a95ee64
+2902,Synthetase,00037fc16c9bc82d
+2903,Synthetase,7e55c82e22ac6e53
+2904,Synthetase,131c76c52e04b879
+2905,Synthase,76125e359fb09aed
+2906,Synthase,3f77230ec99bde82
+2907,Synthase,b4d7261ba89b305d
+2908,Synthase,2943229ec7c52770
+2909,Synthase,d83d93e7e6c333f5
+2910,Ion Channel,f14a7991fd5d234f
+2911,Ion Channel,f14a7991fd5d234f
+2912,Ion Channel,f14a7991fd5d234f
+2913,Ion Channel,f14a7991fd5d234f
+2914,Ion Channel,be73cc104698a235
+2915,Ion Channel,7fbfa992471a163b
+2916,Ion Channel,b10212213735d81b
+2917,Transcription Factor,b2b9780f6fdc8af6
+2918,Transcription Factor,38510df27c3537c2
+2919,Transcription Factor,aacd892ec831ce00
+2920,Transcription Factor,b2e4b8238f130a4d
+2921,Transcription Factor,a764847662e95a52
+2922,Transcription Factor,29f45e6885fb7a31
+2923,Transcription Factor,0076c26ce64a42d8
+2924,Transcription Factor,0a9e3d83c2707f3a
+2925,Transcription Factor,de720b4f54dc1898
+2926,Transcription Factor,5fc3f8fa787c4613
+2927,Transcription Factor,b3e07f86893f8e8c
+2928,Transcription Factor,79981d149effb00f
+2929,Transcription Factor,3945b462b6a43aae
+2930,Transcription Factor,3b1da9c309d033ab
+2931,Transcription Factor,2f6466515997aabd
+2932,Transcription Factor,20683e7c2794fb75
+2933,Transcription Factor,e682d5ec1c9e8925
+2934,Transcription Factor,1a402964fdb887b8
+2935,Transcription Factor,28e909e8232c6cc6
+2936,Transcription Factor,3b516a5a92a1e6bd
+2937,Transcription Factor,4500f88539c6d04c
+2938,Transcription Factor,0bacfaa61af74094
+2939,Transcription Factor,4681973949849272
+2940,Transcription Factor,bbc9177c3e2a55e1
+2941,Transcription Factor,412fd1965c3d8cf6
+2942,Transcription Factor,0c5dea2d898faa8d
+2943,Transcription Factor,c7657b5830ebdfd4
+2944,Transcription Factor,2f6466515997aabd
+2945,Transcription Factor,9b296c0900fe2492
+2946,Transcription Factor,5b878504167a4136
+2947,Transcription Factor,79981d149effb00f
+2948,Transcription Factor,1bb8245ce9770111
+2949,Transcription Factor,39cf5e8a2d37d71c
+2950,Transcription Factor,9c41b7e356b0411e
+2951,Transcription Factor,2f6466515997aabd
+2952,Transcription Factor,d08dfb78480de5a3
+2953,Transcription Factor,4f0e911408c9349a
+2954,Transcription Factor,caad52912e6ef663
+2955,Transcription Factor,5cd5a2e4db3c3eae
+2956,Transcription Factor,5cd5a2e4db3c3eae
+2957,Transcription Factor,257bdf2d5b0b3057
+2958,Transcription Factor,22b548b646c6a9f0
+2959,Transcription Factor,6faa26644b62dad4
+2960,Transcription Factor,3ff006193d77274e
+2961,Transcription Factor,2c6bc5db62fbf2c0
+2962,Transcription Factor,ca3445b7f1a28354
+2963,Transcription Factor,6faa26644b62dad4
+2964,Transcription Factor,e0a41bcc294da7bb
+2965,Transcription Factor,e0a41bcc294da7bb
+2966,Transcription Factor,22b73ed601c50155
+2967,Transcription Factor,5ec4f648dca43120
+2968,Transcription Factor,1dc9e263f8bb7f11
+2969,Transcription Factor,daea4a2bc4fe8829
+2970,Transcription Factor,273f2dd79b7c620f
+2971,G Protein Coupled,4882c9e8d28a05bf
+2972,G Protein Coupled,d28b76fb723572af
+2973,G Protein Coupled,19eee40b1bfdee0d
+2974,G Protein Coupled,4addd37c3c69f189
+2975,G Protein Coupled,884b3952a40968c8
+2976,G Protein Coupled,50196b9d859010a7
+2977,G Protein Coupled,02801a0aa6be761b
+2978,G Protein Coupled,18b06bca11b22232
+2979,G Protein Coupled,bef2d70b9ee7e9ba
+2980,G Protein Coupled,00a9b0f7a8f26c2e
+2981,G Protein Coupled,0c9c14cb4a59bca5
+2982,G Protein Coupled,586e7a624393ddc5
+2983,G Protein Coupled,a4a9c451397a1b3d
+2984,G Protein Coupled,d480c64b223f7f1f
+2985,G Protein Coupled,e8564658be29d6db
+2986,G Protein Coupled,d531bad43d329313
+2987,G Protein Coupled,b0c2baf5703b7bd4
+2988,Transcription Factor,3b563e8c2b9c46e6
+2989,Synthase,38fe928be9c458e9
+2990,Ion Channel,0094fc9106085379
+2991,Ion Channel,8c01795d32293bfe
+2992,Ion Channel,6766ace545eeba60
+2993,Ion Channel,0094fc9106085379
+2994,Transcription Factor,1ac257010b789986
+2995,Synthase,5952259b3d397f20
+2996,Synthase,5952259b3d397f20
+2997,Transcription Factor,57607f2654901523
+2998,Transcription Factor,71b3d3f0aedb9686
+2999,Transcription Factor,1a665bc0e3412e07
+3000,Transcription Factor,999ca7ae8d72e0f4
+3001,Transcription Factor,7d2b4c6ee8609545
+3002,Ion Channel,4d71434cab1876fb
+3003,Transcription Factor,93dbdaa678032605
+3004,Transcription Factor,120a250a59e99cc7
+3005,Transcription Factor,d188d18352e8d38b
+3006,Transcription Factor,4be7ba8625820ff0
+3007,Synthase,8c02dae0148e5f87
+3008,Synthase,f7a03fa7f4eb7780
+3009,Synthase,64b676caddd46b6b
+3010,Synthase,fd449d431d4d5bb4
+3011,Synthase,4a56bbd15d69ed29
+3012,Synthase,93e83e2de9f87716
+3013,Synthase,6f9dc90c9110c710
+3014,Synthase,eec4ef57e31222db
+3015,Synthase,0e6dd047ef03db8b
+3016,Synthase,fd449d431d4d5bb4
+3017,Tyrosine Phosphatase,466ce5c4e6dc0cb4
+3018,Tyrosine Phosphatase,f9d09e0385484da2
+3019,Tyrosine Phosphatase,340f9b3a59682079
+3020,Tyrosine Phosphatase,880d791f0fc2c3f1
+3021,Tyrosine Phosphatase,791714439fb2497c
+3022,Tyrosine Phosphatase,010f908f1a518afb
+3023,Tyrosine Phosphatase,9326de78120d5572
+3024,G Protein Coupled,e34fd97b01b5572c
+3025,Transcription Factor,2f2d52fa4bddf453
+3026,Transcription Factor,6142532f62bc5874
+3027,Transcription Factor,6142532f62bc5874
+3028,Transcription Factor,63879deda3d7262b
+3029,Transcription Factor,fcd60f9bc25f061f
+3030,Transcription Factor,46bd62340207480d
+3031,Transcription Factor,680e01322d8db6e9
+3032,Transcription Factor,990159eac19dafbd
+3033,Transcription Factor,990159eac19dafbd
+3034,Transcription Factor,990159eac19dafbd
+3035,Transcription Factor,0b4a17877321b96a
+3036,G Protein Coupled,a80798e3549997be
+3037,G Protein Coupled,ba00348934d644e8
+3038,G Protein Coupled,a80798e3549997be
+3039,G Protein Coupled,670e295767673884
+3040,G Protein Coupled,81e5403d37364950
+3041,G Protein Coupled,670e295767673884
+3042,Tyrosine Kinase,9673474feab64e01
+3043,Tyrosine Kinase,e9be752c80fd722a
+3044,Tyrosine Kinase,e9be752c80fd722a
+3045,Tyrosine Phosphatase,3d6a016818379730
+3046,Tyrosine Phosphatase,0bdbcc7b74496984
+3047,Tyrosine Phosphatase,d620c26651c5a21e
+3048,Tyrosine Phosphatase,c04b72b3351c4ff7
+3049,Tyrosine Phosphatase,3d6a016818379730
+3050,Tyrosine Phosphatase,0bdbcc7b74496984
+3051,Synthetase,1d6e24bc59352b33
+3052,Synthetase,fc0c625a637ee722
+3053,Synthetase,1d6e24bc59352b33
+3054,Synthetase,1d6e24bc59352b33
+3055,Synthetase,173ea2c82160bd06
+3056,Synthetase,bd16bb18df7da311
+3057,Synthetase,e8ecd52151b23e43
+3058,Synthetase,31311a785df5c36c
+3059,Synthetase,e8a7344e6f57e2d2
+3060,Synthetase,7f4126253e5846f0
+3061,Synthetase,7626e00c5a582e84
+3062,Synthetase,1d6e24bc59352b33
+3063,G Protein Coupled,ce01656c8feb7576
+3064,Tyrosine Kinase,4911c570757a2723
+3065,Tyrosine Kinase,229b0e9a7cb17b06
+3066,Tyrosine Kinase,77784d341791b054
+3067,Tyrosine Kinase,4911c570757a2723
+3068,Tyrosine Kinase,fd37d432e3928bc3
+3069,Tyrosine Kinase,d8fca3a58007a2dd
+3070,Tyrosine Kinase,cf96c8f6cf403ddc
+3071,Tyrosine Kinase,68d049bb5218e383
+3072,Tyrosine Kinase,cf96c8f6cf403ddc
+3073,Tyrosine Kinase,302bbc9c5f2baf95
+3074,Tyrosine Kinase,302bbc9c5f2baf95
+3075,Tyrosine Kinase,302bbc9c5f2baf95
+3076,Tyrosine Kinase,302bbc9c5f2baf95
+3077,Tyrosine Kinase,302bbc9c5f2baf95
+3078,Tyrosine Kinase,302bbc9c5f2baf95
+3079,Tyrosine Kinase,302bbc9c5f2baf95
+3080,Tyrosine Kinase,302bbc9c5f2baf95
+3081,Tyrosine Kinase,302bbc9c5f2baf95
+3082,Tyrosine Kinase,e1732846493a3cfa
+3083,Synthetase,1849951a915afbb8
+3084,Synthetase,a145f1d0318a2744
+3085,Synthetase,3a81fec2b4a1f7a8
+3086,Synthetase,f1b4fc4919fe5afe
+3087,Synthase,766dcabf3a794a5a
+3088,Synthase,7b0f47f38c4e9cc8
+3089,Synthase,359e5ce2d66c665d
+3090,Synthase,01fe1d5e05f85076
+3091,Synthase,16c21e4385c0eb50
+3092,Synthase,d5a5a8e4339816ed
+3093,Synthase,766dcabf3a794a5a
+3094,Synthase,3b130148f6c1df6e
+3095,Synthase,703408caae51fe60
+3096,Synthase,48755d732175078d
+3097,Tyrosine Kinase,7c625379bdfdd431
+3098,Tyrosine Kinase,4bc20d75c7cceb1a
+3099,Tyrosine Kinase,4bf3dc97660785b5
+3100,Tyrosine Kinase,1256dd580a1066ac
+3101,Tyrosine Kinase,877dcbc03115022b
+3102,Tyrosine Kinase,c88ac876a21779e0
+3103,Tyrosine Kinase,35febfa635e1b13b
+3104,Tyrosine Kinase,83eab89177fd0ba6
+3105,Tyrosine Kinase,ba77bb0c571f4cd0
+3106,Tyrosine Kinase,88b034cf983b6905
+3107,Tyrosine Kinase,4bf3dc97660785b5
+3108,Synthase,4fe985e90f5a87d8
+3109,Synthase,4bcb51019c3cd4fa
+3110,Synthase,19de03ce5ff6286c
+3111,Synthase,4c2d7a7295a26b20
+3112,Synthase,19de03ce5ff6286c
+3113,Synthase,5b7d510ebb4157dd
+3114,Synthase,02ef840e5827f9b8
+3115,Synthase,b937d0576bd00d41
+3116,Synthase,ff17b73fca858e28
+3117,Synthase,a00bb5fd4df05fbb
+3118,Synthase,9398c20182cc4287
+3119,G Protein Coupled,703e18bf5df5607e
+3120,G Protein Coupled,695cf887ff9a9c75
+3121,G Protein Coupled,71730360c2cd25c6
+3122,G Protein Coupled,3bdcc599a08521b1
+3123,G Protein Coupled,0d546c302041ac61
+3124,G Protein Coupled,8bce2276d270a49e
+3125,G Protein Coupled,90790531dfb3072a
+3126,G Protein Coupled,dd6fbe37e2f949d8
+3127,G Protein Coupled,ad30bca678edf73f
+3128,G Protein Coupled,90790531dfb3072a
+3129,G Protein Coupled,e11551c7f7ae1d68
+3130,G Protein Coupled,af342363d9f5529f
+3131,G Protein Coupled,695cf887ff9a9c75
+3132,G Protein Coupled,0d546c302041ac61
+3133,G Protein Coupled,06f9b8ac3951c789
+3134,G Protein Coupled,06f9b8ac3951c789
+3135,G Protein Coupled,60a1b65c794932fe
+3136,G Protein Coupled,06f9b8ac3951c789
+3137,G Protein Coupled,06f9b8ac3951c789
+3138,Ion Channel,d8d2566413274bee
+3139,Ion Channel,e651463dfb92b866
+3140,Ion Channel,5fb18b74ace36f76
+3141,G Protein Coupled,0be6e09c3e5656bf
+3142,G Protein Coupled,db6d2b64035701b6
+3143,G Protein Coupled,c00a3fec19cdc82e
+3144,G Protein Coupled,77ada5381a4da6f1
+3145,G Protein Coupled,8523fc5b2e456554
+3146,G Protein Coupled,6e1b392f0d6b6a80
+3147,G Protein Coupled,b84a2ff8e00716e2
+3148,G Protein Coupled,4bbfd2e490e10dd0
+3149,G Protein Coupled,fbd5ba77d6bbded9
+3150,Tyrosine Kinase,e54e2c140aafee55
+3151,Tyrosine Kinase,e54e2c140aafee55
+3152,Tyrosine Kinase,e54e2c140aafee55
+3153,Tyrosine Kinase,4a07ff3a0f513ea4
+3154,Tyrosine Kinase,e54e2c140aafee55
+3155,Transcription Factor,8238157c36c0d6a5
+3156,Transcription Factor,9c908273b91f418d
+3157,Transcription Factor,33113b57116c8dcb
+3158,Transcription Factor,1186b2623cf5b011
+3159,Transcription Factor,422f431e7b79fb49
+3160,Transcription Factor,4712e090e98a5efa
+3161,Transcription Factor,9a7d761191fab66d
+3162,Transcription Factor,251039db51a156d2
+3163,Transcription Factor,960dbfc4e1f41a23
+3164,Transcription Factor,4712e090e98a5efa
+3165,Synthase,5212c79b8ebfc421
+3166,Synthase,a68d0024431c51f7
+3167,Synthase,65277250da471533
+3168,Transcription Factor,ed257b1829196258
+3169,Transcription Factor,9fcae3138850e959
+3170,Transcription Factor,61d4bffee6a03c44
+3171,Transcription Factor,edf7d2427e2b0448
+3172,Transcription Factor,edf7d2427e2b0448
+3173,Transcription Factor,493293bc9db1d384
+3174,G Protein Coupled,82c24b840795600d
+3175,G Protein Coupled,c61b018cf7a5501a
+3176,G Protein Coupled,82c24b840795600d
+3177,Synthase,27b6f834a233451a
+3178,Synthase,5619ced184328e90
+3179,Synthase,32f5ce926cd7b9dc
+3180,Synthase,4eda011eb1a7272a
+3181,Synthase,4d9b74c70b6c300d
+3182,Synthase,7bdcc6b40ae55258
+3183,Synthase,7d1a3bf9fc7ce704
+3184,Synthase,3cc3b79a416eeeaf
+3185,Synthase,32f5ce926cd7b9dc
+3186,Transcription Factor,30304ab846fa15b7
+3187,G Protein Coupled,efd08303a332f43d
+3188,Transcription Factor,dec6afc2ad45b6a2
+3189,Transcription Factor,c39bc1f7ac7a2bc7
+3190,Synthase,7ef58a86efa7cc08
+3191,Synthase,001baa0250f20a26
+3192,Transcription Factor,33f8bb32a0e7f93f
+3193,G Protein Coupled,5f18e1a503beb43a
+3194,G Protein Coupled,1f0f1dc437b4e904
+3195,G Protein Coupled,abaf520bbac9f63e
+3196,Transcription Factor,b571258a3c6624fd
+3197,Transcription Factor,67cf19ad7dd06761
+3198,Transcription Factor,66b833be53237f7e
+3199,Transcription Factor,b571258a3c6624fd
+3200,Transcription Factor,93bfb0465fc90f5b
+3201,Transcription Factor,c9e894f3d98ae3e3
+3202,Transcription Factor,46c72e414271ce33
+3203,G Protein Coupled,9a1558fd538995ec
+3204,Synthase,58dcf8eee49d495e
+3205,Synthase,446f3a99c1ca7232
+3206,Synthase,446f3a99c1ca7232
+3207,Synthase,446f3a99c1ca7232
+3208,Synthase,446f3a99c1ca7232
+3209,Synthase,1dd736ebac823861
+3210,Synthase,446f3a99c1ca7232
+3211,Synthase,bd9f996b012a923a
+3212,Tyrosine Phosphatase,f36f1f860fa57d75
+3213,Tyrosine Phosphatase,6cc931f06be107c0
+3214,Tyrosine Phosphatase,f36f1f860fa57d75
+3215,Tyrosine Phosphatase,5ed7aaefce4dec04
+3216,Tyrosine Phosphatase,12767c101e8e268c
+3217,Tyrosine Phosphatase,eb21abefd92b9c4c
+3218,Tyrosine Phosphatase,f339e2438a7480ee
+3219,Tyrosine Phosphatase,9734a91e0bd346b0
+3220,Tyrosine Phosphatase,12767c101e8e268c
+3221,Tyrosine Phosphatase,78458f5ea289e3bd
+3222,Tyrosine Phosphatase,9e6b950dcbb020e3
+3223,Tyrosine Phosphatase,12767c101e8e268c
+3224,Tyrosine Phosphatase,b969bc8fc3d3e099
+3225,Tyrosine Phosphatase,c5f3785805db6d61
+3226,Tyrosine Phosphatase,f36f1f860fa57d75
+3227,Tyrosine Phosphatase,5ed7aaefce4dec04
+3228,Tyrosine Phosphatase,f36f1f860fa57d75
+3229,Tyrosine Phosphatase,0770934cd58df19c
+3230,Tyrosine Phosphatase,159996e8128bdde2
+3231,Tyrosine Phosphatase,326a4ac3534482e7
+3232,Tyrosine Phosphatase,1fb83ce7e38df509
+3233,Tyrosine Phosphatase,891a4f8924942401
+3234,Tyrosine Phosphatase,f36f1f860fa57d75
+3235,Tyrosine Phosphatase,f339e2438a7480ee
+3236,Tyrosine Phosphatase,1ed316e698ce4707
+3237,Tyrosine Phosphatase,9e26097a6009fb89
+3238,Tyrosine Phosphatase,f339e2438a7480ee
+3239,Tyrosine Phosphatase,12767c101e8e268c
+3240,G Protein Coupled,872492e74d03902e
+3241,Synthetase,4e26f4a9c2f10615
+3242,Synthase,9f46186cfa089d2b
+3243,Synthase,9f46186cfa089d2b
+3244,Synthase,f8745143913b59d6
+3245,Synthase,255f63075ecc32b0
+3246,Synthase,90a0206c5d0f81a3
+3247,Transcription Factor,edf7d2427e2b0448
+3248,Transcription Factor,edf7d2427e2b0448
+3249,Transcription Factor,493293bc9db1d384
+3250,Tyrosine Phosphatase,f853d0653fd445dd
+3251,Tyrosine Phosphatase,29c1189fb57e3905
+3252,Tyrosine Phosphatase,8408c356451b1c40
+3253,Tyrosine Phosphatase,86125224bf7cc98a
+3254,Tyrosine Phosphatase,f853d0653fd445dd
+3255,Tyrosine Phosphatase,9dc8de1347f02621
+3256,Tyrosine Phosphatase,f8a6d022e634e7d9
+3257,Transcription Factor,3fd2eafbc8f3853c
+3258,Transcription Factor,003125aada326b27
+3259,Transcription Factor,bfffe022c444f76d
+3260,Transcription Factor,50a157a81a57c295
+3261,Transcription Factor,978575b823e79cc6
+3262,Transcription Factor,7e133aee6977c630
+3263,Transcription Factor,e6dddf9446dba8ea
+3264,Transcription Factor,3fd2eafbc8f3853c
+3265,Transcription Factor,fa99543f3848ebe2
+3266,Transcription Factor,af5e497c30c1c6b5
+3267,Transcription Factor,e409612e7f7e2322
+3268,Transcription Factor,e0a07cf13b0407b1
+3269,Transcription Factor,d0c1f5e44729add8
+3270,G Protein Coupled,4c437fafac7aa5d4
+3271,G Protein Coupled,b5e544ac220cc340
+3272,G Protein Coupled,ef02d4d48a5475e8
+3273,G Protein Coupled,1f428fbe3a8d55ec
+3274,G Protein Coupled,72b5dda93bd3776d
+3275,Synthetase,d4c0ac661b935289
+3276,Synthetase,dafac4e6b290a011
+3277,Synthetase,5436b46daeffbe47
+3278,Synthetase,4a2f0a67a05f9dd1
+3279,Synthetase,e36f8122018628f6
+3280,Synthetase,e36f8122018628f6
+3281,Synthetase,2cf94a54a07aa1ba
+3282,Synthetase,9c20397ec9941b6d
+3283,Synthetase,2cf94a54a07aa1ba
+3284,Synthetase,387b32a4f355de7f
+3285,Synthetase,b9494f3bc1e4251b
+3286,Synthase,831cabe6b6e4d568
+3287,Synthase,831cabe6b6e4d568
+3288,Synthase,0333d00bfab6caae
+3289,Synthase,831cabe6b6e4d568
+3290,Synthase,7b6be0f301892684
+3291,Synthase,bc6ce8d66a5988e1
+3292,Synthase,bc6ce8d66a5988e1
+3293,Synthase,bb79eaada36637ea
+3294,Synthase,1e9ecf0b3b425bcc
+3295,Synthase,bb79eaada36637ea
+3296,Transcription Factor,b52670f8c6243664
+3297,Transcription Factor,c79d7c792fca8739
+3298,Synthase,40637b391c42b5c0
+3299,Synthase,86a40c18968d1f49
+3300,Synthase,f10560495fcc2cc5
+3301,Synthase,2de1c985f7cc7dca
+3302,Synthase,025eb1392a7886e0
+3303,Synthase,d995321ae874ea86
+3304,Synthase,efe0fe206adfd1e3
+3305,Synthase,bf84a668e364e951
+3306,Synthase,ad720bc5d45a8bf6
+3307,Synthase,a5d1ae797725ef48
+3308,Synthase,b7c993c50fb2a3b8
+3309,Synthase,b7c993c50fb2a3b8
+3310,Synthase,deefd7ae34126eb4
+3311,Synthase,fc774d0afd502848
+3312,Synthase,0b2679d162afb3ef
+3313,Synthase,e93be841a11c7729
+3314,Synthase,c37d67da146f2903
+3315,Synthase,41f69bd7f4f2eb51
+3316,Synthase,ba22f3d0567290d7
+3317,Synthase,2b7e872abc39c5ad
+3318,Synthase,343e766969d6c3f1
+3319,Synthase,020e75b660b7baa7
+3320,Ion Channel,1c682b6a60f1062b
+3321,Ion Channel,112b73ea92822f4b
+3322,Ion Channel,8e39b3f5224bc87d
+3323,Ion Channel,8598ca18de5e6f8f
+3324,Ion Channel,f935d2a747fdf62a
+3325,Ion Channel,7a56a23938c1fa4f
+3326,Ion Channel,824aa359c2d462da
+3327,Ion Channel,162135c9fc4f75c1
+3328,Ion Channel,1f283cb07eb51305
+3329,Ion Channel,175ef6b396410df5
+3330,Ion Channel,824aa359c2d462da
+3331,Synthase,992d2197e8706a81
+3332,Synthase,1e9122a97479d01f
+3333,Synthase,91abac4f33b4fce6
+3334,Synthase,5e5ea96d7816c387
+3335,Synthase,d23d3c1f0d0863d0
+3336,Synthase,7a109338b176da88
+3337,Synthase,ce1c48cc100980aa
+3338,Synthase,bfb3b7787005a783
+3339,Synthase,f2fea7d5700aa568
+3340,G Protein Coupled,da375ac494e11761
+3341,G Protein Coupled,172b7fe7ebb2f115
+3342,G Protein Coupled,c5d96a26bdb9131f
+3343,G Protein Coupled,5d34fa61e7ded28e
+3344,G Protein Coupled,ba0741fc11ad333d
+3345,Transcription Factor,edf7d2427e2b0448
+3346,Transcription Factor,edf7d2427e2b0448
+3347,Synthase,be20eee1275ac1d4
+3348,Synthase,be20eee1275ac1d4
+3349,Synthase,be20eee1275ac1d4
+3350,Transcription Factor,89fcbed730e3ec8e
+3351,Transcription Factor,bbcf1db87255a347
+3352,Transcription Factor,8938102fbd2d9775
+3353,Transcription Factor,67daaa2e082e471a
+3354,Transcription Factor,67daaa2e082e471a
+3355,Transcription Factor,923d35b807647919
+3356,Transcription Factor,cfcf7210d2a81b29
+3357,Transcription Factor,ea6e56a1ff7d093a
+3358,Transcription Factor,6b5c199fe5e3bd66
+3359,Transcription Factor,6b5c199fe5e3bd66
+3360,Synthase,2f1d6a780be93b84
+3361,Synthase,79ee4d4a6961b305
+3362,Synthase,ec866c672b248b27
+3363,Synthase,2f1d6a780be93b84
+3364,Synthase,babff8989a45e26d
+3365,Synthase,79ee4d4a6961b305
+3366,Synthase,8ac306743b4b9c8b
+3367,Synthase,2f1d6a780be93b84
+3368,Synthase,b2ed52a6a67a8850
+3369,Tyrosine Kinase,22e63730965615d2
+3370,Tyrosine Kinase,445217a937f3d08f
+3371,Tyrosine Kinase,a978cbc1785b813b
+3372,Synthetase,a46e005422628586
+3373,Synthetase,67c4898cb195d210
+3374,Synthetase,3221887c2844dd88
+3375,Ion Channel,1b3722a293a0c984
+3376,Ion Channel,0d1fc6e6c69ab823
+3377,Ion Channel,b974678fcb5cc747
+3378,Ion Channel,694c974ff3568255
+3379,Transcription Factor,5a18e93467748026
+3380,Ion Channel,19766505103a3eac
+3381,Ion Channel,280c5a67d74e85cd
+3382,Ion Channel,29830c6131333666
+3383,Ion Channel,fae3782bd19ca1ff
+3384,Tyrosine Phosphatase,bffc1c4d21ceb247
+3385,Tyrosine Phosphatase,be52ef7cccc6a06a
+3386,Tyrosine Phosphatase,d4eb048fe18e670b
+3387,Tyrosine Phosphatase,5272b3b4f46bf120
+3388,Tyrosine Phosphatase,1aa7828c3a26db99
+3389,Tyrosine Phosphatase,f486601d6b3a841c
+3390,Tyrosine Phosphatase,c99f296ca880ce47
+3391,Tyrosine Phosphatase,30177a6ba7031a33
+3392,Tyrosine Phosphatase,732cd9596815e8e5
+3393,Tyrosine Phosphatase,42bd578de399cd1f
+3394,Transcription Factor,3a6a6422c98be295
+3395,Transcription Factor,d58c94577f229331
+3396,Transcription Factor,a0f9a0531de73bac
+3397,Transcription Factor,2b5440af448ad273
+3398,Tyrosine Phosphatase,b4a1bfee8070d284
+3399,Tyrosine Phosphatase,64d9743fd4128ed4
+3400,Tyrosine Phosphatase,7c6e8d51c9ee62d3
+3401,Tyrosine Phosphatase,a8e7bdb2c48ef6a5
+3402,Tyrosine Phosphatase,a0d11bc3c7444994
+3403,Tyrosine Phosphatase,71e11241425432a2
+3404,Tyrosine Phosphatase,5836ddcb6c5878af
+3405,Tyrosine Phosphatase,2dae750e3ca1a457
+3406,Tyrosine Phosphatase,31cd4dc9a00dab1e
+3407,Tyrosine Phosphatase,c185c009a45b9248
+3408,Tyrosine Phosphatase,31cd4dc9a00dab1e
+3409,Tyrosine Phosphatase,3e6c9ea486348431
+3410,Synthase,5d094f7fc73d25f3
+3411,Synthase,5d094f7fc73d25f3
+3412,Synthase,f84a00231fe6067d
+3413,Synthetase,7da0bc246510ddbc
+3414,Synthetase,4ca1163a8f95b11d
+3415,Synthetase,7da0bc246510ddbc
+3416,Synthetase,f6039ee80029248e
+3417,Synthase,441da22b0873442f
+3418,Synthase,22b7cafd521f7035
+3419,Synthase,e3b75e55441bdb51
+3420,Synthase,7d54a19378e1b387
+3421,Synthase,330db7e51b71caec
+3422,G Protein Coupled,fe93dfdbf8758015
+3423,Synthetase,df8e6ec3dd73d388
+3424,Synthetase,12f5423d4815ecc1
+3425,Synthetase,480c548998038a71
+3426,Synthetase,e7da0f9da58ce312
+3427,Synthetase,8a752ab7d4705a26
+3428,Synthetase,6541b8b2003d1492
+3429,Synthetase,56e9035613f2927e
+3430,Synthetase,014676bc492fbe53
+3431,G Protein Coupled,986f7067c4788b6d
+3432,G Protein Coupled,5c06e51298e35380
+3433,G Protein Coupled,93710009f1496057
+3434,Synthetase,659af3f5e3760c70
+3435,Synthetase,659af3f5e3760c70
+3436,Synthetase,9f068b62189476d6
+3437,Synthetase,ba76bde158ba675a
+3438,Synthetase,4588f4c17371b4fe
+3439,Synthetase,59f9a9ef0a3969dd
+3440,Ion Channel,e7922864c65f628a
+3441,Ion Channel,560e7ec631f5ae4a
+3442,Ion Channel,2c8dab2e1015afcc
+3443,Ion Channel,09b68dfac7fc19fd
+3444,Ion Channel,af4a68b8ef6d3fe9
+3445,Ion Channel,a77df26790325898
+3446,Ion Channel,337f99c1fb701de3
+3447,Ion Channel,950e35d135810819
+3448,Ion Channel,eb9cbfff6639ac5a
+3449,Ion Channel,14df051834702743
+3450,Transcription Factor,9a64d6b8028f8559
+3451,Transcription Factor,d96af5a77f11a2ec
+3452,Synthetase,57ebcc32d7f7c08e
+3453,Synthetase,1a3cedf5bb496e90
+3454,Synthetase,0ab2520a99055e83
+3455,Synthetase,15cfcf52fba202b0
+3456,Synthetase,633a288ca632f133
+3457,Synthetase,5d29ef9af6485ef0
+3458,Synthetase,8b1aa9675b9bf3c1
+3459,Synthetase,9bf83fb427542ba7
+3460,Synthetase,9126ec11a9ef709d
+3461,Synthetase,2e64a2329acda8be
+3462,Synthetase,1ca0ba8f5c38f497
+3463,Synthetase,613e4cf30bba6b38
+3464,Synthetase,16b56516bc508739
+3465,Synthetase,61348c2dfe865448
+3466,Synthetase,74787cb1c13485ba
+3467,Synthetase,b3e3ffd967497901
+3468,Synthetase,029fd075872f241a
+3469,Transcription Factor,fe2463a516bcae81
+3470,Transcription Factor,287e6ed89cb27c42
+3471,Transcription Factor,fe2463a516bcae81
+3472,Synthase,f25b589ece00c692
+3473,Synthase,461fccdc195e628e
+3474,Synthase,b50db41143fd0e28
+3475,Transcription Factor,3bafcfbdd13ffb89
+3476,Synthase,1469f00b43a6d4a6
+3477,Synthase,1469f00b43a6d4a6
+3478,Synthase,1469f00b43a6d4a6
+3479,Synthase,7e671752c127c5e5
+3480,Synthase,b4842cdd561860b2
+3481,Synthase,5e5e5e359a12df78
+3482,Transcription Factor,77b0af30a88d4f6b
+3483,Transcription Factor,b5cfbec1dd82dc34
+3484,Transcription Factor,01a8bca7f24479cf
+3485,Transcription Factor,a746a41780648b88
+3486,Transcription Factor,2aaf892561fcd76b
+3487,Transcription Factor,53997c6ad4eb818f
+3488,Transcription Factor,f91a1cb46a8d1a70
+3489,Transcription Factor,a607906d49b18895
+3490,Tyrosine Kinase,f2d93330fc0113fe
+3491,Tyrosine Kinase,f351d998d3182f16
+3492,Tyrosine Kinase,0788cdc36591b6b2
+3493,Tyrosine Kinase,04f9fc3aaa02ea3f
+3494,Tyrosine Kinase,ff2f39634f466de6
+3495,Tyrosine Kinase,cc80d54d4c1e5442
+3496,Tyrosine Kinase,1ac6d6c83fb81ac7
+3497,Tyrosine Kinase,634f5ab99b7a7d7b
+3498,Tyrosine Kinase,d614aeb39e62d771
+3499,Tyrosine Kinase,31ed77bed9c2cf4b
+3500,Tyrosine Kinase,0788cdc36591b6b2
+3501,Tyrosine Kinase,e0970704792ae582
+3502,Transcription Factor,b04da36bc62e5744
+3503,Transcription Factor,e6419610c17ae1b7
+3504,Transcription Factor,f106aa0429fceb93
+3505,Transcription Factor,ee31f220714d740b
+3506,Transcription Factor,e9b9515d3f297fcf
+3507,Transcription Factor,d955fd75af8fcc56
+3508,Transcription Factor,fffdfa5ccc0eb22d
+3509,Transcription Factor,6aa5fe48bbe35751
+3510,Ion Channel,1ac1e6b4edf93e7a
+3511,Ion Channel,8f47e9e3930cc5d1
+3512,Ion Channel,76c84e190ae358a0
+3513,G Protein Coupled,2429d471c19be9ce
+3514,Ion Channel,04f367004d826c9e
+3515,Ion Channel,8651f8843b85d456
+3516,Ion Channel,397253774ab91aaa
+3517,Ion Channel,cd24d8925a597c12
+3518,Ion Channel,7f5faab0321a0bd5
+3519,Ion Channel,e874f3690fb0f401
+3520,Ion Channel,dd50f0d933969c95
+3521,Ion Channel,a8e7801d6192336d
+3522,Synthase,edda627c442f0482
+3523,Synthase,edda627c442f0482
+3524,Synthase,edda627c442f0482
+3525,Synthase,e1dae783c2a38569
+3526,G Protein Coupled,9e2466fb3cbd7c90
+3527,G Protein Coupled,6f56be1aad59700b
+3528,G Protein Coupled,fb5162e1c2043816
+3529,G Protein Coupled,ecd55ab8b2a5a2d7
+3530,G Protein Coupled,531bd07c8d2d8470
+3531,G Protein Coupled,a36cab3349746bb5
+3532,G Protein Coupled,a9c974db54651561
+3533,G Protein Coupled,a003938089be8089
+3534,G Protein Coupled,fff4285c0d9c11e2
+3535,G Protein Coupled,db292411156776d3
+3536,Transcription Factor,5742d7673933c3cd
+3537,Transcription Factor,0443d8a7e9bf941f
+3538,Transcription Factor,2e4cd2c40100ee6b
+3539,Transcription Factor,60a0368338630f35
+3540,Synthetase,b2ad9068063a5915
+3541,Synthetase,3aa4ec4cbe4534ca
+3542,Synthetase,1a5b87dabb7d5b62
+3543,Synthetase,efc77c7fff2cb7ba
+3544,Synthetase,7e3ce698511a29cc
+3545,Synthetase,7e183786ddf3a34e
+3546,Synthetase,f4fbf663aa243913
+3547,Transcription Factor,c86574825796befc
+3548,Transcription Factor,ebe2d3f7b085c749
+3549,Transcription Factor,fe5d13c5559c79e9
+3550,Transcription Factor,2286892f1a3429cd
+3551,Transcription Factor,c0e288dd4c087112
+3552,Transcription Factor,c0e288dd4c087112
+3553,G Protein Coupled,c0c72484606b55f5
+3554,G Protein Coupled,a6062dc92a096e91
+3555,G Protein Coupled,8325bb048b4ea502
+3556,Transcription Factor,6c96b623e98d0fa3
+3557,Transcription Factor,cbc28fe7e90a9f68
+3558,Transcription Factor,7711c55cfd79d074
+3559,Transcription Factor,7711c55cfd79d074
+3560,Tyrosine Phosphatase,9158747cac95db48
+3561,Tyrosine Phosphatase,be001669391ac776
+3562,Tyrosine Phosphatase,e6f5d3003394eff4
+3563,Tyrosine Phosphatase,0a03222579c3e5df
+3564,Tyrosine Phosphatase,30c0d84061a549ea
+3565,Synthase,7ef58a86efa7cc08
+3566,Synthase,001baa0250f20a26
+3567,Synthase,b016d47a2759ec7f
+3568,Synthase,85d2db16d7a62dbb
+3569,Synthase,d45ee7e40e1ee8cc
+3570,Synthase,d45ee7e40e1ee8cc
+3571,Synthase,a1264c8945574448
+3572,Synthase,bcd3848f2d9b52c5
+3573,Synthase,22608fb8f1f40773
+3574,Synthase,b67552597f69f35e
+3575,Transcription Factor,aedd2399bda31668
+3576,Transcription Factor,4985f2677f2eba3f
+3577,Transcription Factor,9d5481216649ee2e
+3578,Transcription Factor,1a1915475700ffa2
+3579,Synthetase,2525a838031848e3
+3580,Synthetase,0c8a42127894de70
+3581,Synthetase,02b7f0bd4ad1bf26
+3582,Synthetase,4ba6347450f27026
+3583,Synthase,ed09d603f6567ff8
+3584,Synthase,2967e7509d37bd27
+3585,Synthase,83746a23557c15c3
+3586,Synthase,6109909d844ec3a6
+3587,Transcription Factor,4565a14f3878b9e7
+3588,Transcription Factor,71f64f57ac39b7f4
+3589,Transcription Factor,4565a14f3878b9e7
+3590,Transcription Factor,4565a14f3878b9e7
+3591,Transcription Factor,e8358c6162ce8fe6
+3592,Transcription Factor,2b0713e6afddbe6c
+3593,Transcription Factor,54bc24727c9439c7
+3594,Transcription Factor,60d0551d7e3deb92
+3595,Transcription Factor,fe5d13c5559c79e9
+3596,G Protein Coupled,d61ae387112fed06
+3597,G Protein Coupled,4d53ea2632208bf3
+3598,G Protein Coupled,e4e691f56debc63a
+3599,G Protein Coupled,6f3ba38df18bd629
+3600,G Protein Coupled,80bb73e8191611ae
+3601,G Protein Coupled,9ac08372e64c03a6
+3602,G Protein Coupled,3a3067082c963fcc
+3603,G Protein Coupled,a023a798947df653
+3604,G Protein Coupled,d79a788bd271362c
+3605,G Protein Coupled,956eeb20f3272836
+3606,Transcription Factor,e221e88dc0751963
+3607,Transcription Factor,4bca294b8ba76991
+3608,Transcription Factor,c320809f6ee967d9
+3609,Transcription Factor,b27177e8db2e0a27
+3610,Transcription Factor,3eb9898f58a8c5d6
+3611,Transcription Factor,7804cf5739d722e5
+3612,Transcription Factor,67f6ce18aad78770
+3613,Transcription Factor,c4cc4eb80668d563
+3614,Transcription Factor,6033f5b1ffda7c1b
+3615,Synthase,be45827bfcbc77ce
+3616,Synthase,c57e660a0ee35d09
+3617,Synthase,c57e660a0ee35d09
+3618,Synthase,523d7608dd41de76
+3619,Ion Channel,fd5a5ba6f3b1dde0
+3620,G Protein Coupled,a0fae20859fffd35
+3621,G Protein Coupled,a0fae20859fffd35
+3622,G Protein Coupled,862c15be537c0a82
+3623,Tyrosine Kinase,c211771236d98e1e
+3624,Tyrosine Kinase,c211771236d98e1e
+3625,Tyrosine Kinase,c211771236d98e1e
+3626,Transcription Factor,df1b8bae83283ce1
+3627,Transcription Factor,33c88c7f8df980a7
+3628,Transcription Factor,c6a17384e8d30a02
+3629,Transcription Factor,570f0e09732e775f
+3630,Transcription Factor,315823acd4a40412
+3631,Transcription Factor,ac1d7d6f80d0371a
+3632,Transcription Factor,c65b7437349e3063
+3633,Transcription Factor,ec655a5621b35c4b
+3634,Transcription Factor,1150c62f59b43593
+3635,Transcription Factor,e576e04434d742e3
+3636,Synthetase,510df45ef7937e67
+3637,Synthetase,67c4898cb195d210
+3638,Synthetase,83f32a36f1e87890
+3639,Synthase,dd3a38d08b32de17
+3640,Synthase,abddfb819959106a
+3641,Synthase,1a6cad807d8814fb
+3642,Synthase,fc68b00768785934
+3643,Synthase,5648f3955e9612b4
+3644,Synthase,1f770fabee85cb4a
+3645,Synthase,fc68b00768785934
+3646,Transcription Factor,87bfa4a7ceeb9bf1
+3647,Transcription Factor,79c03760d6000cda
+3648,Transcription Factor,a67a94c1612b5cb4
+3649,Transcription Factor,3b393065b067eff7
+3650,Transcription Factor,2b1c8fd32be1e1e2
+3651,Transcription Factor,208b5dbeaf166095
+3652,Transcription Factor,a583aa3d9cd54fbe
+3653,Synthetase,afd070848cae7ab3
+3654,Synthetase,36e284aa95e0a5ca
+3655,Synthetase,c38155e9da72b485
+3656,Synthetase,f7cfc16a39da9fa2
+3657,Transcription Factor,a2e9635d6fb21186
+3658,Transcription Factor,721d0579caf5119c
+3659,Transcription Factor,9550e1597c849daf
+3660,G Protein Coupled,e52ddcf05464dab5
+3661,Synthetase,fac556c54de21c1a
+3662,Synthetase,b462c7138188279a
+3663,Synthetase,7b0e53fb6e365c03
+3664,Synthetase,3aaf499d0becf65e
+3665,Synthetase,2af20142aefbb4d8
+3666,Tyrosine Kinase,8ff1926dbb24b573
+3667,Tyrosine Kinase,b6d06368b53f706a
+3668,Transcription Factor,305000b73e4092a4
+3669,Transcription Factor,2d3ad01b512dbcba
+3670,Transcription Factor,4373861d3bb97c3b
+3671,Transcription Factor,ff9d27a5258aefe7
+3672,Transcription Factor,e9cb808edf45adfb
+3673,G Protein Coupled,998a1ca9a0bc1584
+3674,G Protein Coupled,e57f46a1a230df29
+3675,G Protein Coupled,21cc5898bdb6916a
+3676,Synthase,507be51b8d4f29b1
+3677,Synthase,507be51b8d4f29b1
+3678,Synthase,507be51b8d4f29b1
+3679,Synthetase,924384c2e58c2a63
+3680,Synthetase,223b316245ee3e6d
+3681,Synthetase,dbd280349004ff58
+3682,Synthetase,df5a7c4f5b4ed8c1
+3683,Synthetase,a0e4b54b92bb903a
+3684,Synthetase,3611da461536407e
+3685,Synthetase,b3acefd1ee78b4b1
+3686,Synthetase,5c2fc73bf120660c
+3687,Synthetase,924384c2e58c2a63
+3688,Transcription Factor,89165e76c5a9857b
+3689,Transcription Factor,a760bb157282a092
+3690,G Protein Coupled,1cf74b799af5652c
+3691,Transcription Factor,06dcad2fecdcabd9
+3692,Transcription Factor,7ce46e91b10c6efe
+3693,Transcription Factor,20a2c56544f11492
+3694,G Protein Coupled,8b5ec35a5a505225
+3695,G Protein Coupled,931721742b135dda
+3696,G Protein Coupled,09a3b8e37d73aae4
+3697,G Protein Coupled,19335891311e26b2
+3698,G Protein Coupled,2bce66e71960166f
+3699,Ion Channel,1ac1e6b4edf93e7a
+3700,Ion Channel,8f47e9e3930cc5d1
+3701,Ion Channel,76c84e190ae358a0
+3702,Synthetase,61c59427940468c7
+3703,Synthetase,9dbe2546d3a1a681
+3704,Synthetase,d1ef22bf4f9601c8
+3705,Synthetase,c133d30f1d0ce60b
+3706,Synthetase,e4352befb219422f
+3707,Transcription Factor,ef643fabda5f3950
+3708,Synthase,4d4556316c35c691
+3709,Synthase,7e9365dec1e2e4f3
+3710,Synthase,dcc5d7668d6ac931
+3711,Synthase,703c43c4cd50dd46
+3712,Synthase,7e4b0af0a8448803
+3713,Synthase,7a4cf4f3b023e0c6
+3714,Synthase,7a4cf4f3b023e0c6
+3715,Synthase,7a4cf4f3b023e0c6
+3716,Synthase,390486dd02e78807
+3717,Synthase,5ef360fba4b26a87
+3718,G Protein Coupled,2429d471c19be9ce
+3719,Transcription Factor,03ec61e82d2993fd
+3720,Synthase,a7a3e42f06415f6c
+3721,Synthase,944f7fd37e1c84b8
+3722,G Protein Coupled,310c2d4d977b7df5
+3723,G Protein Coupled,b14ce578d745f436
+3724,G Protein Coupled,59186ebfe77f607c
+3725,G Protein Coupled,b14ce578d745f436
+3726,G Protein Coupled,60da9ac267d28bc0
+3727,G Protein Coupled,16a33ce0c33ff8ca
+3728,G Protein Coupled,81e0906daa0479bf
+3729,Ion Channel,894ab8f423f292f4
+3730,Ion Channel,0b4bf0a6e989d2ae
+3731,Ion Channel,0b4bf0a6e989d2ae
+3732,Tyrosine Kinase,682e40f97a3ea86a
+3733,Tyrosine Kinase,fd0b2babfa8c308c
+3734,Tyrosine Kinase,a0e73b3b81bca50d
+3735,Tyrosine Kinase,df4bd7698a189197
+3736,Tyrosine Kinase,5e2194ce847b86be
+3737,Tyrosine Kinase,9ec710ac5f0f7475
+3738,Tyrosine Phosphatase,a828f6e3a13df191
+3739,Tyrosine Phosphatase,4b4febe8fc7f3e6e
+3740,Tyrosine Phosphatase,6369b9c979266f10
+3741,Tyrosine Phosphatase,c3e01c841334c956
+3742,Tyrosine Phosphatase,c3df4ddd566069f9
+3743,Tyrosine Phosphatase,eb17c5a2e136a214
+3744,G Protein Coupled,78f8eb0a219621b2
+3745,Synthase,4e103782e62c14a9
+3746,Synthase,d31eb315f85c9374
+3747,Synthase,474220228e32449d
+3748,Synthase,cd9064a7af98bd38
+3749,Synthase,262ddbe4b2b8ea68
+3750,Synthase,8ad5073a0cbee6d3
+3751,Synthase,050b65c4aff657d5
+3752,G Protein Coupled,7a8ec5b906fe5a6c
+3753,G Protein Coupled,a971111bb41e2755
+3754,G Protein Coupled,9e6b44ba1b86c98b
+3755,Tyrosine Phosphatase,973ec0ff050a9954
+3756,Tyrosine Phosphatase,202629d786b778b1
+3757,G Protein Coupled,97c1953668a92383
+3758,G Protein Coupled,09449c1166aa153b
+3759,G Protein Coupled,97c1953668a92383
+3760,G Protein Coupled,8a429f03321b3340
+3761,G Protein Coupled,87193017c1ec96b0
+3762,G Protein Coupled,e6f6ba6c4d5c27d2
+3763,G Protein Coupled,e6f6ba6c4d5c27d2
+3764,Transcription Factor,0a367dba5b5587e6
+3765,Transcription Factor,28dc24ac95100b61
+3766,Synthetase,4f32804a8b9b63d6
+3767,Ion Channel,a9b445ca2307384d
+3768,Ion Channel,c1ac76b489907fc5
+3769,Ion Channel,25635a7a1d256c24
+3770,Ion Channel,529e58543f941e3d
+3771,Ion Channel,3dc8ff3b7017c1b1
+3772,Tyrosine Kinase,5dbc3cec1a47dd88
+3773,Tyrosine Kinase,5dbc3cec1a47dd88
+3774,Tyrosine Kinase,d884f389f07f94ed
+3775,Tyrosine Kinase,d884f389f07f94ed
+3776,Tyrosine Kinase,5dbc3cec1a47dd88
+3777,Tyrosine Kinase,e611f5de1759f7e9
+3778,Tyrosine Kinase,87eb3eb3d43c3758
+3779,Tyrosine Kinase,d346d600d03471d5
+3780,Tyrosine Kinase,052dea7a47d86f23
+3781,Tyrosine Kinase,c1acc8b49955f18d
+3782,Tyrosine Kinase,e1732846493a3cfa
+3783,Tyrosine Kinase,1ef348c4e86be105
+3784,Tyrosine Kinase,1fccb16c00b7730e
+3785,Tyrosine Kinase,d884f389f07f94ed
+3786,Tyrosine Kinase,68155c5941b1c347
+3787,Tyrosine Kinase,29242ade492a8719
+3788,Synthase,6b1fcd03a4e7bb7c
+3789,Synthase,be74d01586b20d4a
+3790,Synthase,98da5aabeaa2ba49
+3791,Synthase,d14f69b7c8198d26
+3792,Synthase,6b1fcd03a4e7bb7c
+3793,Synthase,758606538af11dd5
+3794,Synthase,6e506fe36ea56899
+3795,Transcription Factor,ed976775e65cb0c0
+3796,Transcription Factor,697d0bebcfaca7df
+3797,Transcription Factor,697d0bebcfaca7df
+3798,Transcription Factor,4187a9ccabe200e2
+3799,Transcription Factor,e22afdd136079b70
+3800,Transcription Factor,ad324296a1884cb7
+3801,Transcription Factor,7590f29a431af12e
+3802,Transcription Factor,de3595256ea70f82
+3803,Transcription Factor,e489ebf9b4ed9d02
+3804,G Protein Coupled,e380ba8779c6eb6f
+3805,G Protein Coupled,4d4feb42a84c9daa
+3806,G Protein Coupled,215885bb90cc0de9
+3807,G Protein Coupled,207afaefc6d11791
+3808,G Protein Coupled,59faf6f91a61027a
+3809,G Protein Coupled,73ca82c428c8c4b0
+3810,G Protein Coupled,65fd7ebfa683a406
+3811,G Protein Coupled,ff9c5069cd34d250
+3812,G Protein Coupled,319a71c9fb7e94f2
+3813,G Protein Coupled,ec2ab1af54727231
+3814,G Protein Coupled,e02bcf3326a796d0
+3815,G Protein Coupled,319a71c9fb7e94f2
+3816,G Protein Coupled,02a10b9d2a2b952a
+3817,G Protein Coupled,ca6cdc3c3d68080c
+3818,G Protein Coupled,1144b1a246486260
+3819,G Protein Coupled,6aedfaf1241b61c8
+3820,G Protein Coupled,d5af61ef989edca7
+3821,G Protein Coupled,880940b0003fea7b
+3822,G Protein Coupled,68468413779d6b1b
+3823,G Protein Coupled,97dcb5e186120108
+3824,G Protein Coupled,b24af0583d27a657
+3825,G Protein Coupled,ff9c5069cd34d250
+3826,G Protein Coupled,756d3d736f88a3bf
+3827,G Protein Coupled,256048fd6005d9ea
+3828,G Protein Coupled,1c5110031cd9e9a9
+3829,G Protein Coupled,468fa9f10dd4a335
+3830,G Protein Coupled,ff9c5069cd34d250
+3831,G Protein Coupled,5e0751bd496d19ef
+3832,G Protein Coupled,ff9c5069cd34d250
+3833,G Protein Coupled,1360125c5bfd4b7c
+3834,G Protein Coupled,5e0751bd496d19ef
+3835,G Protein Coupled,630f43094ba92bd3
+3836,G Protein Coupled,9a8dbdddff55e6fe
+3837,G Protein Coupled,c6d573f6db715535
+3838,G Protein Coupled,02f414bbf804e13f
+3839,G Protein Coupled,218efc42ffc45d93
+3840,G Protein Coupled,7fecac7080ed8058
+3841,G Protein Coupled,0023075dc73e85d1
+3842,G Protein Coupled,9a38aab887003ffd
+3843,G Protein Coupled,3b47dc28ecba2198
+3844,G Protein Coupled,b318b97d788d1b5b
+3845,G Protein Coupled,aae4f6951ed5826f
+3846,G Protein Coupled,bfe71a9369859039
+3847,G Protein Coupled,3d893c0dd8a96dab
+3848,G Protein Coupled,e53456079f91fd98
+3849,G Protein Coupled,5e0751bd496d19ef
+3850,G Protein Coupled,ee6dae966ad67cd2
+3851,G Protein Coupled,d8db8510575de2fd
+3852,G Protein Coupled,ee6dae966ad67cd2
+3853,G Protein Coupled,ff9c5069cd34d250
+3854,G Protein Coupled,3410fd57005b3848
+3855,G Protein Coupled,1ee791186095b2d9
+3856,G Protein Coupled,9a38aab887003ffd
+3857,G Protein Coupled,594fcbcbd405a993
+3858,G Protein Coupled,65a058e57c967ba5
+3859,G Protein Coupled,68468413779d6b1b
+3860,G Protein Coupled,a7806ea61026bf87
+3861,G Protein Coupled,da7fb2c7499c4f5a
+3862,G Protein Coupled,dd0030d9f762d65c
+3863,G Protein Coupled,74897ef3c6de4533
+3864,G Protein Coupled,8efb16a16e5df180
+3865,G Protein Coupled,e8c949d4d529500b
+3866,G Protein Coupled,aae017583303bf95
+3867,G Protein Coupled,ddba6db25d52670f
+3868,G Protein Coupled,a0de1d73cb27c52b
+3869,G Protein Coupled,5686ad86255e0657
+3870,G Protein Coupled,9eed61493be4fb01
+3871,Synthase,f5bc75c6e8c3bb45
+3872,Synthase,669c49e928450d37
+3873,Synthase,f5003d3a6a2dbd21
+3874,Synthase,ed7112861808d6eb
+3875,Synthase,49bb3b13501acb77
+3876,Synthase,49bb3b13501acb77
+3877,Synthase,1a76e7dde598d177
+3878,Synthase,856a096d7aeabf7f
+3879,Synthase,49740d0bb383ebc3
+3880,Tyrosine Kinase,24471e245bb7a46e
+3881,Tyrosine Kinase,1298918003d4ee20
+3882,Tyrosine Kinase,79b0430e5c6dcf85
+3883,Tyrosine Kinase,d7a77ac2a5bb4b79
+3884,Tyrosine Kinase,7f47800265f2291d
+3885,Transcription Factor,12e42dc1caf5ac8f
+3886,Transcription Factor,48247de2e343d656
+3887,Transcription Factor,48247de2e343d656
+3888,Transcription Factor,cefd006df17e58b5
+3889,Transcription Factor,b8b930ddc998c7df
+3890,Transcription Factor,a70578ea23152608
+3891,Transcription Factor,7ae30970e12981ee
+3892,Transcription Factor,7ae30970e12981ee
+3893,Transcription Factor,03ec61e82d2993fd
+3894,Synthetase,a46e005422628586
+3895,Synthetase,67c4898cb195d210
+3896,Synthetase,3221887c2844dd88
+3897,Transcription Factor,777932ef8c866f41
+3898,Transcription Factor,61c599b07ffb9c47
+3899,Transcription Factor,a60fe294012bf3ec
+3900,Transcription Factor,ee8b6cce8ba93a29
+3901,Transcription Factor,08779722253b5350
+3902,Transcription Factor,5db71ec5c9200953
+3903,Transcription Factor,9344f4e1b2c10595
+3904,Transcription Factor,e528a4512d3255dd
+3905,Transcription Factor,ece79fb6b5ad378b
+3906,Transcription Factor,fd8386199addaf6e
+3907,Transcription Factor,f724e06e1e8ab95a
+3908,Transcription Factor,19dedd6fb390576a
+3909,Transcription Factor,dc6388841a68a75f
+3910,Transcription Factor,532f07658bff7b94
+3911,Transcription Factor,602a58fcc00fe4c6
+3912,Transcription Factor,35e43e0ab978e8ff
+3913,Transcription Factor,1a3b61c73210c0db
+3914,Transcription Factor,8d425b6792f6b70e
+3915,Transcription Factor,96de04cbdc7bf3ff
+3916,Transcription Factor,e09ac4797f87028d
+3917,Transcription Factor,010ddcfd47399808
+3918,Transcription Factor,673bced39bf40ed0
+3919,Transcription Factor,eb9f96e8978f2d13
+3920,Transcription Factor,bd38b6e5c3f98bf7
+3921,Transcription Factor,8b0f4df9c6fe4d66
+3922,Synthetase,fc4474718d89681d
+3923,Synthetase,3e4a30100a9c05c8
+3924,Synthetase,1137a7f70efd3c17
+3925,Synthetase,336fbe3c03fbe0ea
+3926,Synthetase,64eed306d8dad864
+3927,Synthetase,5a676e47ad5c8609
+3928,Synthetase,479b780a5325ab88
+3929,Synthetase,d632720eb7dd502f
+3930,Transcription Factor,30fca9af8df866a0
+3931,Transcription Factor,97f1c4a4de72a75e
+3932,G Protein Coupled,83db0eced0d6e2d5
+3933,G Protein Coupled,dc19306c2cfbfe52
+3934,G Protein Coupled,2b58cacdd3d4d6ed
+3935,G Protein Coupled,5140e3437adb50e2
+3936,G Protein Coupled,2b4910245519f656
+3937,G Protein Coupled,cdd7cdd0deaf4e2a
+3938,Transcription Factor,521bb8a4b54141c8
+3939,Transcription Factor,73e4c420e182ea98
+3940,Transcription Factor,c6bfe5d845382633
+3941,Transcription Factor,054a136a3cf84b27
+3942,Transcription Factor,fac70f14d0b323ec
+3943,Transcription Factor,b98c40f55da832a7
+3944,Synthase,f7e05fdf82e312c1
+3945,Synthase,e135de000cbf3322
+3946,Synthase,1425cafbc175a8c4
+3947,Transcription Factor,c7aecefd847631b6
+3948,Transcription Factor,11416649ed098b6d
+3949,Transcription Factor,32ff02acd80b772d
+3950,G Protein Coupled,d1d0a6f00d9c2037
+3951,Transcription Factor,1461e107b14c10b2
+3952,Transcription Factor,9ce06e75e1c5f0a4
+3953,Transcription Factor,67e6eb7f2f06f4be
+3954,Transcription Factor,f4667640166d63bd
+3955,Transcription Factor,93179ebe57001cf0
+3956,Synthetase,a1901a66cdb42cef
+3957,Synthetase,747d553ae3ec7ff6
+3958,Synthetase,375a15365597bdab
+3959,Synthetase,e0c221498032d5cd
+3960,Synthetase,d7507cf42d8e198d
+3961,Synthetase,e4126ec0e63d02dc
+3962,Synthetase,1b76a8ac1b2c4273
+3963,Synthetase,03c15448979cf47e
+3964,Synthetase,331adafa643f351d
+3965,Synthase,5ae401aa5fb871ff
+3966,Synthase,1b507001c47308fd
+3967,Transcription Factor,c86574825796befc
+3968,Transcription Factor,ebe2d3f7b085c749
+3969,Transcription Factor,fe5d13c5559c79e9
+3970,Synthase,00113d46b1cd87f9
+3971,Synthase,7b3b409067ecdade
+3972,Tyrosine Phosphatase,3e7fd0aa97d371d7
+3973,Tyrosine Phosphatase,2206e2282bfa6b1f
+3974,Tyrosine Phosphatase,4b6ab67d4a7b0e92
+3975,Tyrosine Phosphatase,6cfcd7de1f69fec4
+3976,Tyrosine Phosphatase,8e3558d4656b1014
+3977,Tyrosine Phosphatase,b4eb1acb87aa6562
+3978,Tyrosine Phosphatase,b58a5107d42f0c2f
+3979,Tyrosine Phosphatase,6f8476f5487fae15
+3980,Tyrosine Phosphatase,25e903f3a1ed80b7
+3981,Tyrosine Phosphatase,05786d3a24f0c89d
+3982,Tyrosine Phosphatase,c393bd2539db56f1
+3983,Synthase,8cf4341ab6935ba2
+3984,Synthase,ce14daf8cc458083
+3985,Synthase,4f014b601239a856
+3986,Synthase,a7bdf7bf0a4a6017
+3987,Synthase,63d9a891c8d5d0e3
+3988,Synthase,4f014b601239a856
+3989,Synthase,4f014b601239a856
+3990,Transcription Factor,dabb1e7efb9cb1e1
+3991,Transcription Factor,fda6429676ad2071
+3992,Transcription Factor,efc3964372155300
+3993,Transcription Factor,afcbbf7560d90fb4
+3994,Transcription Factor,ad8962df92ad2ff8
+3995,Transcription Factor,463195eb793e42d3
+3996,Transcription Factor,5467915a3495fbb5
+3997,Synthetase,58ab9ab8203af186
+3998,Synthetase,1199143e4b966e6a
+3999,Ion Channel,3b9d0b6ee2d27755
+4000,Synthetase,822a32fba23d214d
+4001,Synthetase,141a107dee0fd0c0
+4002,Synthetase,5fd33cf5f72894ca
+4003,Synthetase,4e7e35643b06c36c
+4004,Synthetase,fc8dd8161d62e417
+4005,Synthetase,e3bb55233e3b4927
+4006,Synthetase,80e27bba368edfa8
+4007,Synthetase,0815947ccb645f51
+4008,Synthetase,75a4804f8fcce4e6
+4009,Synthetase,8ad5c5d81b2a1142
+4010,Synthetase,8c206311d80cc65a
+4011,Synthetase,c690d6e169857c4c
+4012,Synthetase,6fbea8128a27a390
+4013,Synthetase,0a7ce3a25120f5d6
+4014,Synthetase,fc8dd8161d62e417
+4015,Synthetase,80e27bba368edfa8
+4016,Synthetase,0815947ccb645f51
+4017,Tyrosine Kinase,c421b1163bb53937
+4018,Tyrosine Kinase,467a94a01a612a98
+4019,Tyrosine Kinase,41ae2c092ca51811
+4020,Tyrosine Kinase,b60f48782f1d46a7
+4021,Tyrosine Kinase,21c91678bdd259e2
+4022,Ion Channel,c07819b5641f51f7
+4023,Ion Channel,1fb6f0bf03345fc0
+4024,Ion Channel,8fa32b0ca4cbb27f
+4025,Ion Channel,1fb6f0bf03345fc0
+4026,Ion Channel,97c6df18ece825f1
+4027,Ion Channel,db4608e080639029
+4028,Ion Channel,9698ee7373902e3c
+4029,Synthetase,8acc1f1b753f62a4
+4030,Synthetase,311b40054530837f
+4031,Synthetase,f61db1efcef770f8
+4032,Synthetase,95cec249296c86bd
+4033,Synthetase,cb1f25f7eb203859
+4034,Synthetase,00ad16948aba2952
+4035,Synthetase,00ad16948aba2952
+4036,Synthetase,a983a2c6e1c4a6c2
+4037,Synthetase,15ca4403f67cde25
+4038,Synthetase,c88cc2d95c0c2c09
+4039,Synthetase,00ad16948aba2952
+4040,Transcription Factor,418e5d32ce1476f8
+4041,Transcription Factor,8d4481f3372420d0
+4042,Transcription Factor,951093f371cacad6
+4043,Transcription Factor,9b029538884954b6
+4044,Transcription Factor,8bf37cadd92801c7
+4045,Transcription Factor,ac8fae067568d2e4
+4046,Transcription Factor,6ea6202b3f9ed8c1
+4047,Ion Channel,527c3fba52b1f0ad
+4048,Ion Channel,faa9fb35a81a0a19
+4049,Synthetase,c97218d1ae682db0
+4050,Synthetase,37bbc47518a0c731
+4051,Synthetase,9117c98753c15e70
+4052,Synthetase,37bbc47518a0c731
+4053,Ion Channel,b3d227c5a20c48bf
+4054,Transcription Factor,4edc64dfbedbe923
+4055,Transcription Factor,1b527bbc84b03f86
+4056,Transcription Factor,6bc9202438e9a940
+4057,Transcription Factor,fd3c5078c4633179
+4058,Transcription Factor,756d97b95b04f558
+4059,Transcription Factor,d5c880a5ea0cb3ff
+4060,Transcription Factor,f8fea4032ceda786
+4061,Transcription Factor,ea6f0b0bb26fb860
+4062,Transcription Factor,19294baee5769238
+4063,Transcription Factor,789a1e58ea832752
+4064,Transcription Factor,42dbdfb942b1a008
+4065,Tyrosine Phosphatase,5ae348d4105c9bb2
+4066,Tyrosine Phosphatase,0ea9fa1f590225f0
+4067,Tyrosine Phosphatase,b0a8cf62059a066d
+4068,Tyrosine Phosphatase,b20590a5caeea7f3
+4069,Transcription Factor,98bf453e7d67de13
+4070,Transcription Factor,a454003d2f86a140
+4071,Transcription Factor,98bf453e7d67de13
+4072,Transcription Factor,41441a184b088628
+4073,Transcription Factor,994e5ce0f32fbf64
+4074,Transcription Factor,8d2c64a9c266635a
+4075,Synthase,8d5a39dfacc95efe
+4076,Synthase,8d5a39dfacc95efe
+4077,Synthase,8d5a39dfacc95efe
+4078,Synthase,8d5a39dfacc95efe
+4079,Synthase,c27605fd8ebf2c02
+4080,Synthase,8617dba9b59e1156
+4081,Synthase,b8f6c81f1478b2b2
+4082,Synthase,0b5fcd891c890707
+4083,G Protein Coupled,1ea2507883b1d0bd
+4084,G Protein Coupled,1ea2507883b1d0bd
+4085,Synthase,e3c1ef9e375cd0a8
+4086,Synthase,ceb0a96004765e5c
+4087,Synthase,3e5433959d628a35
+4088,Transcription Factor,2d01eeb9f42e41cf
+4089,Transcription Factor,6d0b0d66216b1f46
+4090,Transcription Factor,efb02a406dbb3d55
+4091,Tyrosine Kinase,5363964f91dc29e3
+4092,Tyrosine Kinase,c822f9bf869d5946
+4093,Tyrosine Kinase,62bfca79fe7dd0be
+4094,Tyrosine Kinase,5dadc1009ba42f7f
+4095,Tyrosine Kinase,29d554f88fb47549
+4096,Transcription Factor,a9fccf32358b13d0
+4097,Transcription Factor,23092c510429e091
+4098,Transcription Factor,520b722649f85051
+4099,Transcription Factor,0dfaab813bf9f286
+4100,Transcription Factor,520b722649f85051
+4101,Transcription Factor,c95a08e192f2d006
+4102,Transcription Factor,df36ad02a3d27f82
+4103,Transcription Factor,23be7b71b8a5c5f1
+4104,Transcription Factor,d924805f59dce7ae
+4105,Transcription Factor,883ba5f3ed9a0273
+4106,Transcription Factor,2031ed23795e38ad
+4107,Transcription Factor,43c16ed244a5c8b4
+4108,Transcription Factor,dfd9aa68c9d5069e
+4109,Transcription Factor,dfd9aa68c9d5069e
+4110,Transcription Factor,520b722649f85051
+4111,Transcription Factor,a00b4a2e963130fc
+4112,Synthetase,0d5226a126979188
+4113,Synthetase,04fadbe5e59be020
+4114,Synthetase,5a947c811844f080
+4115,Synthetase,c94f1a8e6e7f3086
+4116,Transcription Factor,99721bbd25dd0a48
+4117,Transcription Factor,99721bbd25dd0a48
+4118,Synthase,522d43f7d61c176b
+4119,Synthase,eb5996044791e2ad
+4120,Synthase,b33d4dcbc7f80dc6
+4121,Synthase,61c0bf339ba15e4e
+4122,Synthase,d317c3ec7de9cc72
+4123,Synthase,6cbd88ecabb019de
+4124,Synthase,494675f692b9f931
+4125,Synthase,fb6bd33fa4cd147f
+4126,Tyrosine Phosphatase,812ebc312687fc8e
+4127,Tyrosine Phosphatase,7673ed3d161c1ee6
+4128,Tyrosine Phosphatase,616a50ccba0dac87
+4129,Tyrosine Phosphatase,3ad7077528930213
+4130,Tyrosine Phosphatase,c8c3b5538b906cf9
+4131,Tyrosine Phosphatase,2cd292ecbe39867b
+4132,Tyrosine Phosphatase,ebeff9ba06c5d6fa
+4133,Tyrosine Phosphatase,6f5becbb318c56c1
+4134,Tyrosine Phosphatase,573f361e67ea3c79
+4135,Tyrosine Phosphatase,cb83ba823aa1fb04
+4136,Tyrosine Phosphatase,82ca54821ed4a311
+4137,Tyrosine Phosphatase,9e64da69e0a0c4cc
+4138,Tyrosine Phosphatase,4901a38933f677f8
+4139,G Protein Coupled,f7db3761f4e6e0f7
+4140,G Protein Coupled,d8660f72304d7f40
+4141,G Protein Coupled,724f7ea3f822c2d0
+4142,Tyrosine Kinase,ad4fcaf2f8903d5e
+4143,Tyrosine Kinase,ad4fcaf2f8903d5e
+4144,Tyrosine Kinase,5e444bbe67a35ee7
+4145,Tyrosine Kinase,ad4fcaf2f8903d5e
+4146,Tyrosine Phosphatase,812ebc312687fc8e
+4147,Tyrosine Phosphatase,7673ed3d161c1ee6
+4148,Tyrosine Phosphatase,616a50ccba0dac87
+4149,Tyrosine Phosphatase,3ad7077528930213
+4150,Tyrosine Phosphatase,c8c3b5538b906cf9
+4151,Tyrosine Phosphatase,2cd292ecbe39867b
+4152,Tyrosine Phosphatase,76a2f4f7c064edfc
+4153,Tyrosine Phosphatase,6f5becbb318c56c1
+4154,Tyrosine Phosphatase,573f361e67ea3c79
+4155,Tyrosine Phosphatase,cb83ba823aa1fb04
+4156,Tyrosine Phosphatase,82ca54821ed4a311
+4157,Tyrosine Phosphatase,9e64da69e0a0c4cc
+4158,Tyrosine Phosphatase,4901a38933f677f8
+4159,Tyrosine Kinase,e5258e138e487eec
+4160,Tyrosine Kinase,e5258e138e487eec
+4161,Tyrosine Kinase,e5258e138e487eec
+4162,Tyrosine Kinase,e5258e138e487eec
+4163,Tyrosine Kinase,e5258e138e487eec
+4164,Tyrosine Kinase,e611f5de1759f7e9
+4165,Tyrosine Kinase,4a253f4d12a24b8b
+4166,Tyrosine Kinase,d346d600d03471d5
+4167,Tyrosine Kinase,052dea7a47d86f23
+4168,Tyrosine Kinase,c1acc8b49955f18d
+4169,Tyrosine Kinase,e1732846493a3cfa
+4170,Tyrosine Kinase,e0297460fa379d7d
+4171,Tyrosine Kinase,2feb25f18a1c2c99
+4172,Tyrosine Kinase,b21ba801cece1371
+4173,Tyrosine Kinase,d884f389f07f94ed
+4174,Tyrosine Kinase,fbfae0bd073d8dae
+4175,Tyrosine Kinase,f8061e94ca1656da
+4176,Tyrosine Kinase,e63e0e9389b247c0
+4177,Tyrosine Kinase,ccfad93b581b1ec7
+4178,Tyrosine Kinase,5dbc3cec1a47dd88
+4179,Tyrosine Kinase,78193bfcaae2228f
+4180,Tyrosine Kinase,45e26457b1396f9d
+4181,Tyrosine Kinase,1dc456c66aac5c3d
+4182,Tyrosine Kinase,1976aa971c867002
+4183,Tyrosine Kinase,d070c491c9bbb62e
+4184,Tyrosine Kinase,5dbc3cec1a47dd88
+4185,Tyrosine Kinase,052dea7a47d86f23
+4186,Tyrosine Kinase,7e9335cecd0f7d5b
+4187,Tyrosine Kinase,c10fc408df0039ea
+4188,Tyrosine Kinase,f8061e94ca1656da
+4189,Tyrosine Kinase,60d0e0dfd282f3f9
+4190,Tyrosine Kinase,2502bb416f2865e4
+4191,Tyrosine Kinase,e63e0e9389b247c0
+4192,Tyrosine Kinase,b983ea5b1d447114
+4193,Tyrosine Kinase,5dbc3cec1a47dd88
+4194,Tyrosine Kinase,ec832cd7ad86bbfd
+4195,Tyrosine Kinase,4defa9b46ae700ac
+4196,Tyrosine Kinase,d884f389f07f94ed
+4197,Tyrosine Kinase,8c285d225523942f
+4198,Tyrosine Kinase,29242ade492a8719
+4199,Tyrosine Kinase,68155c5941b1c347
+4200,Tyrosine Kinase,3d7caa7cb76787d8
+4201,Tyrosine Kinase,e611f5de1759f7e9
+4202,Tyrosine Kinase,e846d93494ccfa4a
+4203,Tyrosine Kinase,6bc2d0a37c174460
+4204,Tyrosine Kinase,cc59d8b9d803691c
+4205,Tyrosine Kinase,8fcfe52cc239d82e
+4206,Tyrosine Kinase,5dbc3cec1a47dd88
+4207,Tyrosine Kinase,cbe51b5c19b1ba90
+4208,Tyrosine Kinase,a06fc329a3ff5e82
+4209,Tyrosine Kinase,87eb3eb3d43c3758
+4210,Tyrosine Kinase,b27d369bc6d3be63
+4211,Tyrosine Kinase,7a861c700b78b7b9
+4212,Tyrosine Kinase,1fccb16c00b7730e
+4213,Tyrosine Kinase,5dbc3cec1a47dd88
+4214,Tyrosine Kinase,d884f389f07f94ed
+4215,Tyrosine Kinase,29242ade492a8719
+4216,Tyrosine Phosphatase,cb9acd8d480d179c
+4217,Tyrosine Phosphatase,7a141ae273f4e91c
+4218,Tyrosine Phosphatase,1ba2a98cdc629d5f
+4219,Tyrosine Phosphatase,2f1e90708e702761
+4220,Tyrosine Phosphatase,9b449a1dc33a53ff
+4221,Tyrosine Phosphatase,476252c3cc11b961
+4222,Tyrosine Phosphatase,ee1c902a56653707
+4223,Tyrosine Phosphatase,70d39d0f48a7b338
+4224,Transcription Factor,080f016236f36105
+4225,Transcription Factor,59d8cf2df5bb1e4c
+4226,Transcription Factor,3677827d9a7fdfdc
+4227,Transcription Factor,328b756268acf602
+4228,Transcription Factor,aa727514a792ba68
+4229,Transcription Factor,474f461319d6d5e6
+4230,Transcription Factor,ad507d93ca86a46f
+4231,Transcription Factor,9aeb24e851b07b63
+4232,Transcription Factor,89b57fd3daea38f9
+4233,Transcription Factor,88c79d25a683baa8
+4234,Transcription Factor,43fb9ac842acbe59
+4235,Transcription Factor,bcbe31abe087b492
+4236,Transcription Factor,72cb0d8f7535422c
+4237,Transcription Factor,8cfd16ca2ef18791
+4238,Transcription Factor,936773c053697051
+4239,Transcription Factor,8ed0a184240db363
+4240,Transcription Factor,72cb0d8f7535422c
+4241,Transcription Factor,7508dd909058289b
+4242,Transcription Factor,7508dd909058289b
+4243,Transcription Factor,8d8a93683565f149
+4244,Transcription Factor,70232801d67a3af2
+4245,Transcription Factor,e74f16f3d0c3fe86
+4246,Transcription Factor,082f89a893ca0f80
+4247,Transcription Factor,8d8a93683565f149
+4248,Transcription Factor,1ab45fb33b9f6303
+4249,Transcription Factor,66c320ec26c901a0
+4250,G Protein Coupled,4a593b18a37275c1
+4251,G Protein Coupled,9b00225e15d2a85b
+4252,Transcription Factor,5d9bbd0375819fa6
+4253,Transcription Factor,c7c0b017d2347a02
+4254,Transcription Factor,c220ff0b4a86f668
+4255,Transcription Factor,ea21d66f48858e36
+4256,Transcription Factor,65683e9c82c05f1a
+4257,Synthase,8f05b38cb99cfba0
+4258,Synthase,94c948d9f9d9c7b3
+4259,Synthase,8f05b38cb99cfba0
+4260,Synthase,8f05b38cb99cfba0
+4261,Synthase,cdc0a4030dfda428
+4262,Synthase,746e2611618c22cc
+4263,G Protein Coupled,13aef5e2fd5aecd4
+4264,G Protein Coupled,38713ff02f27d762
+4265,G Protein Coupled,2cb09d31d65a74cf
+4266,G Protein Coupled,fb8c6f045e55a706
+4267,Synthase,c019de489498611c
+4268,Synthase,a5255d9b3afa089a
+4269,Synthase,c2d2b18f80d4d451
+4270,Synthase,7954fd7bc581a423
+4271,Synthase,3cb5f369c857f2bf
+4272,Transcription Factor,328d0fa48a9b56e9
+4273,Transcription Factor,247810b725e2f0aa
+4274,Transcription Factor,9faced71deae6eaf
+4275,Transcription Factor,a5cb2e9bb8ecebb8
+4276,Ion Channel,8013195ab9402b65
+4277,Ion Channel,f128309ca0a8e9dd
+4278,Ion Channel,d60f269d1ccb780d
+4279,Ion Channel,8028764f3d118daf
+4280,Ion Channel,97e52e3c0e8d1595
+4281,Synthase,ec6e2ae98f7d5e29
+4282,Synthase,44f2028c50cae6c2
+4283,Synthase,4cf86550d3774bda
+4284,Synthase,4c4efd65c17893a0
+4285,Synthase,12e0e09df6210e9d
+4286,Synthase,e2ee1a62fbd39c50
+4287,Synthase,69ea887d5767ecb8
+4288,Synthase,4c4efd65c17893a0
+4289,Synthase,698b1f9f7f8df9e9
+4290,Synthase,e72e9c6f27dab2ed
+4291,Synthase,2e9e2ccadf57e8e4
+4292,Synthase,372d9a492362f851
+4293,Synthase,c0bd64eb2e8698e7
+4294,Synthase,c0bd64eb2e8698e7
+4295,Synthase,4c4efd65c17893a0
+4296,Tyrosine Kinase,2a9741ff525324cb
+4297,Tyrosine Kinase,1594438557f304e0
+4298,Tyrosine Kinase,b4e935d6964ad892
+4299,Tyrosine Kinase,1594438557f304e0
+4300,Tyrosine Kinase,17952c637a787c1b
+4301,Tyrosine Kinase,dde92a660f9158fe
+4302,Transcription Factor,eb16c8b198c0470f
+4303,Transcription Factor,93336e3393df689e
+4304,Transcription Factor,f3c9a1e421298178
+4305,Transcription Factor,eb16c8b198c0470f
+4306,Transcription Factor,bd32fefeabd5b6de
+4307,Transcription Factor,4525d8c49c20628c
+4308,Transcription Factor,eb16c8b198c0470f
+4309,Transcription Factor,87920b2b16352f5f
+4310,Transcription Factor,9d7fe9c41c45fbb7
+4311,Transcription Factor,30141f24b4ff4663
+4312,Transcription Factor,f798a3f2b72b282c
+4313,G Protein Coupled,b4f7c620e7327ae7
+4314,Synthase,f157192323fdd250
+4315,Synthase,c1d28577c3314618
+4316,Synthase,f157192323fdd250
+4317,Synthase,7a730cd58cbbad2e
+4318,Synthase,f157192323fdd250
+4319,Synthase,a194f4df6da5b989
+4320,Synthase,9237641e90c1345f
+4321,Synthase,248f11c8c9629003
+4322,Synthase,4b843e7e70913a74
+4323,Synthase,d144723a1e10e8e3
+4324,Synthetase,37dbaf51f8ff7052
+4325,Synthetase,050003cb71358be8
+4326,Synthetase,a242a0f086d99aee
+4327,Synthetase,d4e5cb03077d6306
+4328,Synthetase,f2998260539aee69
+4329,Synthetase,f0d12bb6aaf608be
+4330,Synthetase,dc403adb7416734b
+4331,Synthetase,aa872c05bcd6bffb
+4332,Tyrosine Kinase,24471e245bb7a46e
+4333,Tyrosine Kinase,1298918003d4ee20
+4334,Tyrosine Kinase,79b0430e5c6dcf85
+4335,Tyrosine Kinase,d7a77ac2a5bb4b79
+4336,Tyrosine Kinase,7f47800265f2291d
+4337,Transcription Factor,b01c2e42c76979b6
+4338,Transcription Factor,e2ee4f55ec41c344
+4339,Transcription Factor,e521b7266b9d7cf3
+4340,Transcription Factor,151b66668c67ace6
+4341,Transcription Factor,b01c2e42c76979b6
+4342,Transcription Factor,e2ee4f55ec41c344
+4343,Transcription Factor,e521b7266b9d7cf3
+4344,Transcription Factor,151b66668c67ace6
+4345,Transcription Factor,97f1c4a4de72a75e
+4346,Transcription Factor,b01c2e42c76979b6
+4347,Transcription Factor,e2ee4f55ec41c344
+4348,Transcription Factor,e521b7266b9d7cf3
+4349,Transcription Factor,151b66668c67ace6
+4350,Tyrosine Phosphatase,6c619edf3b07e825
+4351,Tyrosine Phosphatase,713929666392a9f5
+4352,Tyrosine Phosphatase,342b1512dc80dae1
+4353,Tyrosine Phosphatase,78f8aab8e0d6d426
+4354,Tyrosine Phosphatase,6c619edf3b07e825
+4355,Tyrosine Phosphatase,d832b1116a33abe7
+4356,Tyrosine Phosphatase,6c619edf3b07e825
+4357,Tyrosine Phosphatase,c3cee6ff5deaac13
+4358,Tyrosine Phosphatase,1c524f0dfc869d6b
+4359,Tyrosine Phosphatase,e37fe4e29a1ee2c5
+4360,Tyrosine Phosphatase,15ea284f80cfbcf4
+4361,Tyrosine Phosphatase,78cb194e582b1573
+4362,Transcription Factor,b01c2e42c76979b6
+4363,Transcription Factor,e2ee4f55ec41c344
+4364,Transcription Factor,e521b7266b9d7cf3
+4365,Transcription Factor,151b66668c67ace6
+4366,G Protein Coupled,4d30393653997c0f
+4367,G Protein Coupled,4d30393653997c0f
+4368,G Protein Coupled,4d30393653997c0f
+4369,G Protein Coupled,4d30393653997c0f
+4370,G Protein Coupled,a09b7d639456581a
+4371,G Protein Coupled,1d10942716ed1c2a
+4372,G Protein Coupled,ae678226c3c85e79
+4373,G Protein Coupled,3c3228f40bd175bf
+4374,G Protein Coupled,3f747613f1d8f519
+4375,G Protein Coupled,9ad67052b11dded4
+4376,Transcription Factor,b01c2e42c76979b6
+4377,Transcription Factor,e2ee4f55ec41c344
+4378,Transcription Factor,e521b7266b9d7cf3
+4379,Transcription Factor,151b66668c67ace6
