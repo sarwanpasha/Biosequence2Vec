@@ -8,7 +8,8 @@ RECORDS_DIR is the directory written by export_records.py. The script
   2. checks that no sequence group (identical sequences) occurs in more than one partition of a
      duplicate-aware split, and reports the classes present in each partition;
   3. recomputes every metric of every run from its predictions and compares it with runs.csv
-     (to 1e-9; ROC AUC to 1e-4 because the stored class scores are rounded to float32);
+     (to 1e-9); ROC AUC is recomputed from the float64 scores (*_scores64.npz) where they are
+     provided and otherwise from the float32 scores in the prediction file (to 1e-4);
   4. checks that accuracy equals weighted recall in every run;
   5. recomputes from the predictions the summaries behind the tables and figures: mean, standard
      deviation and number of splits per dataset, split scheme, embedding and classifier
@@ -76,10 +77,18 @@ for r in runs.itertuples():
         fail.append(f"{r.pred_file}: test indices differ from the split")
     if not np.array_equal(z["y_true"].astype(str), y[z["test_idx"]]):
         fail.append(f"{r.pred_file}: true labels differ from the dataset labels")
-    m = rev.metrics(z["y_true"], z["y_pred"], z["scores"].astype(np.float64), z["classes"])
+    s64 = os.path.join(R, r.pred_file.replace("_pred.npz", "_scores64.npz"))
+    if os.path.exists(s64):
+        z64 = np.load(s64, allow_pickle=True)
+        if not np.array_equal(z64["test_idx"], z["test_idx"]) or not np.array_equal(z64["classes"], z["classes"]):
+            fail.append(f"{s64}: test indices or classes differ from the prediction file")
+        scores, auc_tol = z64["scores"], 1e-9
+    else:
+        scores, auc_tol = z["scores"].astype(np.float64), 1e-4
+    m = rev.metrics(z["y_true"], z["y_pred"], scores, z["classes"])
     for k in METRICS:
         a, b = m[k], getattr(r, k)
-        tol = 1e-4 if k == "auc" else 1e-9  # scores are stored as float32, which can create ties
+        tol = auc_tol if k == "auc" else 1e-9
         if not (math.isnan(a) and math.isnan(b)) and abs(a - b) > tol:
             fail.append(f"{r.pred_file}: {k} recomputed {a:.12f} vs recorded {b:.12f}")
     if abs(m["acc"] - m["rec_w"]) > 1e-12:
